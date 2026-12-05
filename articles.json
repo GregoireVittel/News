@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T22:57:21+01:00",
+  "generatedAt": "2026-12-05T23:57:24+01:00",
   "sections": [
     "Poland",
     "France",
@@ -9,6 +9,198 @@
     "Financial"
   ],
   "articles": [
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "date": "2026-12-05T17:46:47-05:00",
+      "image": "",
+      "sourceName": "The Verge",
+      "language": "en",
+      "category": "Technology, AI and science",
+      "sourceCategory": "Technology, AI and science",
+      "section": "Financial",
+      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+          "sourceCategory": "Technology, AI and science"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
+      "description": "Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé, pour la première fois, à élargir sa base électorale.",
+      "date": "2026-12-05T23:41:52+01:00",
+      "image": "https://img.lemde.fr/2026/12/05/1329/0/8000/4000/644/322/60/0/cd6394f_upload-1-bewzkrw4ahq7-jmug261205043.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+          "description": "Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé, pour la première fois, à élargir sa base électorale.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "À Vannes, le contre-Canon français goûte aux gaz lacrymogènes",
+      "link": "https://www.mediapart.fr/journal/france/051226/vannes-le-contre-canon-francais-goute-aux-gaz-lacrymogenes",
+      "description": "Un millier de manifestants se sont réunis dans la préfecture du Morbihan, samedi 5 décembre, contre le Canon français, banquet cofinancé par le milliardaire d’extrême droite Pierre-Édouard Stérin. Leur contre-rassemblement, qui se voulait festif, a été rythmé par les charges policières.",
+      "date": "2026-12-05T23:10:11+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/05/6-fest-deiz-pancarte.jpg",
+      "sourceName": "Mediapart",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "Financial",
+      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "À Vannes, le contre-Canon français goûte aux gaz lacrymogènes",
+          "description": "Un millier de manifestants se sont réunis dans la préfecture du Morbihan, samedi 5 décembre, contre le Canon français, banquet cofinancé par le milliardaire d’extrême droite Pierre-Édouard Stérin. Leur contre-rassemblement, qui se voulait festif, a été rythmé par les charges policières.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/051226/vannes-le-contre-canon-francais-goute-aux-gaz-lacrymogenes"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "description": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+      "date": "2026-12-05T22:08:10+00:00",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+          "description": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "King and Queen reveal 2026 Christmas card",
+      "link": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
+      "description": "They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.",
+      "date": "2026-12-05T22:03:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9485/live/ce39f3c0-f0b4-11f1-a018-a520eb14a056.jpg",
+      "sourceName": "BBC News",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "King and Queen reveal 2026 Christmas card",
+          "description": "They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "date": "2026-12-05T22:02:07+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "sourceName": "BBC News",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
     {
       "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
       "link": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
@@ -298,38 +490,6 @@
       }
     },
     {
-      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "description": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-      "date": "2026-12-05T20:38:32+00:00",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-          "description": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Fortnite launches its ‘next era’ with a new way to play",
       "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "description": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
@@ -354,38 +514,6 @@
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "date": "2026-12-05T20:30:55+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "sourceCount": 1,
@@ -482,38 +610,6 @@
         {
           "name": "Bloomberg",
           "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "date": "2026-12-05T20:16:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Greece tax site temporarily taken offline over cyber-attack",
-          "description": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
         }
       ],
       "sourceCount": 1,
@@ -802,38 +898,6 @@
         {
           "name": "Gazeta Wyborcza",
           "url": "https://wyborcza.pl/7,75398,33166529,pis-chce-likwidacji-rad-nadzorczych-w-spolkach-kaczynski-handel.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
-      "link": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
-      "description": "\"Pourquoi serait-il plus redoutable que Jean-Luc Mélenchon ?\", a aussi interrogé la candidate du RN, donnée au second tour avec le candidat insoumis pour le moment.",
-      "date": "2026-12-05T20:37:23+01:00",
-      "image": "https://www.franceinfo.fr/pictures/9m9dNNbx1lykoLErG8kj928hpig/0x392:8640x5252/432x243/filters:format(jpg)/2026/12/05/6b1467d927701877376747.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
-          "description": "\"Pourquoi serait-il plus redoutable que Jean-Luc Mélenchon ?\", a aussi interrogé la candidate du RN, donnée au second tour avec le candidat insoumis pour le moment.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "sourceCount": 1,
@@ -1260,38 +1324,6 @@
       }
     },
     {
-      "title": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon s’érige en rempart contre l’ultralibéralisme au Havre, Marine Le Pen à Rome pour voir Giorgia Meloni : suivez le week-end de campagne",
-      "link": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html",
-      "description": "Marine Le Pen doit tenir un discours dans la capitale italienne, dimanche, et rencontrer la présidente du conseil italien après plusieurs années de distance entre les deux femmes politiques.",
-      "date": "2026-12-05T19:16:45+01:00",
-      "image": "https://img.lemde.fr/2026/12/05/170/0/2048/1024/644/322/60/0/760c4e6_upload-1-j6h7m8q1joou-nz84272.JPG",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon s’érige en rempart contre l’ultralibéralisme au Havre, Marine Le Pen à Rome pour voir Giorgia Meloni : suivez le week-end de campagne",
-          "description": "Marine Le Pen doit tenir un discours dans la capitale italienne, dimanche, et rencontrer la présidente du conseil italien après plusieurs années de distance entre les deux femmes politiques.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
       "description": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
@@ -1380,6 +1412,38 @@
         {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/livres/article/2026/12/05/reportage-a-la-fondation-jan-michalski-en-suisse-pour-l-exposition-jean-potocki-auteur-du-mythique-manuscrit-trouve-a-saragosse_6818584_3260.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Avec « Monsieur et les siens », la journaliste Emilie Lanez plonge dans les secrets de la famille Arnault",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html",
+      "description": "Dans un livre-enquête saisissant, la grande reporter à « L’Express » met au jour la guerre larvée à laquelle se livrent les cinq enfants de Bernard Arnault pour prendre sa succession à la tête du géant du luxe LVMH.",
+      "date": "2026-12-05T19:00:11+01:00",
+      "image": "https://img.lemde.fr/2026/12/03/160/0/1920/960/644/322/60/0/25d903d_upload-1-aq9s2pexyxs4-monsieur-et-les-siens.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Avec « Monsieur et les siens », la journaliste Emilie Lanez plonge dans les secrets de la famille Arnault",
+          "description": "Dans un livre-enquête saisissant, la grande reporter à « L’Express » met au jour la guerre larvée à laquelle se livrent les cinq enfants de Bernard Arnault pour prendre sa succession à la tête du géant du luxe LVMH.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html"
         }
       ],
       "sourceCount": 1,
@@ -1796,38 +1860,6 @@
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-en-meeting-au-havre-estime-qu-il-y-a-un-alignement-entre-marine-le-pen-et-david-lisnard_8316354.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "« Filmer après Assad », sur Arte : la renaissance du cinéma syrien",
-      "link": "https://www.lemonde.fr/culture/article/2026/12/05/filmer-apres-assad-sur-arte-la-renaissance-du-cinema-syrien_6818577_3246.html",
-      "description": "Deux ans après la chute de Bachar Al-Assad, rencontre avec les acteurs du cinéma et de l’audiovisuel qui, à l’image de la société syrienne, affrontent le passé pour le dépasser.",
-      "date": "2026-12-05T17:30:03+01:00",
-      "image": "https://img.lemde.fr/2026/12/03/60/0/1920/960/644/322/60/0/5e92375_upload-1-t55e7fp6k3zz-132249-000-a-6109562.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "« Filmer après Assad », sur Arte : la renaissance du cinéma syrien",
-          "description": "Deux ans après la chute de Bachar Al-Assad, rencontre avec les acteurs du cinéma et de l’audiovisuel qui, à l’image de la société syrienne, affrontent le passé pour le dépasser.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/05/filmer-apres-assad-sur-arte-la-renaissance-du-cinema-syrien_6818577_3246.html"
         }
       ],
       "sourceCount": 1,
@@ -4656,6 +4688,38 @@
       }
     },
     {
+      "title": "Léon Marchand : après les bassins, une carrière de musicien ?",
+      "link": "https://www.franceinfo.fr/replay-radio/portraits-d-actu/leon-marchand-le-champion-qui-a-le-gout-du-voyage-le-gout-de-l-aventure-et-de-la-musique_8293166.html#xtor=RSS-3-[lestitres]",
+      "description": "Léon Marchand est la star des Mondiaux de natation en petit bassin, à Pékin, en Chine. Le champion olympique de 24 ans, a déjà battu trois records du monde, cette semaine. Mais il pense déjà à l'après. Et pourquoi pas la musique, son autre passion ?",
+      "date": "2026-12-05T07:19:51+01:00",
+      "image": "https://www.franceinfo.fr/pictures/lagGXxATw5gRoUUIRucr8-Fxe6c/0x61:1024x637/432x243/filters:format(jpg)/2026/12/04/6b12fecd56a44144313935.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Léon Marchand : après les bassins, une carrière de musicien ?",
+          "description": "Léon Marchand est la star des Mondiaux de natation en petit bassin, à Pékin, en Chine. Le champion olympique de 24 ans, a déjà battu trois records du monde, cette semaine. Mais il pense déjà à l'après. Et pourquoi pas la musique, son autre passion ?",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/replay-radio/portraits-d-actu/leon-marchand-le-champion-qui-a-le-gout-du-voyage-le-gout-de-l-aventure-et-de-la-musique_8293166.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
       "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
       "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
       "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
@@ -5544,294 +5608,6 @@
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "description": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
-      "date": "2026-12-04T17:57:28-05:00",
-      "image": "",
-      "sourceName": "The Verge",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-          "description": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "description": "Large companies must offer a real person within 15 minutes or schedule a call.",
-      "date": "2026-12-04T22:52:03+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
-      "sourceName": "Ars Technica",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "feed category fallback: Technology, AI and science",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-          "description": "Large companies must offer a real person within 15 minutes or schedule a call.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Opinion | A Lesson in Digital Fool’s Gold",
-      "link": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?mod=rss_markets_main",
-      "description": "The risk to encryption shows the folly of a Bitcoin stockpile.",
-      "date": "2026-12-04T22:38:00+00:00",
-      "image": "https://opinion-images.wsj.net/im-69328440",
-      "sourceName": "The Wall Street Journal",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "feed category fallback: Financial markets and economics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Opinion | A Lesson in Digital Fool’s Gold",
-          "description": "The risk to encryption shows the folly of a Bitcoin stockpile.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?mod=rss_markets_main"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
-      "link": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
-      "description": "Plus, a pilot’s highflying “beef” with Cuba and John Bolton’s prison sentence.",
-      "date": "2026-12-04T22:27:00+00:00",
-      "image": "https://images.wsj.net/im-61049744",
-      "sourceName": "The Wall Street Journal",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "feed category fallback: Financial markets and economics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
-          "description": "Plus, a pilot’s highflying “beef” with Cuba and John Bolton’s prison sentence.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "date": "2026-12-04T22:22:13+00:00",
-      "image": "",
-      "sourceName": "TechCrunch",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "feed category fallback: Technology, AI and science",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Yo is back to remind us of a time when the internet was fun",
-          "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Wall Street’s AI Revival Is Running on Fumes",
-      "link": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
-      "description": "Shares of Nvidia and other artificial-intelligence stocks slumped after withering questions from lawmakers and a slowdown scare from OpenAI.",
-      "date": "2026-12-04T22:18:00+00:00",
-      "image": "https://images.wsj.net/im-89852685",
-      "sourceName": "The Wall Street Journal",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Wall Street’s AI Revival Is Running on Fumes",
-          "description": "Shares of Nvidia and other artificial-intelligence stocks slumped after withering questions from lawmakers and a slowdown scare from OpenAI.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-      "description": "LA used 100+ people and 2 helicopters in search for man.",
-      "date": "2026-12-04T22:14:15+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
-      "sourceName": "Ars Technica",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "feed category fallback: Technology, AI and science",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-          "description": "LA used 100+ people and 2 helicopters in search for man.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?mod=rss_markets_main",
-      "description": "Find insight on National Bank, Deutsche Bank, U.K. bank stocks and more in the latest Market Talks covering financial services.",
-      "date": "2026-12-04T22:09:00+00:00",
-      "image": "https://images.wsj.net/im-49803959",
-      "sourceName": "The Wall Street Journal",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Financial Services Roundup: Market Talk",
-          "description": "Find insight on National Bank, Deutsche Bank, U.K. bank stocks and more in the latest Market Talks covering financial services.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?mod=rss_markets_main"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "date": "2026-12-04T22:07:35+00:00",
-      "image": "",
-      "sourceName": "TechCrunch",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-          "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
         }
       ],
       "sourceCount": 1,

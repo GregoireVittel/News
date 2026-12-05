@@ -377,13 +377,13 @@
     "2026-12-05": {
       "publishers": 18,
       "sections": {
-        "Financial": 30,
-        "France": 43,
+        "Financial": 29,
+        "France": 42,
         "Poland": 9,
-        "Technology": 55,
-        "World": 45
+        "Technology": 48,
+        "World": 47
       },
-      "total": 182
+      "total": 175
     }
   },
   "schemaVersion": 1

@@ -1,10 +1,10 @@
 {
   "edition": "2026-12-05",
-  "article_count": 182,
+  "article_count": 175,
   "failures": [
     "Les Échos (https://services.lesechos.fr/rss/les-echos-monde.xml): HTTPError: HTTP Error 403: Forbidden"
   ],
-  "generated_at": "2026-12-05T22:57:21+01:00",
+  "generated_at": "2026-12-05T23:57:24+01:00",
   "market": {
     "source": "Yahoo Finance",
     "latest": "2026-12-04",
