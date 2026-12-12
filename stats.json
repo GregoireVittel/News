@@ -452,15 +452,15 @@
       "total": 304
     },
     "2026-12-12": {
-      "publishers": 24,
+      "publishers": 22,
       "sections": {
-        "Financial": 40,
-        "France": 44,
-        "Poland": 15,
-        "Technology": 57,
-        "World": 76
+        "Financial": 37,
+        "France": 43,
+        "Poland": 11,
+        "Technology": 59,
+        "World": 75
       },
-      "total": 232
+      "total": 225
     }
   },
   "schemaVersion": 1

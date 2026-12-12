@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T17:57:25+01:00",
+  "generatedAt": "2026-12-12T18:57:22+01:00",
   "sections": [
     "Poland",
     "France",
@@ -10,11 +10,75 @@
   ],
   "articles": [
     {
+      "title": "La loi introduisant la \"réparation résiliente\" après une catastrophe naturelle a été promulguée",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html#xtor=RSS-3-[lestitres]",
+      "description": "Ce texte permet d'utiliser des indemnités d'assurance non plus seulement pour reconstruire à l'identique mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
+      "date": "2026-12-12T18:51:40+01:00",
+      "image": "https://www.franceinfo.fr/pictures/nQuqmyvoaRQZQzrglVvngvbDGlQ/0x187:1800x1200/432x243/filters:format(jpg)/2026/12/12/6b1d897cb9379614936541.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "La loi introduisant la \"réparation résiliente\" après une catastrophe naturelle a été promulguée",
+          "description": "Ce texte permet d'utiliser des indemnités d'assurance non plus seulement pour reconstruire à l'identique mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-loi-introduisant-la-reparation-resiliente-apres-une-catastrophe-naturelle-a-ete-promulguee_8326746.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Qui mérite d’être sauvé de Gaza? Portrait-robot",
+      "link": "https://www.mediapart.fr/journal/international/121226/qui-merite-d-etre-sauve-de-gaza-portrait-robot",
+      "description": "La poétesse et autrice palestinienne Nour Elassy est arrivée en France, de Gaza, en juillet 2025. Depuis, elle s’interroge: qui a le droit d’être sauvé? Pourquoi elle, mais pas sa jeune sœur ou sa mère? Pourquoi et comment la France choisit-elle ses réfugiés?",
+      "date": "2026-12-12T18:46:41+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-qui-merite-d-etre-sauve-de-gaza-portrait-robot.jpg",
+      "sourceName": "Mediapart",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "Technology",
+      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Qui mérite d’être sauvé de Gaza? Portrait-robot",
+          "description": "La poétesse et autrice palestinienne Nour Elassy est arrivée en France, de Gaza, en juillet 2025. Depuis, elle s’interroge: qui a le droit d’être sauvé? Pourquoi elle, mais pas sa jeune sœur ou sa mère? Pourquoi et comment la France choisit-elle ses réfugiés?",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/international/121226/qui-merite-d-etre-sauve-de-gaza-portrait-robot"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
       "title": "Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant",
       "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
       "description": "More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.",
-      "date": "2026-12-12T16:51:36+00:00",
-      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-promo-start/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
+      "date": "2026-12-12T17:43:55+00:00",
+      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-ru-twgz-promo2/12serbia-explosion-ru-twgz-mediumSquareAt3X.jpg",
       "sourceName": "The New York Times",
       "language": "en",
       "category": "Global news and geopolitics",
@@ -42,10 +106,458 @@
       }
     },
     {
+      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+      "description": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
+      "date": "2026-12-12T17:38:53+00:00",
+      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-belgium-resign-bhjm/12int-belgium-resign-bhjm-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+          "description": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
+      "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+      "description": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
+      "date": "2026-12-12T18:38:52+01:00",
+      "image": "https://www.franceinfo.fr/pictures/wt67NF8nVva8l4E9zr0xPMYNq_w/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d616749a4a413017542.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
+          "description": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Drayton enjoys dream debut after ditching golf for darts",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
+      "description": "Scratch golfer Jack Drayton makes dream debut at the World Darts Championship with 3-0 win over Cameron Menzies as 16-year-old Kaya Baysal impresses in defeat",
+      "date": "2026-12-12T17:32:53+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbf3/live/3bff3280-f646-11f1-998e-cbcd9eefb829.jpg",
+      "sourceName": "BBC News",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Drayton enjoys dream debut after ditching golf for darts",
+          "description": "Scratch golfer Jack Drayton makes dream debut at the World Darts Championship with 3-0 win over Cameron Menzies as 16-year-old Kaya Baysal impresses in defeat",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Grippe aviaire: le confinement généralisé des animaux est contesté par les éleveurs",
+      "link": "https://www.mediapart.fr/journal/ecologie/121226/grippe-aviaire-le-confinement-generalise-des-animaux-est-conteste-par-les-eleveurs",
+      "description": "Face au retour de l’épidémie en France, les volailles de plein air sont à nouveau enfermées. Si le ministère de l’agriculture a annoncé un assouplissement des règles, cela ne suffit pas à calmer une partie du monde paysan qui demande des explications et la levée des mesures.",
+      "date": "2026-12-12T18:32:44+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/10/261210-img-grippe-aviaire-le-confinement-generalise-des-animaux-est-conteste-par-les-eleveurs.jpg",
+      "sourceName": "Mediapart",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Grippe aviaire: le confinement généralisé des animaux est contesté par les éleveurs",
+          "description": "Face au retour de l’épidémie en France, les volailles de plein air sont à nouveau enfermées. Si le ministère de l’agriculture a annoncé un assouplissement des règles, cela ne suffit pas à calmer une partie du monde paysan qui demande des explications et la levée des mesures.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/ecologie/121226/grippe-aviaire-le-confinement-generalise-des-animaux-est-conteste-par-les-eleveurs"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]",
+      "description": "Ce nouvel incident survient dans un contexte délicat pour les systèmes informatiques du ministère de Bercy.",
+      "date": "2026-12-12T18:31:43+01:00",
+      "image": "https://www.franceinfo.fr/pictures/zAElxzE1ADPE7hK6Mw34Y0dtbKY/0x0:1024x576/432x243/filters:format(jpg)/2026/12/12/6b1d7fca1b446141013319.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "Technology",
+      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
+          "description": "Ce nouvel incident survient dans un contexte délicat pour les systèmes informatiques du ministère de Bercy.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html",
+      "description": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de 1 million de particuliers et professionnels.",
+      "date": "2026-12-12T18:30:22+01:00",
+      "image": "https://img.lemde.fr/2025/10/03/250/0/3000/1500/644/322/60/0/91e11b7_upload-1-zomyvip8slgd-papier-404.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "Technology",
+      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
+          "description": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de 1 million de particuliers et professionnels.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "description": "OpenAI reportedly missed most of its revenue targets in November.",
+      "date": "2026-12-12T17:27:55+00:00",
+      "image": "",
+      "sourceName": "TechCrunch",
+      "language": "en",
+      "category": "Technology, AI and science",
+      "sourceCategory": "Technology, AI and science",
+      "section": "Technology",
+      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "description": "OpenAI reportedly missed most of its revenue targets in November.",
+          "sourceCategory": "Technology, AI and science"
+        }
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Deadly Serbian arms factory blast hits a country with no government",
+      "link": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "description": "The blast killed at least 11 people and injured 1,700, striking as Serbia navigates a sensitive political transition.",
+      "date": "2026-12-12T17:25:48+00:00",
+      "image": "",
+      "sourceName": "POLITICO Europe",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Deadly Serbian arms factory blast hits a country with no government",
+          "description": "The blast killed at least 11 people and injured 1,700, striking as Serbia navigates a sensitive political transition.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "date": "2026-12-12T12:24:57-05:00",
+      "image": "",
+      "sourceName": "The Verge",
+      "language": "en",
+      "category": "Technology, AI and science",
+      "sourceCategory": "Technology, AI and science",
+      "section": "Technology",
+      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+          "sourceCategory": "Technology, AI and science"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Ledger tells Taproot users to move funds",
+      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "description": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+      "date": "2026-12-12T12:20:14-05:00",
+      "image": "",
+      "sourceName": "The Verge",
+      "language": "en",
+      "category": "Technology, AI and science",
+      "sourceCategory": "Technology, AI and science",
+      "section": "Technology",
+      "sectionReason": "feed category fallback: Technology, AI and science",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Ledger tells Taproot users to move funds",
+          "description": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+          "sourceCategory": "Technology, AI and science"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "description": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder.",
+      "date": "2026-12-12T17:18:55+00:00",
+      "image": "",
+      "sourceName": "The Decoder",
+      "language": "en",
+      "category": "Technology, AI and science",
+      "sourceCategory": "Technology, AI and science",
+      "section": "Technology",
+      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "description": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder.",
+          "sourceCategory": "Technology, AI and science"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
+      "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]",
+      "description": "Réunis samedi à Paris, les lycéens affichent leur détermination, malgré les annonces du gouvernement et à l'approche des épreuves du baccalauréat. Plusieurs nouvelles journées de mobilisation sont déjà prévues.",
+      "date": "2026-12-12T18:17:30+01:00",
+      "image": "https://www.franceinfo.fr/pictures/ltOejoIF0fGnJuW4mm-BEhowIIM/37x0:7709x4315/432x243/filters:format(jpg)/2026/12/12/6b1d815637f58916651247.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte",
+          "description": "Réunis samedi à Paris, les lycéens affichent leur détermination, malgré les annonces du gouvernement et à l'approche des épreuves du baccalauréat. Plusieurs nouvelles journées de mobilisation sont déjà prévues.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-si-on-s-arrete-maintenant-on-n-a-rien-gagne-apres-trois-mois-de-mobilisation-des-lyceens-determines-a-poursuivre-la-lutte_8326881.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "date": "2026-12-12T17:15:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+      "sourceName": "BBC News",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+      "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
+      "description": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
+      "date": "2026-12-12T17:11:14+00:00",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F87f3073a-79e0-4511-be0a-a16d233b80e6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "sourceName": "Financial Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+          "description": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
       "description": "",
-      "date": "2026-12-12T16:51:35+00:00",
+      "date": "2026-12-12T17:11:10+00:00",
       "image": "",
       "sourceName": "The New York Times",
       "language": "en",
@@ -66,6 +578,262 @@
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows",
+      "description": "",
+      "date": "2026-12-12T17:06:36+00:00",
+      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-ukraine-topart-kfmc/12serbia-explosion-ukraine-topart-kfmc-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.",
+          "description": "",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie",
+      "link": "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html#xtor=RSS-3-[lestitres]",
+      "description": "La ville de Baric a été totalement évacuée alors que les premiers secours constatent les dégâts et vérifient s'il n'y a pas de victimes sous les décombres.",
+      "date": "2026-12-12T18:04:38+01:00",
+      "image": "https://www.franceinfo.fr/pictures/cQhDRhO8S6pTfVY8RuSkDFD-rLg/0x126:1200x801/432x243/filters:format(jpg)/2026/12/12/6b1d2fbbe425f801913532.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie",
+          "description": "La ville de Baric a été totalement évacuée alors que les premiers secours constatent les dégâts et vérifient s'il n'y a pas de victimes sous les décombres.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "link": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss",
+      "description": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+      "date": "2026-12-12T17:03:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b15e/live/a0493720-f652-11f1-8195-9b194497d3ab.jpg",
+      "sourceName": "BBC News",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+          "description": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Manifestation contre CNews : à Paris, plusieurs milliers de personnes demandent à l’Arcom de « débrancher » la chaîne de Vincent Bolloré",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/12/manifestation-contre-cnews-a-paris-plusieurs-milliers-de-personnes-demandent-a-l-arcom-de-debrancher-la-chaine-de-vincent-bollore_6821135_823449.html",
+      "description": "Les organisateurs, réunis au sein d’une coalition baptisée « CMort », appelaient à une manifestation « solennelle, pour honorer les victimes du racisme, mais également festive ». CNews a vu l’hostilité à son égard redoubler depuis l’attentat de Trappes.",
+      "date": "2026-12-12T18:02:19+01:00",
+      "image": "https://img.lemde.fr/2026/12/12/0/0/5500/2750/644/322/60/0/8d1c89c_ftp-1-emtqhqzfdzv9-2026-12-12t153709z-1089291325-rc2d6pabhefx-rtrmadp-3-france-media.JPG",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Manifestation contre CNews : à Paris, plusieurs milliers de personnes demandent à l’Arcom de « débrancher » la chaîne de Vincent Bolloré",
+          "description": "Les organisateurs, réunis au sein d’une coalition baptisée « CMort », appelaient à une manifestation « solennelle, pour honorer les victimes du racisme, mais également festive ». CNews a vu l’hostilité à son égard redoubler depuis l’attentat de Trappes.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/12/manifestation-contre-cnews-a-paris-plusieurs-milliers-de-personnes-demandent-a-l-arcom-de-debrancher-la-chaine-de-vincent-bollore_6821135_823449.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Des manifestations organisées pour \"débrancher CNews\" dans plusieurs villes de France samedi",
+      "link": "https://www.franceinfo.fr/economie/medias/des-manifestations-organisees-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi_8326710.html#xtor=RSS-3-[lestitres]",
+      "description": "Les organisateurs, réunis au sein d'une coalition baptisée \"CMort\", appelaient à une manifestation \"solennelle, pour honorer les victimes du racisme, mais également festive\".",
+      "date": "2026-12-12T18:01:52+01:00",
+      "image": "https://www.franceinfo.fr/pictures/b-gARJS3cMfw2zfYKqnlwbXklco/0x125:1200x800/432x243/filters:format(jpg)/2026/12/12/6b1d525925fde042362122.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Des manifestations organisées pour \"débrancher CNews\" dans plusieurs villes de France samedi",
+          "description": "Les organisateurs, réunis au sein d'une coalition baptisée \"CMort\", appelaient à une manifestation \"solennelle, pour honorer les victimes du racisme, mais également festive\".",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/medias/des-manifestations-organisees-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi_8326710.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Les 12 meilleurs livres de sciences à offrir pour Noël 2026",
+      "link": "https://www.lemonde.fr/sciences/article/2026/12/12/les-12-meilleurs-livres-de-sciences-a-offrir-pour-noel-2026_6821190_1650684.html",
+      "description": "Du ciel aux abysses, en passant par l’Egypte antique, l’ornithologie ou les sciences naturelles, notre sélection d’ouvrages à déposer sous le sapin.",
+      "date": "2026-12-12T18:00:10+01:00",
+      "image": "https://img.lemde.fr/2026/12/09/0/0/1007/503/644/322/60/0/21edf76_upload-1-lf4wznjzh4w0-81ziyjhc5nl-sl1500.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Les 12 meilleurs livres de sciences à offrir pour Noël 2026",
+          "description": "Du ciel aux abysses, en passant par l’Egypte antique, l’ornithologie ou les sciences naturelles, notre sélection d’ouvrages à déposer sous le sapin.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sciences/article/2026/12/12/les-12-meilleurs-livres-de-sciences-a-offrir-pour-noel-2026_6821190_1650684.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
+      "description": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq, Chair and CEO, Sadek Wahba, I Squared Capital, Chairman and Managing Partner, Barry Ritholtz, Ritholtz Wealth Management, Co-Founder & CIO, Brian Schimpf, Anduril, Co-Founder & CEO (Source: Bloomberg)",
+      "date": "2026-12-12T16:51:04+00:00",
+      "image": "",
+      "sourceName": "Bloomberg",
+      "language": "en",
+      "category": "Financial markets and economics",
+      "sourceCategory": "Financial markets and economics",
+      "section": "Financial",
+      "sectionReason": "feed category fallback: Financial markets and economics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+          "description": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq, Chair and CEO, Sadek Wahba, I Squared Capital, Chairman and Managing Partner, Barry Ritholtz, Ritholtz Wealth Management, Co-Founder & CIO, Brian Schimpf, Anduril, Co-Founder & CEO (Source: Bloomberg)",
+          "sourceCategory": "Financial markets and economics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Entre le Maroc et l’Espagne, une inquiétante hostilité",
+      "link": "https://www.lemonde.fr/international/article/2026/12/12/entre-le-maroc-et-l-espagne-une-inquietante-hostilite_6821189_3210.html",
+      "description": "Quatre mois après la venue, depuis le territoire marocain, de 72 000 migrants dans l’enclave espagnole de Ceuta, une crise s’est installée entre les deux pays, qui se regardent désormais avec méfiance.",
+      "date": "2026-12-12T17:47:57+01:00",
+      "image": "https://img.lemde.fr/2026/12/12/1022/0/4707/2353/644/322/60/0/7c8006e_upload-1-clmt8zx6j4w7-afp-20260922-c8yz8ea-v1-highres-spainmoroccopoliticsmigrationeu.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Entre le Maroc et l’Espagne, une inquiétante hostilité",
+          "description": "Quatre mois après la venue, depuis le territoire marocain, de 72 000 migrants dans l’enclave espagnole de Ceuta, une crise s’est installée entre les deux pays, qui se regardent désormais avec méfiance.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/entre-le-maroc-et-l-espagne-une-inquietante-hostilite_6821189_3210.html"
         }
       ],
       "sourceCount": 1,
@@ -106,38 +874,6 @@
       }
     },
     {
-      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
-      "description": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
-      "date": "2026-12-12T16:45:24+00:00",
-      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-belgium-resign-bhjm/12int-belgium-resign-bhjm-mediumSquareAt3X.jpg",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-          "description": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "\"Ça peut donner une forme de mauvaise conscience\" : le résultat du vote des Ecologistes sur l'alliance avec Jean-Luc Mélenchon attendu dimanche matin, en pleine nouvelle polémique visant LFI",
       "link": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html#xtor=RSS-3-[lestitres]",
       "description": "Les militants verts votent sur le ralliement à la campagne du leader insoumis et l'abandon de la candidature de Marine Tondelier. Mais le scrutin est percuté par les révélations de posts antisémites ou complotistes relayés sur les comptes Facebook de Jean-Luc Mélenchon.",
@@ -170,38 +906,6 @@
       }
     },
     {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "date": "2026-12-12T16:41:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Belgium's prime minister resigns after failed budget negotiations",
-          "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
       "link": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]",
       "description": "La journaliste s'est lancée dans la course à la présidentielle. Elle réunit ses soutiens à Paris samedi, s'indignant contre \"la disparition du bien commun\".",
@@ -226,38 +930,6 @@
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
-      "description": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
-      "date": "2026-12-12T16:36:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a4d/live/6ec2df70-f644-11f1-a11e-7d1d67700488.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
-          "description": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "sourceCount": 1,
@@ -362,6 +1034,70 @@
       }
     },
     {
+      "title": "« Flow », sur Arte.tv : l’époustouflant périple d’un chat noir dans un monde postapocalyptique",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/12/flow-sur-arte-tv-l-epoustouflant-periple-d-un-chat-noir-dans-un-monde-postapocalyptique_6821187_3246.html",
+      "description": "César du meilleur long-métrage d’animation en 2025, l’œuvre du Letton Gints Zilbadolis, d’une beauté saisissante et dénuée de dialogues, captive de bout en bout.",
+      "date": "2026-12-12T17:30:07+01:00",
+      "image": "https://img.lemde.fr/2026/12/11/0/0/4096/2048/644/322/60/0/42d962a_upload-1-igbemi12r3aw-flow2c-le-chat-qui-ne28099avait-plus-peur-de-le28099eau.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "« Flow », sur Arte.tv : l’époustouflant périple d’un chat noir dans un monde postapocalyptique",
+          "description": "César du meilleur long-métrage d’animation en 2025, l’œuvre du Letton Gints Zilbadolis, d’une beauté saisissante et dénuée de dialogues, captive de bout en bout.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/12/flow-sur-arte-tv-l-epoustouflant-periple-d-un-chat-noir-dans-un-monde-postapocalyptique_6821187_3246.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
+      "description": "Le président Lula cherche à diversifier les sources de financement de son pays, alors que Washington multiplie les moyens de pression sur ses partenaires entretenant de liens avec la Chine.",
+      "date": "2026-12-12T17:30:07+01:00",
+      "image": "https://img.lemde.fr/2025/07/14/546/0/5162/2581/644/322/60/0/51ba30f_upload-1-ordybqwkhya6-2025-05-13t130641z-585644480-rc2ygeaavaaa-rtrmadp-3-china-brazil.JPG",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "Financial",
+      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+          "description": "Le président Lula cherche à diversifier les sources de financement de son pays, alors que Washington multiplie les moyens de pression sur ses partenaires entretenant de liens avec la Chine.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
       "title": "Jarosław Kaczyński chciałby partyjnej \"siły zbrojnej\". \"Tusk miałby opór\"",
       "link": "https://wyborcza.pl/7,75398,33177579,jaroslaw-kaczynski-chcialby-partyjnej-sily-zbrojnej-tusk.html",
       "description": "Prezes Prawa i Sprawiedliwości Jarosław Kaczyński podczas konferencji ubolewał, że \"siły, które walczyły o demokrację (...) ciągle nie dorobiły się własnej siły fizycznej\". - Fizycznej to znaczy zbrojnej - precyzował.",
@@ -386,6 +1122,38 @@
         {
           "name": "Gazeta Wyborcza",
           "url": "https://wyborcza.pl/7,75398,33177579,jaroslaw-kaczynski-chcialby-partyjnej-sily-zbrojnej-tusk.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "A moins d’un an de la Coupe du monde de rugby, la surprenante éviction de William Servat du staff du XV de France",
+      "link": "https://www.lemonde.fr/sport/article/2026/12/12/a-moins-d-un-an-de-la-coupe-du-monde-de-rugby-la-surprenante-eviction-de-william-servat-du-staff-du-xv-de-france_6821185_3242.html",
+      "description": "Assistant du sélectionneur Fabien Galthié et entraîneur des avants depuis 2019, William Servat a été démis de ses fonctions vendredi. Lors des derniers matchs, le XV de France était apparu en difficulté en mêlée, le secteur dont il était notamment chargé.",
+      "date": "2026-12-12T17:24:48+01:00",
+      "image": "https://img.lemde.fr/2026/12/12/75/0/4487/2243/644/322/60/0/b9a9bb0_upload-1-uod44bdsz3vq-afp-20220709-32e46rg-v1-highres-rugbyujpnfra.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "A moins d’un an de la Coupe du monde de rugby, la surprenante éviction de William Servat du staff du XV de France",
+          "description": "Assistant du sélectionneur Fabien Galthié et entraîneur des avants depuis 2019, William Servat a été démis de ses fonctions vendredi. Lors des derniers matchs, le XV de France était apparu en difficulté en mêlée, le secteur dont il était notamment chargé.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/12/a-moins-d-un-an-de-la-coupe-du-monde-de-rugby-la-surprenante-eviction-de-william-servat-du-staff-du-xv-de-france_6821185_3242.html"
         }
       ],
       "sourceCount": 1,
@@ -426,38 +1194,6 @@
       }
     },
     {
-      "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
-      "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
-      "description": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
-      "date": "2026-12-12T17:18:47+01:00",
-      "image": "https://www.franceinfo.fr/pictures/wt67NF8nVva8l4E9zr0xPMYNq_w/0x0:1200x675/432x243/filters:format(jpg)/2026/12/12/6b1d616749a4a413017542.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
-          "description": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead - TIKR.com",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2lBa0gwSFc0ZUotV1hrWHZIOU9iREJzb3B3ek84eVR4dy1XSHBqdm11OGZRekw3cE94OVZtM1lBSE9EQ0syWmVCMFRuU1RTeWdkbklmcnBpVlVneFZ6bWhFN3NqYU5UNkhFTkx5SXpNMlhMdWdYd1RmNGhDZTRFRmFHN3BtaHc2VnY1NVBKbDBQaFRUUkFGYXJDelFJNTBaX0NrdmsxNGg?oc=5",
       "description": "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead TIKR.com",
@@ -488,6 +1224,40 @@
         {
           "name": "TIKR.com",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHQ5OUY2OFA2bm5XWE1jWTh3elphTjdQSWFNYXd6VmJ2Q2JIS0hVcHpMdWV0aXhuN3JTdFVYVmF1U3lUT1B6NUdoN01neW1FRHVqZldMNVFiY2MtX0JncDRZdk9aWVQ4NXhXQ2xYVG5FQjB5WWZpb2xMTEo3T1ByVzBqUWI1RU1HUlBOZEZlaE9SaTRZNjExTmJzRGcyTjNId0pPRw?oc=5"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros - Cryptoast",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXd0Q3RZdl91Y05zMHctRUgtWDhpTkpicmN0Q0ZLcXZ5VHJTWFo5bkJ0UENJeHFMV29qSGhQYXlmMkxNVlBSanNmYTB3OThyV1lFNndwNFh0Q00xQ0x0RGVNdDVKUWJJZ0tyMHdDUGNOZGJ2T1Nrb1R5NUVpSWdhSjNlMG1ZeG8wOW9vNTduekZPTnNC?oc=5",
+      "description": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros Cryptoast",
+      "date": "2026-12-12T16:16:44+00:00",
+      "image": "",
+      "sourceName": "Cryptoast",
+      "language": "fr",
+      "category": "Financial markets and economics",
+      "aggregator": true,
+      "subgroup": "BNP Paribas",
+      "sourceCategory": "Financial markets and economics",
+      "section": "Financial",
+      "sectionReason": "content: BNP Paribas bank evidence",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros - Cryptoast",
+          "description": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros Cryptoast",
+          "sourceCategory": "Financial markets and economics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Cryptoast",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXd0Q3RZdl91Y05zMHctRUgtWDhpTkpicmN0Q0ZLcXZ5VHJTWFo5bkJ0UENJeHFMV29qSGhQYXlmMkxNVlBSanNmYTB3OThyV1lFNndwNFh0Q00xQ0x0RGVNdDVKUWJJZ0tyMHdDUGNOZGJ2T1Nrb1R5NUVpSWdhSjNlMG1ZeG8wOW9vNTduekZPTnNC?oc=5"
         }
       ],
       "sourceCount": 1,
@@ -1168,38 +1938,6 @@
       }
     },
     {
-      "title": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html",
-      "description": "Ce texte permet, quand il y a reconnaissance de catastrophe naturelle, d’utiliser des indemnités d’assurance non plus seulement pour reconstruire à l’identique, mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
-      "date": "2026-12-12T16:03:47+01:00",
-      "image": "https://img.lemde.fr/2026/12/12/988/0/5928/2964/644/322/60/0/7030881_upload-1-hrmk1je87fyw-afp-20261020-d3u73hh-v1-highres-franceweatherenvironmentflood.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
-          "description": "Ce texte permet, quand il y a reconnaissance de catastrophe naturelle, d’utiliser des indemnités d’assurance non plus seulement pour reconstruire à l’identique, mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Quatre déserteurs russes racontent l’horreur de la guerre de Poutine : « Plus d’une centaine de soldats sont morts dans mes bras »",
       "link": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html",
       "description": "Réfugiés en France après avoir fui le front ukrainien, quatre soldats russes ont accepté que le photographe russe Sergei Stroitelev, lui-même exilé en Europe, capture la réalité de leur nouvelle vie. Ils se sont confiés sur leurs parcours de désertion, et sur l’horreur de cette guerre qui les hante. Des témoignages rares.",
@@ -1224,70 +1962,6 @@
         {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Pour les fêtes de Noël, l’Opéra de Paris multiplie les ballets",
-      "link": "https://www.lemonde.fr/culture/article/2026/12/12/pour-les-fetes-de-noel-l-opera-de-paris-multiplie-les-ballets_6821178_3246.html",
-      "description": "Les deux affiches intitulées « Rituels » et « Pulsations », ajustées avec soin par José Martinez, directeur de la danse, compilent six œuvres qui régalent de styles et d’univers aux antipodes, et survolent le temps de 1930 à 2026.",
-      "date": "2026-12-12T16:00:14+01:00",
-      "image": "https://img.lemde.fr/2026/12/11/833/0/5000/2500/644/322/60/0/c93dff7_upload-1-uek0js21kiuu-le-sacre-du-printemps-pina-baush-ballet-de-l-onp-c-yonathan-kellerman-onp-pg0314.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Pour les fêtes de Noël, l’Opéra de Paris multiplie les ballets",
-          "description": "Les deux affiches intitulées « Rituels » et « Pulsations », ajustées avec soin par José Martinez, directeur de la danse, compilent six œuvres qui régalent de styles et d’univers aux antipodes, et survolent le temps de 1930 à 2026.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/12/pour-les-fetes-de-noel-l-opera-de-paris-multiplie-les-ballets_6821178_3246.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Le tandem improbable d’Emmanuel Macron et Gilles Simeoni pour sauver le processus sur l’autonomie de la Corse",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/12/le-tandem-improbable-d-emmanuel-macron-et-gilles-simeoni-pour-sauver-le-processus-sur-l-autonomie-de-la-corse_6821177_823448.html",
-      "description": "Après le rejet du projet de loi constitutionnelle par le Sénat en octobre, le chef de l’Etat a réuni des élus corses à l’Elysée, mardi 8 décembre, et annoncé un texte réécrit d’ici à Noël, qui serait soumis au Parlement en janvier. Gilles Simeoni, son interlocuteur privilégié, est en première ligne.",
-      "date": "2026-12-12T16:00:11+01:00",
-      "image": "https://img.lemde.fr/2026/12/12/288/0/3455/1727/644/322/60/0/42a97bc_upload-1-wxwzewufbazq-afp-20261001-c9xl8zq-v1-highres-francecorsicaparliament.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Le tandem improbable d’Emmanuel Macron et Gilles Simeoni pour sauver le processus sur l’autonomie de la Corse",
-          "description": "Après le rejet du projet de loi constitutionnelle par le Sénat en octobre, le chef de l’Etat a réuni des élus corses à l’Elysée, mardi 8 décembre, et annoncé un texte réécrit d’ici à Noël, qui serait soumis au Parlement en janvier. Gilles Simeoni, son interlocuteur privilégié, est en première ligne.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/le-tandem-improbable-d-emmanuel-macron-et-gilles-simeoni-pour-sauver-le-processus-sur-l-autonomie-de-la-corse_6821177_823448.html"
         }
       ],
       "sourceCount": 1,
@@ -1384,40 +2058,6 @@
         {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/politique/article/2026/12/12/en-deplacement-a-mayotte-marine-le-pen-juge-necessaire-d-elever-la-voix-a-l-egard-des-comores-pour-lutter-contre-l-immigration-clandestine_6821153_823449.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros - Cryptoast",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXd0Q3RZdl91Y05zMHctRUgtWDhpTkpicmN0Q0ZLcXZ5VHJTWFo5bkJ0UENJeHFMV29qSGhQYXlmMkxNVlBSanNmYTB3OThyV1lFNndwNFh0Q00xQ0x0RGVNdDVKUWJJZ0tyMHdDUGNOZGJ2T1Nrb1R5NUVpSWdhSjNlMG1ZeG8wOW9vNTduekZPTnNC?oc=5",
-      "description": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros Cryptoast",
-      "date": "2026-12-12T14:56:28+00:00",
-      "image": "",
-      "sourceName": "Cryptoast",
-      "language": "fr",
-      "category": "Financial markets and economics",
-      "aggregator": true,
-      "subgroup": "BNP Paribas",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: BNP Paribas bank evidence",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros - Cryptoast",
-          "description": "Arnaque au faux conseiller et applications crypto : pourquoi BNP Paribas ne remboursera pas 49 950 euros Cryptoast",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Cryptoast",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXd0Q3RZdl91Y05zMHctRUgtWDhpTkpicmN0Q0ZLcXZ5VHJTWFo5bkJ0UENJeHFMV29qSGhQYXlmMkxNVlBSanNmYTB3OThyV1lFNndwNFh0Q00xQ0x0RGVNdDVKUWJJZ0tyMHdDUGNOZGJ2T1Nrb1R5NUVpSWdhSjNlMG1ZeG8wOW9vNTduekZPTnNC?oc=5"
         }
       ],
       "sourceCount": 1,
@@ -1970,70 +2610,6 @@
       }
     },
     {
-      "title": "Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie",
-      "link": "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html#xtor=RSS-3-[lestitres]",
-      "description": "La ville de Baric a été totalement évacuée alors que les premiers secours constatent les dégâts et vérifient s'il n'y a pas de victimes sous les décombres.",
-      "date": "2026-12-12T15:04:42+01:00",
-      "image": "https://www.franceinfo.fr/pictures/cQhDRhO8S6pTfVY8RuSkDFD-rLg/0x126:1200x801/432x243/filters:format(jpg)/2026/12/12/6b1d2fbbe425f801913532.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Les photos et vidéos impressionnantes de l'explosion meurtrière dans une usine d'armement en Serbie",
-          "description": "La ville de Baric a été totalement évacuée alors que les premiers secours constatent les dégâts et vérifient s'il n'y a pas de victimes sous les décombres.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/en-images-les-photos-et-videos-impressionnantes-de-l-explosion-dans-une-usine-d-armement-en-serbie-qui-a-fait-au-moins-1-000-blesses_8326482.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Des manifestations organisées pour \"débrancher CNews\" dans plusieurs villes de France samedi",
-      "link": "https://www.franceinfo.fr/economie/medias/des-manifestations-organisees-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi_8326710.html#xtor=RSS-3-[lestitres]",
-      "description": "Les organisateurs, réunis au sein d'une coalition baptisée \"CMort\", veulent une manifestation \"solennelle, pour honorer les victimes du racisme, mais également festive\".",
-      "date": "2026-12-12T15:03:54+01:00",
-      "image": "https://www.franceinfo.fr/pictures/b-gARJS3cMfw2zfYKqnlwbXklco/0x125:1200x800/432x243/filters:format(jpg)/2026/12/12/6b1d525925fde042362122.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Des manifestations organisées pour \"débrancher CNews\" dans plusieurs villes de France samedi",
-          "description": "Les organisateurs, réunis au sein d'une coalition baptisée \"CMort\", veulent une manifestation \"solennelle, pour honorer les victimes du racisme, mais également festive\".",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/medias/des-manifestations-organisees-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi_8326710.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Iran expands attacks to throttle Gulf oil exports",
       "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
       "description": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
@@ -2290,38 +2866,6 @@
       }
     },
     {
-      "title": "Le retour des « bonnes manières », vues comme un atout social précieux : « Quand je rentre dans mon village, je me tiens bien droit à table »",
-      "link": "https://www.lemonde.fr/m-perso/article/2026/12/12/le-retour-des-bonnes-manieres-vues-comme-un-atout-social-precieux-quand-je-rentre-dans-mon-village-je-me-tiens-bien-droit-a-table_6821169_4497916.html",
-      "description": "Alors que la bienséance bourgeoise occupe une place marginale dans nos sociétés modernes, elle fait l’objet d’un regain d’intérêt chez ceux qui y voient un héritage à défendre ou une façon d’étayer leur CV. Des coachs et influenceurs essaiment, multipliant les ateliers et les tutoriels sur les réseaux sociaux.",
-      "date": "2026-12-12T14:30:06+01:00",
-      "image": "https://img.lemde.fr/2026/12/10/275/0/2756/1378/644/322/60/0/a27018b_upload-1-p0ztlcbnv33x-200x140-les-bonnes-manie-res-cmjn.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Le retour des « bonnes manières », vues comme un atout social précieux : « Quand je rentre dans mon village, je me tiens bien droit à table »",
-          "description": "Alors que la bienséance bourgeoise occupe une place marginale dans nos sociétés modernes, elle fait l’objet d’un regain d’intérêt chez ceux qui y voient un héritage à défendre ou une façon d’étayer leur CV. Des coachs et influenceurs essaiment, multipliant les ateliers et les tutoriels sur les réseaux sociaux.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/m-perso/article/2026/12/12/le-retour-des-bonnes-manieres-vues-comme-un-atout-social-precieux-quand-je-rentre-dans-mon-village-je-me-tiens-bien-droit-a-table_6821169_4497916.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Pour les fêtes, cuisinez comme \"Zelda\", \"Harry Potter\" et les héros de vos séries préférées",
       "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/pour-les-fetes-cuisinez-comme-zelda-harry-potter-et-les-heros-de-vos-series-preferees_8323566.html#xtor=RSS-3-[lestitres]",
       "description": "Des recettes inspirées de \"Zelda\", \"Harry Potter\" ou de vos séries préférées, une plongée dans les cuisines des animés japonais… Et si les univers de la pop culture se retrouvaient aussi dans vos assiettes pour les fêtes de fin d’année ? Voici cinq livres pour mêler le plaisir de cuisiner et la passion pour la fiction.",
@@ -2442,38 +2986,6 @@
         {
           "name": "Bloomberg",
           "url": "https://www.bloomberg.com/news/videos/2026-12-12/why-america-s-biggest-law-firms-keep-collapsing-video"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "En France, la difficile course aux petits réacteurs nucléaires",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
-      "description": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter d’importants obstacles techniques et financiers.",
-      "date": "2026-12-12T14:00:20+01:00",
-      "image": "https://img.lemde.fr/2026/12/11/50/0/1672/836/644/322/60/0/79a133f_upload-1-hj1n34vr2mse-dfdf.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "En France, la difficile course aux petits réacteurs nucléaires",
-          "description": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter d’importants obstacles techniques et financiers.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html"
         }
       ],
       "sourceCount": 1,
@@ -2666,38 +3178,6 @@
         {
           "name": "Ars Technica",
           "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Ce que l’on sait de l’attaque armée près d’une mosquée de Milwaukee, aux Etats-Unis",
-      "link": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-de-l-attaque-armee-pres-d-une-mosquee-de-milwaukee-aux-etats-unis_6821161_3210.html",
-      "description": "Le tireur, âgé de 19 ans, portait une croix gammée sur son gilet pare-balles. Les faits se sont déroulés en début d’après-midi aux abords du centre islamique Dawah, alors qu’une prière collective se tenait à l’intérieur du bâtiment.",
-      "date": "2026-12-12T13:03:31+01:00",
-      "image": "https://img.lemde.fr/2026/12/12/289/0/3463/1731/644/322/60/0/0fb4dd8_ftp-1-7llzg3ex56xx-38bee0db3da44758af3054413c08c3be-1-e40ef9b8385740cc9a56a37175b6b1a0.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Ce que l’on sait de l’attaque armée près d’une mosquée de Milwaukee, aux Etats-Unis",
-          "description": "Le tireur, âgé de 19 ans, portait une croix gammée sur son gilet pare-balles. Les faits se sont déroulés en début d’après-midi aux abords du centre islamique Dawah, alors qu’une prière collective se tenait à l’intérieur du bâtiment.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-de-l-attaque-armee-pres-d-une-mosquee-de-milwaukee-aux-etats-unis_6821161_3210.html"
         }
       ],
       "sourceCount": 1,
@@ -2930,38 +3410,6 @@
       }
     },
     {
-      "title": "\"La Grande Vague\" d'Hokusai vendue 2,7 millions d'euros aux enchères à Paris",
-      "link": "https://www.franceinfo.fr/culture/arts-expos/peinture/la-grande-vague-d-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_8326602.html#xtor=RSS-3-[lestitres]",
-      "description": "Elle appartient à la série des \"Trente-six vues du mont Fuji\" qui obtient un grand succès.",
-      "date": "2026-12-12T12:51:10+01:00",
-      "image": "https://www.franceinfo.fr/pictures/8azJ3-Bv0ydg9x2h4_jFU3W6XtM/0x0:5580x3138/432x243/filters:format(jpg)/2026/12/12/6b1d30f3e72fb989068468.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "\"La Grande Vague\" d'Hokusai vendue 2,7 millions d'euros aux enchères à Paris",
-          "description": "Elle appartient à la série des \"Trente-six vues du mont Fuji\" qui obtient un grand succès.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/culture/arts-expos/peinture/la-grande-vague-d-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_8326602.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
       "link": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
       "description": "Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor",
@@ -3018,70 +3466,6 @@
         {
           "name": "POLITICO Europe",
           "url": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "De \"The Bear\" à \"Ted Lasso\", huit épisodes de séries où les fêtes ne se passent pas toujours comme prévu",
-      "link": "https://www.franceinfo.fr/culture/series/de-the-bear-a-ted-lasso-huit-episodes-de-series-ou-les-fetes-ne-se-passent-pas-toujours-comme-prevu_8313156.html#xtor=RSS-3-[lestitres]",
-      "description": "Des tablées familiales explosives aux réveillons qui virent au cauchemar… Quand les fêtes sont mises en scène avec drôlerie ou cruauté.",
-      "date": "2026-12-12T12:42:05+01:00",
-      "image": "https://www.franceinfo.fr/pictures/7Er1WbZAbJbFPB6ebNhDONJya3A/0x0:1472x828/432x243/filters:format(jpg)/2026/12/03/6b11aa248b92c272293159.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "De \"The Bear\" à \"Ted Lasso\", huit épisodes de séries où les fêtes ne se passent pas toujours comme prévu",
-          "description": "Des tablées familiales explosives aux réveillons qui virent au cauchemar… Quand les fêtes sont mises en scène avec drôlerie ou cruauté.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/culture/series/de-the-bear-a-ted-lasso-huit-episodes-de-series-ou-les-fetes-ne-se-passent-pas-toujours-comme-prevu_8313156.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Moment blast rips through Serbia explosives factory",
-      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "description": "A number of people are dead and hundreds injured, local officials say.",
-      "date": "2026-12-12T11:33:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Moment blast rips through Serbia explosives factory",
-          "description": "A number of people are dead and hundreds injured, local officials say.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "sourceCount": 1,
@@ -3474,38 +3858,6 @@
       }
     },
     {
-      "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
-      "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
-      "description": "Companies report panic-buying and travel cancellations following weeks of computer outages",
-      "date": "2026-12-12T11:00:08+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdab2957b-3967-470e-8672-e1569e3ab969.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "sourceName": "Financial Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
-          "description": "Companies report panic-buying and travel cancellations following weeks of computer outages",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
       "link": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "description": "“There is hardly a house that hasn't been damaged” in the town of Barič, near Belgrade, a Serbian official said.",
@@ -3730,38 +4082,6 @@
       }
     },
     {
-      "title": "PSG-Paris FC : pourquoi le club de la famille Arnault connaît une ascension plus rapide que prévu",
-      "link": "https://www.lemonde.fr/sport/article/2026/12/12/psg-paris-fc-pourquoi-le-club-de-la-famille-arnault-connait-une-ascension-plus-rapide-que-prevu_6821151_3242.html",
-      "description": "Le PFC défie le double champion d’Europe en Ligue 1, samedi, au Parc des Princes. Surprenante 3ᵉ de première division, l’équipe de la capitale s’est installée rapidement parmi les cadors du championnat, pour des raisons à la fois sportives et financières.",
-      "date": "2026-12-12T11:00:22+01:00",
-      "image": "https://img.lemde.fr/2026/11/22/415/0/4610/2305/644/322/60/0/0a0bb68_ftp-1-hcd4xklthikh-2026-11-22t151941z-1344335378-up1embm16kqzp-rtrmadp-3-soccer-france-par-sco.JPG",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "PSG-Paris FC : pourquoi le club de la famille Arnault connaît une ascension plus rapide que prévu",
-          "description": "Le PFC défie le double champion d’Europe en Ligue 1, samedi, au Parc des Princes. Surprenante 3ᵉ de première division, l’équipe de la capitale s’est installée rapidement parmi les cadors du championnat, pour des raisons à la fois sportives et financières.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/12/psg-paris-fc-pourquoi-le-club-de-la-famille-arnault-connait-une-ascension-plus-rapide-que-prevu_6821151_3242.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Qui sont les «nouveaux philosémites»",
       "link": "https://www.mediapart.fr/journal/culture-et-idees/121226/qui-sont-les-nouveaux-philosemites",
       "description": "Un ouvrage collectif dirigé par la chercheuse Edith Bruder explore les ressorts souvent troubles du «philosémitisme» contemporain. Une «enquête mondiale» qui mène de la Chine à l’Inde, des milieux évangéliques états-uniens aux communautés igbo du Nigeria.",
@@ -3794,38 +4114,6 @@
       }
     },
     {
-      "title": "L'hommage national à Ginette Kolinka, rescapée d'Auschwitz, aura lieu jeudi 17 décembre aux Invalides",
-      "link": "https://www.franceinfo.fr/politique/l-hommage-national-a-ginette-kolinka-rescapee-d-auschwitz-aura-lieu-jeudi-17-decembre-aux-invalides_8326428.html#xtor=RSS-3-[lestitres]",
-      "description": "La cérémonie sera présidée par Emmanuel Macron. Ginette Kolinka, née Cherkasky, avait été arrêtée en mars 1944 à Avignon, à l'âge de 19 ans, par la Gestapo, avant d'être déportée dans le camp d'extermination d'Auschwitz, en Pologne.",
-      "date": "2026-12-12T10:27:19+01:00",
-      "image": "https://www.franceinfo.fr/pictures/LRvU680uNoNt1vvGgEufJ1DREtI/0x94:1799x1105/432x243/filters:format(jpg)/2026/12/12/6b1d1318d225f688107076.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "Poland",
-      "sectionReason": "content: Poland subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "L'hommage national à Ginette Kolinka, rescapée d'Auschwitz, aura lieu jeudi 17 décembre aux Invalides",
-          "description": "La cérémonie sera présidée par Emmanuel Macron. Ginette Kolinka, née Cherkasky, avait été arrêtée en mars 1944 à Avignon, à l'âge de 19 ans, par la Gestapo, avant d'être déportée dans le camp d'extermination d'Auschwitz, en Pologne.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/l-hommage-national-a-ginette-kolinka-rescapee-d-auschwitz-aura-lieu-jeudi-17-decembre-aux-invalides_8326428.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Prof. Jędrzejewski: nowej ustawy medialnej nie będzie. I dobrze",
       "link": "https://wyborcza.pl/7,75398,33175284,prof-jedrzejewski-nowej-ustawy-medialnej-nie-bedzie-i-dobrze.html",
       "description": "Projekt pomija m.in. sztuczną inteligencję, nie wymaga przejrzystości algorytmów, nie ma też jasnych progów, od których influencerzy podlegają obowiązkom dostawców usług medialnych.",
@@ -3850,72 +4138,6 @@
         {
           "name": "Gazeta Wyborcza",
           "url": "https://wyborcza.pl/7,75398,33175284,prof-jedrzejewski-nowej-ustawy-medialnej-nie-bedzie-i-dobrze.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "BNP Paribas India Signs Rs. 550 Crore Office Leasing Deal in Chennai - Realty Plus Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSnRpdVBIRU95NGduYmJIM3hDLTREVVV4MmJZRjFLbEpFZGhTWnVtLVNxbllyTVVRbFhrcm5uZ042Yi1pdUlWZGR6NXNlaDNVMXJEQ0FXQUdGSTkzNlBVV3hxS0V3UFZaTDFhbzNiUmttS0EtLTZYay1aTTR6QVgyNHRTeUpqMS1GakNvUVlLNUtHcmNTbGZKeEdqVnNvcU90OHFnaHA2UERqSThuZWtGMVROM1NOX3ZuRnRN?oc=5",
-      "description": "BNP Paribas India Signs Rs. 550 Crore Office Leasing Deal in Chennai Realty Plus Magazine",
-      "date": "2026-12-12T09:23:48+00:00",
-      "image": "",
-      "sourceName": "Realty Plus Magazine",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "aggregator": true,
-      "subgroup": "BNP Paribas",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: BNP Paribas bank evidence",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "BNP Paribas India Signs Rs. 550 Crore Office Leasing Deal in Chennai - Realty Plus Magazine",
-          "description": "BNP Paribas India Signs Rs. 550 Crore Office Leasing Deal in Chennai Realty Plus Magazine",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Realty Plus Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSnRpdVBIRU95NGduYmJIM3hDLTREVVV4MmJZRjFLbEpFZGhTWnVtLVNxbllyTVVRbFhrcm5uZ042Yi1pdUlWZGR6NXNlaDNVMXJEQ0FXQUdGSTkzNlBVV3hxS0V3UFZaTDFhbzNiUmttS0EtLTZYay1aTTR6QVgyNHRTeUpqMS1GakNvUVlLNUtHcmNTbGZKeEdqVnNvcU90OHFnaHA2UERqSThuZWtGMVROM1NOX3ZuRnRN?oc=5"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "'That hurts a lot' - emotional Joshua reflects on beating Fury",
-      "link": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss",
-      "description": "Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.",
-      "date": "2026-12-12T09:12:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09aa/live/6c55ee00-f60b-11f1-a11e-7d1d67700488.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "'That hurts a lot' - emotional Joshua reflects on beating Fury",
-          "description": "Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss"
         }
       ],
       "sourceCount": 1,
@@ -4436,38 +4658,6 @@
       }
     },
     {
-      "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
-      "description": "La demande de courant de la part des centres de données prévus au Royaume-Uni dépasse les capacités du réseau. Plusieurs opérateurs ont déjà jeté l’éponge.",
-      "date": "2026-12-12T07:00:11+01:00",
-      "image": "https://img.lemde.fr/2026/12/09/393/0/5574/2787/644/322/60/0/94ff41c_upload-1-dspcd1tcvbzn-2026-04-24t050156z-1050311995-rc20dkalf28m-rtrmadp-3-britain-data-centers-power.JPG",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
-          "description": "La demande de courant de la part des centres de données prévus au Royaume-Uni dépasse les capacités du réseau. Plusieurs opérateurs ont déjà jeté l’éponge.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Bogucki poucza rząd, a ja czytam uzasadnienie weta prezydenta. I nie mogę wyjść ze zdumienia",
       "link": "https://wyborcza.pl/7,75968,33175260,weta-nawrockiego-pod-lupa-30-klamstw-i-manipulacji-czyli-jak.html",
       "description": "Przeanalizowałem dokładnie uzasadnienie weta prezydenta Nawrockiego do jednej ustawy. Znalazłem w nim 30 nieprawdziwych informacji, manipulacji i insynuacji.",
@@ -4716,6 +4906,38 @@
         {
           "name": "Financial Times",
           "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
+      "description": "En quelques années seulement, l’intelligence artificielle s’est immiscée dans toutes nos projections, des plus intimes aux plus structurelles. Une révolution imposée par les milliardaires de la tech à leur profit, en faisant fi du choix démocratique.",
+      "date": "2026-12-12T06:00:21+01:00",
+      "image": "https://img.lemde.fr/2026/12/10/753/0/2539/1269/644/322/60/0/004ca9d_upload-1-76a8qcmdjk2x-monde-idees-ia-futur-300dpi.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "Financial",
+      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
+          "description": "En quelques années seulement, l’intelligence artificielle s’est immiscée dans toutes nos projections, des plus intimes aux plus structurelles. Une révolution imposée par les milliardaires de la tech à leur profit, en faisant fi du choix démocratique.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html"
         }
       ],
       "sourceCount": 1,
@@ -5142,38 +5364,6 @@
       }
     },
     {
-      "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
-      "description": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge.",
-      "date": "2026-12-12T00:48:35+00:00",
-      "image": "",
-      "sourceName": "Bloomberg",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "feed category fallback: Financial markets and economics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-          "description": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished",
       "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
       "description": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
@@ -5358,38 +5548,6 @@
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
-      "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
-      "description": "US president says Russian leader to pause fighting after ‘productive’ phone call",
-      "date": "2026-12-11T23:30:33+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd3b31037-f962-4705-837d-42fd61fbf558.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "sourceName": "Financial Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
-          "description": "US president says Russian leader to pause fighting after ‘productive’ phone call",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
         }
       ],
       "sourceCount": 1,
@@ -6070,38 +6228,6 @@
       }
     },
     {
-      "title": "Cyber security stocks soar as AI fears mount",
-      "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
-      "description": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
-      "date": "2026-12-11T21:00:06+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa97f7694-ffe3-437f-b7bc-ed44c4674a87.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "sourceName": "Financial Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Cyber security stocks soar as AI fears mount",
-          "description": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
@@ -6326,70 +6452,6 @@
       }
     },
     {
-      "title": "The Verge’s 2026 holiday gift guide",
-      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
-      "date": "2026-12-11T15:00:00-05:00",
-      "image": "",
-      "sourceName": "The Verge",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "feed category fallback: Technology, AI and science",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "The Verge’s 2026 holiday gift guide",
-          "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "description": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]",
-      "date": "2026-12-11T15:00:00-05:00",
-      "image": "",
-      "sourceName": "The Verge",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "feed category fallback: Technology, AI and science",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-          "description": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
       "link": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
       "description": "This week, state epidemiologists announced a unified definition for measles deaths.",
@@ -6606,38 +6668,6 @@
         {
           "name": "Mediapart",
           "url": "https://www.mediapart.fr/journal/politique/111226/convoque-par-la-justice-apres-un-signalement-du-rn-eric-coquerel-denonce-une-procedure-ahurissante"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Port du calot à l’hôpital: «On est de plus en plus d’étudiantes en médecine racisées, ils veulent nous neutraliser»",
-      "link": "https://www.mediapart.fr/journal/france/111226/port-du-calot-l-hopital-est-de-plus-en-plus-d-etudiantes-en-medecine-racisees-ils-veulent-nous-neutraliser",
-      "description": "Le port permanent du calot est de plus en plus interprété comme un signe religieux à l’hôpital public. Tandis que les directions cherchent à l’interdire en dehors des blocs opératoires, des étudiantes en médecine perçues comme ou de confession musulmanes racontent les humiliations qu’elles subissent.",
-      "date": "2026-12-11T20:10:48+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-calot.jpg",
-      "sourceName": "Mediapart",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Port du calot à l’hôpital: «On est de plus en plus d’étudiantes en médecine racisées, ils veulent nous neutraliser»",
-          "description": "Le port permanent du calot est de plus en plus interprété comme un signe religieux à l’hôpital public. Tandis que les directions cherchent à l’interdire en dehors des blocs opératoires, des étudiantes en médecine perçues comme ou de confession musulmanes racontent les humiliations qu’elles subissent.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/111226/port-du-calot-l-hopital-est-de-plus-en-plus-d-etudiantes-en-medecine-racisees-ils-veulent-nous-neutraliser"
         }
       ],
       "sourceCount": 1,
@@ -7094,38 +7124,6 @@
       }
     },
     {
-      "title": "Marine Le Pen face au casse-tête de son pourvoi en cassation",
-      "link": "https://www.mediapart.fr/journal/france/111226/marine-le-pen-face-au-casse-tete-de-son-pourvoi-en-cassation",
-      "description": "La Cour de cassation a précisé jeudi qu’elle pourrait trancher le pourvoi de Marine Le Pen à quelques jours du premier tour de la présidentielle. Une perspective qui inquiète la candidate d’extrême droite, au point qu’elle envisage de se désister, de peur de se retrouver inéligible.",
-      "date": "2026-12-11T19:21:59+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/11/261211-img-le-calendrier-judiciaire-de-marine-le-pen-se-complique.jpg",
-      "sourceName": "Mediapart",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Marine Le Pen face au casse-tête de son pourvoi en cassation",
-          "description": "La Cour de cassation a précisé jeudi qu’elle pourrait trancher le pourvoi de Marine Le Pen à quelques jours du premier tour de la présidentielle. Une perspective qui inquiète la candidate d’extrême droite, au point qu’elle envisage de se désister, de peur de se retrouver inéligible.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/111226/marine-le-pen-face-au-casse-tete-de-son-pourvoi-en-cassation"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
       "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
       "description": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
@@ -7214,232 +7212,6 @@
         {
           "name": "POLITICO Europe",
           "url": "https://www.politico.eu/article/comment-david-lisnard-a-explose-sur-les-reseaux-sociaux/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Szklana wieża stanie w Berlinie. Ma upamiętnić miliony Polaków",
-      "link": "https://wyborcza.pl/7,75399,33176882,szklana-wieza-stanie-w-berlinie-ma-upamietnic-miliony-polakow.html",
-      "description": "Jury złożone z przedstawicieli Niemiec i Polski wybrało projekt pomnika upamiętniającego polskie ofiary II wojny światowej i niemieckiej okupacji Polski. Zwyciężczynią została architektka Natalia Romik z Warszawy.",
-      "date": "2026-12-11T17:55:00+00:00",
-      "image": "",
-      "sourceName": "Gazeta Wyborcza",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "content: Poland subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Szklana wieża stanie w Berlinie. Ma upamiętnić miliony Polaków",
-          "description": "Jury złożone z przedstawicieli Niemiec i Polski wybrało projekt pomnika upamiętniającego polskie ofiary II wojny światowej i niemieckiej okupacji Polski. Zwyciężczynią została architektka Natalia Romik z Warszawy.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Gazeta Wyborcza",
-          "url": "https://wyborcza.pl/7,75399,33176882,szklana-wieza-stanie-w-berlinie-ma-upamietnic-miliony-polakow.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-      "description": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself. The article Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code appeared first on The Decoder.",
-      "date": "2026-12-11T17:47:29+00:00",
-      "image": "",
-      "sourceName": "The Decoder",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-          "description": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself. The article Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code appeared first on The Decoder.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-      "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-      "description": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-      "date": "2026-12-11T17:45:13+00:00",
-      "image": "",
-      "sourceName": "TechCrunch",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "feed category fallback: Technology, AI and science",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-          "description": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Health Care Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/health-care-roundup-market-talk-f12760d4?mod=rss_markets_main",
-      "description": "Find insight on Abbott Labs, Hanmi Pharmaceutical, GNI Group and more in the latest Market Talks covering health care.",
-      "date": "2026-12-11T17:29:00+00:00",
-      "image": "https://images.wsj.net/im-07626629",
-      "sourceName": "The Wall Street Journal",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "feed category fallback: Financial markets and economics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Health Care Roundup: Market Talk",
-          "description": "Find insight on Abbott Labs, Hanmi Pharmaceutical, GNI Group and more in the latest Market Talks covering health care.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/business/health-care-roundup-market-talk-f12760d4?mod=rss_markets_main"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Trump po \"konstruktywnej\" rozmowie z Putinem. Jest decyzja o świątecznym zawieszeniu broni",
-      "link": "https://wyborcza.pl/7,75399,33176831,trump-po-konstruktywnej-rozmowie-z-putinem-jest-decyzja-o.html",
-      "description": "Władimir Putin zgodził się na tymczasowe zawieszeni broni - poinformował w piątek wieczorem czasu polskiego prezydent USA Donald Trump. Miałoby ono obowiązywać pod koniec grudnia oraz w pierwszych dniach nowego roku.",
-      "date": "2026-12-11T17:20:00+00:00",
-      "image": "",
-      "sourceName": "Gazeta Wyborcza",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "content: Poland subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Trump po \"konstruktywnej\" rozmowie z Putinem. Jest decyzja o świątecznym zawieszeniu broni",
-          "description": "Władimir Putin zgodził się na tymczasowe zawieszeni broni - poinformował w piątek wieczorem czasu polskiego prezydent USA Donald Trump. Miałoby ono obowiązywać pod koniec grudnia oraz w pierwszych dniach nowego roku.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Gazeta Wyborcza",
-          "url": "https://wyborcza.pl/7,75399,33176831,trump-po-konstruktywnej-rozmowie-z-putinem-jest-decyzja-o.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "BNP Paribas prévoit de supprimer 120 postes dans sa banque d'investissement en France - MoneyVox",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeWJSeDRteEp0dDZ6YUNKbkt0ZFZTZjRST2g5cHJwdmw3LU1FSGZvaTVHdHM2YWdZNks1RGxtSVEycWVnd1Y4TXRsSlJhQlk4QS1JWG03Umo4amtqNmFUZnpjQkYxNHp6WDA0T3U1QU1fdUtucDlNNjBJdFlxdEhZUURwYjFjOE9WMDRldDFSUlJRTVYxWVg3LWdQaWY0X1JseTdzWS1yc3pTMWE2Mm1GZWpIVUxKeF9HaXZneWJaeThoOTkxSVBoOEpBVUU?oc=5",
-      "description": "BNP Paribas prévoit de supprimer 120 postes dans sa banque d'investissement en France MoneyVox",
-      "date": "2026-12-11T17:19:26+00:00",
-      "image": "",
-      "sourceName": "MoneyVox",
-      "language": "fr",
-      "category": "Financial markets and economics",
-      "aggregator": true,
-      "subgroup": "BNP Paribas",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: BNP Paribas bank evidence",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "BNP Paribas prévoit de supprimer 120 postes dans sa banque d'investissement en France - MoneyVox",
-          "description": "BNP Paribas prévoit de supprimer 120 postes dans sa banque d'investissement en France MoneyVox",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "MoneyVox",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeWJSeDRteEp0dDZ6YUNKbkt0ZFZTZjRST2g5cHJwdmw3LU1FSGZvaTVHdHM2YWdZNks1RGxtSVEycWVnd1Y4TXRsSlJhQlk4QS1JWG03Umo4amtqNmFUZnpjQkYxNHp6WDA0T3U1QU1fdUtucDlNNjBJdFlxdEhZUURwYjFjOE9WMDRldDFSUlJRTVYxWVg3LWdQaWY0X1JseTdzWS1yc3pTMWE2Mm1GZWpIVUxKeF9HaXZneWJaeThoOTkxSVBoOEpBVUU?oc=5"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Dwóch polskich obywateli z wyrokiem na Łotwie. W tle transport migrantów",
-      "link": "https://wyborcza.pl/7,75399,33176823,dwoch-polskich-obywateli-z-wyrokiem-na-lotwie-w-tle-transport.html",
-      "description": "Sąd Rejonowy Łatgalii uznał dwóch Polaków za winnych nielegalnego przetransportowanie czterech obywateli Bangladeszu. Obcokrajowcy wcześniej przekroczyli granicę z Białorusią i zmierzali do jednego z unijnych krajów.",
-      "date": "2026-12-11T16:58:00+00:00",
-      "image": "",
-      "sourceName": "Gazeta Wyborcza",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "content: Poland subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Dwóch polskich obywateli z wyrokiem na Łotwie. W tle transport migrantów",
-          "description": "Sąd Rejonowy Łatgalii uznał dwóch Polaków za winnych nielegalnego przetransportowanie czterech obywateli Bangladeszu. Obcokrajowcy wcześniej przekroczyli granicę z Białorusią i zmierzali do jednego z unijnych krajów.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Gazeta Wyborcza",
-          "url": "https://wyborcza.pl/7,75399,33176823,dwoch-polskich-obywateli-z-wyrokiem-na-lotwie-w-tle-transport.html"
         }
       ],
       "sourceCount": 1,
