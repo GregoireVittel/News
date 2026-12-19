@@ -531,13 +531,13 @@
     "2026-12-19": {
       "publishers": 25,
       "sections": {
-        "Financial": 35,
-        "France": 42,
-        "Poland": 12,
-        "Technology": 51,
-        "World": 57
+        "Financial": 33,
+        "France": 44,
+        "Poland": 10,
+        "Technology": 47,
+        "World": 55
       },
-      "total": 197
+      "total": 189
     }
   },
   "schemaVersion": 1

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T19:57:30+01:00",
+  "generatedAt": "2026-12-19T20:57:34+01:00",
   "sections": [
     "Poland",
     "France",
@@ -9,6 +9,230 @@
     "Financial"
   ],
   "articles": [
+    {
+      "title": "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant",
+      "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]",
+      "description": "Des dizaines de milliers de personnes ont défilé samedi dans toute la France pour protester notamment contre la vie chère.",
+      "date": "2026-12-19T20:41:06+01:00",
+      "image": "https://www.franceinfo.fr/pictures/OKliRCQWXC4ShRt47kOezotFURU/0x255:6615x3976/432x243/filters:format(jpg)/2026/12/19/6b26c7b41c0d6644678027.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Mobilisation du 19 décembre : 73 000 manifestants en France selon la police, 100 000 selon un syndicat étudiant",
+          "description": "Des dizaines de milliers de personnes ont défilé samedi dans toute la France pour protester notamment contre la vie chère.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "description": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+      "date": "2026-12-19T19:27:45+00:00",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "description": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "description": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+      "date": "2026-12-19T19:21:33+00:00",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+          "description": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Mobilisation du 19 décembre : \"C'est un triste constat pour la démocratie\", selon la Coordination nationale des Gilets jaunes",
+      "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-un-triste-constat-pour-la-democratie-selon-la-coordination-nationale-des-gilets-jaunes_8336829.html#xtor=RSS-3-[lestitres]",
+      "description": "La Coordination nationale des Gilets jaunes dénonce un \"musellement\" du mouvement social.",
+      "date": "2026-12-19T20:19:41+01:00",
+      "image": "https://www.franceinfo.fr/pictures/25o3O-wS-nAlz7JlFVADjtNQSQs/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/19/6b26d8a573d00161692448.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Mobilisation du 19 décembre : \"C'est un triste constat pour la démocratie\", selon la Coordination nationale des Gilets jaunes",
+          "description": "La Coordination nationale des Gilets jaunes dénonce un \"musellement\" du mouvement social.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-un-triste-constat-pour-la-democratie-selon-la-coordination-nationale-des-gilets-jaunes_8336829.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "EN DIRECT, mobilisations du 19 décembre : Laurent Nunez estime que les forces de sécurité ont « rempli » leur mission, et maintient la vigilance « toute la soirée et la nuit »",
+      "link": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-laurent-nunez-estime-que-les-forces-de-securite-ont-rempli-leur-mission-et-maintient-la-vigilance-toute-la-soiree-et-la-nuit_6823412_823448.html",
+      "description": "Cela a été « extrêmement compliqué » mais « on a évité les débordements, les pillages, les exactions », s’est félicité le ministre de l’intérieur, lors d’une conférence de presse en début de soirée. Au total, 662 interpellations ont eu lieu dans toute la France, a-t-il précisé.",
+      "date": "2026-12-19T20:16:44+01:00",
+      "image": "https://img.lemde.fr/2026/12/19/452/0/5423/2711/644/322/60/0/131c639_ftp-1-kdgojvvj4ltg-afp-e2zq9gy.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "EN DIRECT, mobilisations du 19 décembre : Laurent Nunez estime que les forces de sécurité ont « rempli » leur mission, et maintient la vigilance « toute la soirée et la nuit »",
+          "description": "Cela a été « extrêmement compliqué » mais « on a évité les débordements, les pillages, les exactions », s’est félicité le ministre de l’intérieur, lors d’une conférence de presse en début de soirée. Au total, 662 interpellations ont eu lieu dans toute la France, a-t-il précisé.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-laurent-nunez-estime-que-les-forces-de-securite-ont-rempli-leur-mission-et-maintient-la-vigilance-toute-la-soiree-et-la-nuit_6823412_823448.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Le dessinateur François Walthéry, créateur de \"Natacha\" et figure majeure de l’histoire du Journal \"Spirou\", est mort à l'âge de 80 ans",
+      "link": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
+      "description": "L'artiste a fait rayonner la bande dessinée franco-belge notamment grâce à Natacha, une hôtesse de l'air qui incarne l'aventure au féminin depuis plus de cinquante ans.",
+      "date": "2026-12-19T20:06:03+01:00",
+      "image": "https://www.franceinfo.fr/pictures/r2fGqYUgYrBMxDSLP8ZJGK6LCIw/0x0:3801x2138/432x243/filters:format(jpg)/2026/12/19/6b26d450e8299732918602.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Le dessinateur François Walthéry, créateur de \"Natacha\" et figure majeure de l’histoire du Journal \"Spirou\", est mort à l'âge de 80 ans",
+          "description": "L'artiste a fait rayonner la bande dessinée franco-belge notamment grâce à Natacha, une hôtesse de l'air qui incarne l'aventure au féminin depuis plus de cinquante ans.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"",
+      "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
+      "description": "Le ministre de l'Intérieur a déclaré lors d'un point presse que 662 personnes ont été interpellées samedi en marge des manifestations dans toute la France contre la vie chère.",
+      "date": "2026-12-19T20:03:12+01:00",
+      "image": "https://www.franceinfo.fr/pictures/S5-Wj-WmtibVr625X-dMmMxKVQE/0x157:4943x2937/432x243/filters:format(jpg)/2026/12/19/6b26d42f87a05139380015.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"",
+          "description": "Le ministre de l'Intérieur a déclaré lors d'un point presse que 662 personnes ont été interpellées samedi en marge des manifestations dans toute la France contre la vie chère.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
     {
       "title": "Les Etats-Unis accusent la Russie d'être à l'origine des explosions de l'usine de TNT en Serbie",
       "link": "https://www.lesechos.fr/monde/europe/les-etats-unis-accusent-la-russie-detre-a-lorigine-des-explosions-de-lusine-de-tnt-en-serbie-2268840",
@@ -106,30 +330,30 @@
       }
     },
     {
-      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "description": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
-      "date": "2026-12-19T18:39:05+00:00",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
-      "sourceName": "The New York Times",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "description": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "date": "2026-12-19T18:46:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg",
+      "sourceName": "BBC News",
       "language": "en",
       "category": "Global news and geopolitics",
       "sourceCategory": "Global news and geopolitics",
       "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
       "classification": {
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "description": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+          "title": "Donnarumma slips up again to leave questions over Man City keeper",
+          "description": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
           "sourceCategory": "Global news and geopolitics"
         }
       },
       "sources": [
         {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "sourceCount": 1,
@@ -522,38 +746,6 @@
       }
     },
     {
-      "title": "Mobilisation du 19 décembre : 73 000 personnes ont manifesté dans toute la France, dont 5 500 à Paris, selon le ministère de l'Intérieur",
-      "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
-      "description": "Les appels à manifester samedi contre la vie chère se sont multipliés dans de nombreuses villes de France, notamment sur les réseaux sociaux, émanant du mouvement des gilets jaunes et d'une partie des lycéens et des étudiants.",
-      "date": "2026-12-19T18:53:23+01:00",
-      "image": "https://www.franceinfo.fr/pictures/OKliRCQWXC4ShRt47kOezotFURU/0x255:6615x3976/432x243/filters:format(jpg)/2026/12/19/6b26c7b41c0d6644678027.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Mobilisation du 19 décembre : 73 000 personnes ont manifesté dans toute la France, dont 5 500 à Paris, selon le ministère de l'Intérieur",
-          "description": "Les appels à manifester samedi contre la vie chère se sont multipliés dans de nombreuses villes de France, notamment sur les réseaux sociaux, émanant du mouvement des gilets jaunes et d'une partie des lycéens et des étudiants.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Sofar Sounds Looks to Expand Global Concert Footprint",
       "link": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
       "description": "Sofar Sounds CEO Warren Webster joins Bloomberg This Weekend to discuss how growing demand for in-person experiences is fueling the company’s expansion of intimate concerts, singles events and unconventional music venues. Speaking with hosts David Gura and Christina Ruffini, Webster explains how Sofar Sounds is helping emerging artists reach new audiences beyond streaming algorithms while capitalizing on consumers’ desire for human connection in an increasingly digital world. (Source: Bloomberg)",
@@ -578,38 +770,6 @@
         {
           "name": "Bloomberg",
           "url": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
-      "description": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-      "date": "2026-12-19T17:35:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Jaissle's improving Newcastle are Premier League's best away team",
-          "description": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "sourceCount": 1,
@@ -1162,38 +1322,6 @@
       }
     },
     {
-      "title": "« Phony », sur Disney+ : la crise d’adolescence d’un jeune garçon en mal de mère",
-      "link": "https://www.lemonde.fr/culture/article/2026/12/19/phony-sur-disney-la-crise-d-adolescence-d-un-jeune-garcon-en-mal-de-mere_6823435_3246.html",
-      "description": "Entre « teen drama » et thriller paranoïaque, la fiction en huit épisodes, créée par Nick Paley, se révèle aussi singulière qu’attachante.",
-      "date": "2026-12-19T17:30:04+01:00",
-      "image": "https://img.lemde.fr/2026/12/15/299/0/3000/1500/644/322/60/0/17076b9_upload-1-v6njd8a1a1rr-phony-9-jpg.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "« Phony », sur Disney+ : la crise d’adolescence d’un jeune garçon en mal de mère",
-          "description": "Entre « teen drama » et thriller paranoïaque, la fiction en huit épisodes, créée par Nick Paley, se révèle aussi singulière qu’attachante.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/19/phony-sur-disney-la-crise-d-adolescence-d-un-jeune-garcon-en-mal-de-mere_6823435_3246.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Les librairies Gibert, en redressement judiciaire, obtiennent six mois supplémentaires pour trouver \"de nouveaux investisseurs\" ou \"un plan de cession\"",
       "link": "https://www.franceinfo.fr/economie/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-de-nouveaux-investisseurs-ou-un-plan-de-cession_8336643.html#xtor=RSS-3-[lestitres]",
       "description": "Le tribunal des activités économiques de Paris a accordé mardi un délai au groupe de vente de livres, afin de \"donner sa chance à la société\" pour \"trouver une issue favorable\", a affirmé samedi la direction.",
@@ -1218,38 +1346,6 @@
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/economie/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-de-nouveaux-investisseurs-ou-un-plan-de-cession_8336643.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
-      "link": "https://www.franceinfo.fr/societe/manifestations/le-point-sur-les-rassemblements-a-paris-et-en-regions-pour-la-mobilisation-du-19-decembre_8336592.html#xtor=RSS-3-[lestitres]",
-      "description": "La nouvelle journée de mobilisation contre la vie chère a débuté samedi. Les autorités ont mobilisé 70 000 policiers et gendarmes sur l'ensemble du territoire.",
-      "date": "2026-12-19T17:14:41+01:00",
-      "image": "https://www.franceinfo.fr/pictures/IjU04ik_iRHgFn0zEJF5TWVAXGg/0x292:5615x3451/432x243/filters:format(jpg)/2026/12/19/6b26961f5114c430905210.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
-          "description": "La nouvelle journée de mobilisation contre la vie chère a débuté samedi. Les autorités ont mobilisé 70 000 policiers et gendarmes sur l'ensemble du territoire.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/manifestations/le-point-sur-les-rassemblements-a-paris-et-en-regions-pour-la-mobilisation-du-19-decembre_8336592.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "sourceCount": 1,
@@ -1346,6 +1442,38 @@
         {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Lucas Chevalier, déclassé au PSG, retrouve la cage parisienne pour la parenthèse de la Coupe de France",
+      "link": "https://www.lemonde.fr/sport/article/2026/12/19/lucas-chevalier-declasse-au-psg-retrouve-la-cage-parisienne-pour-la-parenthese-de-la-coupe-de-france_6823431_3242.html",
+      "description": "Le gardien français de 25 ans, qui n’a plus disputé de match officiel depuis janvier et dont l’avenir est particulièrement incertain, sera titulaire avec le club champion d’Europe pour son entrée en lice dans la compétition nationale, samedi, face aux Finistériens de Milizac (Nationale 2).",
+      "date": "2026-12-19T17:00:13+01:00",
+      "image": "https://img.lemde.fr/2025/08/13/0/0/5471/2735/644/322/60/0/b69a615_ftp-import-images-1-1wz8fmgsnm0v-5625853-01-06.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Lucas Chevalier, déclassé au PSG, retrouve la cage parisienne pour la parenthèse de la Coupe de France",
+          "description": "Le gardien français de 25 ans, qui n’a plus disputé de match officiel depuis janvier et dont l’avenir est particulièrement incertain, sera titulaire avec le club champion d’Europe pour son entrée en lice dans la compétition nationale, samedi, face aux Finistériens de Milizac (Nationale 2).",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/19/lucas-chevalier-declasse-au-psg-retrouve-la-cage-parisienne-pour-la-parenthese-de-la-coupe-de-france_6823431_3242.html"
         }
       ],
       "sourceCount": 1,
@@ -1538,38 +1666,6 @@
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "EN DIRECT, mobilisations du 19 décembre : 73 000 personnes ont manifesté en France, dont 5 500 à Paris, selon le ministère de l’intérieur",
-      "link": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html",
-      "description": "« On est au moment où c’est la tombée de la nuit et où effectivement on est un peu inquiets pour la fin de la soirée », a affirmé Ariel Weil, maire (Parti socialiste) de Paris Centre, soulignant que les forces de l’ordre étaient « très présentes ». Selon la préfecture de police, 44 interpellations et 7 000 contrôles avaient été réalisés à Paris à 16 h 30.",
-      "date": "2026-12-19T16:09:27+01:00",
-      "image": "https://img.lemde.fr/2026/12/19/452/0/5423/2711/644/322/60/0/131c639_ftp-1-kdgojvvj4ltg-afp-e2zq9gy.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "EN DIRECT, mobilisations du 19 décembre : 73 000 personnes ont manifesté en France, dont 5 500 à Paris, selon le ministère de l’intérieur",
-          "description": "« On est au moment où c’est la tombée de la nuit et où effectivement on est un peu inquiets pour la fin de la soirée », a affirmé Ariel Weil, maire (Parti socialiste) de Paris Centre, soulignant que les forces de l’ordre étaient « très présentes ». Selon la préfecture de police, 44 interpellations et 7 000 contrôles avaient été réalisés à Paris à 16 h 30.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html"
         }
       ],
       "sourceCount": 1,
@@ -2058,38 +2154,6 @@
       }
     },
     {
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-      "description": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
-      "date": "2026-12-19T14:13:35+00:00",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-          "description": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts",
       "link": "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html#xtor=RSS-3-[lestitres]",
       "description": "Un canot pneumatique a chaviré vendredi près de l'île italienne située au sud de la Sicile, non loin des côtes libyennes.",
@@ -2114,38 +2178,6 @@
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos de Gadi Eisenkot, qui ne veut pas quitter Gaza dans un \"avenir proche\"",
-      "link": "https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html#xtor=RSS-3-[lestitres]",
-      "description": "Un membre du bureau politique du Hamas accuse le nouveau Premier ministre israélien de vouloir \"surenchérir sur la droite et de déplacer le combat vers un ennemi extérieur\".",
-      "date": "2026-12-19T15:08:43+01:00",
-      "image": "https://www.franceinfo.fr/pictures/B_zBBVOimJ5q84cXxeBmjwG8Xac/0x22:4208x2389/432x243/filters:format(jpg)/2026/12/19/6b268decee4b6252406706.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos de Gadi Eisenkot, qui ne veut pas quitter Gaza dans un \"avenir proche\"",
-          "description": "Un membre du bureau politique du Hamas accuse le nouveau Premier ministre israélien de vouloir \"surenchérir sur la droite et de déplacer le combat vers un ennemi extérieur\".",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "sourceCount": 1,
@@ -2700,38 +2732,6 @@
       }
     },
     {
-      "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
-      "link": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html",
-      "description": "Après les efforts fournis en classe préparatoire, les étudiants en école de management doivent avant tout apprendre à « multiplier les contacts superficiels et stratégiques », explique le chercheur, dans un entretien au « Monde ».",
-      "date": "2026-12-19T14:00:23+01:00",
-      "image": "https://img.lemde.fr/2026/11/06/35/0/2126/1063/644/322/60/0/838c2a0_upload-1-et1j7tywnz7b-finale-le-re-seau.JPG",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
-          "description": "Après les efforts fournis en classe préparatoire, les étudiants en école de management doivent avant tout apprendre à « multiplier les contacts superficiels et stratégiques », explique le chercheur, dans un entretien au « Monde ».",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Il voulait simplement aider son petit-neveu à financer ses études : ce retraité se retrouve poursuivi en justice par BNP Paribas - melty.fr",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWW9jVGlYZzBGNW12VEdVODVMa18wSHVJai1NQ0daMFNBdWRzVnVLQ2lQTTRVOGk3YkRiWHY3SnRiQ1hxRi1OSzd5c3RBVHYzQVA1WkM1WTFxZlBmZG5UVmQ1YVZSQVhVU2Y3RDlkbVlZMGdoMTN0d1M3YVFzZUNsN1hKU3NyZFhZQlgtSWNqbFZ3Z0Q4WXFWSjRJbkQydDNMcjY3QjZ6ckRnM3poUGROa3ZQWVVzNU0yemlIUlIzZldLWXdTcnZ5dnQySXNhbEptaEhJa21VZzhnWmYwdkpvM1dvdUd0WEFKS3NESFc5NzJnakZEMk4yQy1GMVQ?oc=5",
       "description": "Il voulait simplement aider son petit-neveu à financer ses études : ce retraité se retrouve poursuivi en justice par BNP Paribas melty.fr",
@@ -2758,6 +2758,38 @@
         {
           "name": "melty.fr",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWW9jVGlYZzBGNW12VEdVODVMa18wSHVJai1NQ0daMFNBdWRzVnVLQ2lQTTRVOGk3YkRiWHY3SnRiQ1hxRi1OSzd5c3RBVHYzQVA1WkM1WTFxZlBmZG5UVmQ1YVZSQVhVU2Y3RDlkbVlZMGdoMTN0d1M3YVFzZUNsN1hKU3NyZFhZQlgtSWNqbFZ3Z0Q4WXFWSjRJbkQydDNMcjY3QjZ6ckRnM3poUGROa3ZQWVVzNU0yemlIUlIzZldLWXdTcnZ5dnQySXNhbEptaEhJa21VZzhnWmYwdkpvM1dvdUd0WEFKS3NESFc5NzJnakZEMk4yQy1GMVQ?oc=5"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "CAN 2028 : l’Afrique ne sait toujours pas où se déroulera la compétition",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/19/can-2028-l-afrique-ne-sait-toujours-pas-ou-se-deroulera-la-competition_6823421_3212.html",
+      "description": "Le patron de la Confédération africaine de football, le Sud-Africain Patrice Motsepe, n’est pas convaincu par la candidature éthiopienne. Il s’est notamment tourné vers le Maroc, déjà hôte de l’édition 2025, et essayerait aussi de rallier l’Algérie, récalcitrante à cause de son passif houleux avec l’instance.",
+      "date": "2026-12-19T14:00:07+01:00",
+      "image": "https://img.lemde.fr/2026/12/02/78/0/3389/1694/644/322/60/0/bde3269_ftp-1-a0xtwje2jr0n-2026-12-02t192156z-231950491-up1emc21hsjdg-rtrmadp-3-soccer-africa-awards.JPG",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "CAN 2028 : l’Afrique ne sait toujours pas où se déroulera la compétition",
+          "description": "Le patron de la Confédération africaine de football, le Sud-Africain Patrice Motsepe, n’est pas convaincu par la candidature éthiopienne. Il s’est notamment tourné vers le Maroc, déjà hôte de l’édition 2025, et essayerait aussi de rallier l’Algérie, récalcitrante à cause de son passif houleux avec l’instance.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/19/can-2028-l-afrique-ne-sait-toujours-pas-ou-se-deroulera-la-competition_6823421_3212.html"
         }
       ],
       "sourceCount": 1,
@@ -3304,38 +3336,6 @@
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "\"L'impact du 17 octobre a été majeur\" : les restaurateurs parisiens notent une baisse de la fréquentation depuis le début de la mobilisation",
-      "link": "https://www.franceinfo.fr/societe/manifestations/l-impact-du-17-octobre-a-ete-majeur-les-restaurateurs-parisiens-notent-une-baisse-de-la-frequentation-depuis-le-debut-de-la-mobilisation_8335674.html#xtor=RSS-3-[lestitres]",
-      "description": "L'inquiétude grandit chez les professionnels de la restauration en cette nouvelle journée de mobilisation. Ils remarquent une baisse de leur chiffre d’affaires depuis le début du mouvement.",
-      "date": "2026-12-19T12:15:12+01:00",
-      "image": "https://www.franceinfo.fr/pictures/H-4mHRrWIMYJAb77-akEZjZR-UE/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/18/6b2578daafdba768649152.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "\"L'impact du 17 octobre a été majeur\" : les restaurateurs parisiens notent une baisse de la fréquentation depuis le début de la mobilisation",
-          "description": "L'inquiétude grandit chez les professionnels de la restauration en cette nouvelle journée de mobilisation. Ils remarquent une baisse de leur chiffre d’affaires depuis le début du mouvement.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/manifestations/l-impact-du-17-octobre-a-ete-majeur-les-restaurateurs-parisiens-notent-une-baisse-de-la-frequentation-depuis-le-debut-de-la-mobilisation_8335674.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "sourceCount": 1,
@@ -4274,38 +4274,6 @@
       }
     },
     {
-      "title": "« Sois jeune et tais-toi ! » Pourquoi l’expression démocratique des jeunes est trop souvent disqualifiée dans le débat politique",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html",
-      "description": "La Convention internationale des droits de l’enfant inscrit comme un droit fondamental la participation des mineurs aux décisions qui les concernent, mais la France reste un pays où la hiérarchie des âges conduit à minimiser, voire à dévaloriser la parole des plus jeunes.",
-      "date": "2026-12-19T06:30:07+01:00",
-      "image": "https://img.lemde.fr/2026/12/17/940/0/2935/1467/644/322/60/0/442d803_upload-1-9i6rt3hyp6dk-le-monde.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "« Sois jeune et tais-toi ! » Pourquoi l’expression démocratique des jeunes est trop souvent disqualifiée dans le débat politique",
-          "description": "La Convention internationale des droits de l’enfant inscrit comme un droit fondamental la participation des mineurs aux décisions qui les concernent, mais la France reste un pays où la hiérarchie des âges conduit à minimiser, voire à dévaloriser la parole des plus jeunes.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
       "link": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
       "description": "Avec 523 875 habitants au 1ᵉʳ janvier 2025, Toulouse monte sur le podium des villes les plus peuplées du pays, selon les chiffres de l’Insee publiés jeudi. Un dynamisme démographique lourd d’enjeux, dont celui du logement.",
@@ -4330,6 +4298,38 @@
         {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "« Sois jeune et tais-toi ! » Pourquoi l’expression démocratique des jeunes est trop souvent disqualifiée dans le débat politique",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html",
+      "description": "La Convention internationale des droits de l’enfant inscrit comme un droit fondamental la participation des mineurs aux décisions qui les concernent, mais la France reste un pays où la hiérarchie des âges conduit à minimiser, voire à dévaloriser la parole des plus jeunes.",
+      "date": "2026-12-19T06:30:02+01:00",
+      "image": "https://img.lemde.fr/2026/12/17/940/0/2935/1467/644/322/60/0/442d803_upload-1-9i6rt3hyp6dk-le-monde.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "« Sois jeune et tais-toi ! » Pourquoi l’expression démocratique des jeunes est trop souvent disqualifiée dans le débat politique",
+          "description": "La Convention internationale des droits de l’enfant inscrit comme un droit fondamental la participation des mineurs aux décisions qui les concernent, mais la France reste un pays où la hiérarchie des âges conduit à minimiser, voire à dévaloriser la parole des plus jeunes.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html"
         }
       ],
       "sourceCount": 1,
@@ -6064,262 +6064,6 @@
         {
           "name": "POLITICO Europe",
           "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "description": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "date": "2026-12-18T19:40:03+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
-      "sourceName": "Ars Technica",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "feed category fallback: Technology, AI and science",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Foxfire is the key to this wooden necklace's green glow",
-          "description": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Eisenkot: izraelskie wojska w najbliższej przyszłości nie opuszczą Strefy Gazy",
-      "link": "https://wyborcza.pl/7,75399,33187759,eisenkot-izraelskie-wojska-w-najblizszej-przyszlosci-nie-opuszcza.html",
-      "description": "Premier Izraela Gadi Eisenkot ogłosił, że nie dojdzie do wycofania wojsk Izraela ze Strefy Gazy. Ocenił, że nie jest to obecnie możliwe ze względu na to, że nie udało się zlikwidować potencjału i struktur Hamasu.",
-      "date": "2026-12-18T19:31:00+00:00",
-      "image": "",
-      "sourceName": "Gazeta Wyborcza",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "feed category fallback: Poland",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Eisenkot: izraelskie wojska w najbliższej przyszłości nie opuszczą Strefy Gazy",
-          "description": "Premier Izraela Gadi Eisenkot ogłosił, że nie dojdzie do wycofania wojsk Izraela ze Strefy Gazy. Ocenił, że nie jest to obecnie możliwe ze względu na to, że nie udało się zlikwidować potencjału i struktur Hamasu.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Gazeta Wyborcza",
-          "url": "https://wyborcza.pl/7,75399,33187759,eisenkot-izraelskie-wojska-w-najblizszej-przyszlosci-nie-opuszcza.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "description": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "date": "2026-12-18T19:29:10+00:00",
-      "image": "",
-      "sourceName": "TechCrunch",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-          "description": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
-      "link": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
-      "description": "Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.",
-      "date": "2026-12-18T19:21:27+00:00",
-      "image": "https://static01.nyt.com/images/2026/12/18/world/18int-mexico-verdict-04/18int-mexico-verdict-04-mediumSquareAt3X-v2.jpg",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
-          "description": "Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Gold Gives Back Gains as Interest Rates Weigh",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
-      "description": "Gold futures gave back a chunk of the previous day’s gains as rising interest rates keep a lid on attempted rallies.",
-      "date": "2026-12-18T19:12:00+00:00",
-      "image": "",
-      "sourceName": "The Wall Street Journal",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Gold Gives Back Gains as Interest Rates Weigh",
-          "description": "Gold futures gave back a chunk of the previous day’s gains as rising interest rates keep a lid on attempted rallies.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Skrajna prawica nienawidzi dziennikarzy. Obraża, szarpie, nie odpowiada na pytania",
-      "link": "https://wyborcza.pl/7,75398,33187260,skrajna-prawica-nienawidzi-dziennikarzy-obraza-szarpie-nie.html",
-      "description": "Politycy prawicy walczą z dziennikarzami, którzy zadają im trudne pytania. Poseł od Brauna szarpie operatora kamery, a jego szef przekonuje, że to \"media głównego ścieku\". Mentzen trzyma kciuki za to, żeby mainstreamowe media upadły, bo, jak twierdzi, pracują w nich \"propagandyści\".",
-      "date": "2026-12-18T19:02:00+00:00",
-      "image": "",
-      "sourceName": "Gazeta Wyborcza",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "feed category fallback: Poland",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Skrajna prawica nienawidzi dziennikarzy. Obraża, szarpie, nie odpowiada na pytania",
-          "description": "Politycy prawicy walczą z dziennikarzami, którzy zadają im trudne pytania. Poseł od Brauna szarpie operatora kamery, a jego szef przekonuje, że to \"media głównego ścieku\". Mentzen trzyma kciuki za to, żeby mainstreamowe media upadły, bo, jak twierdzi, pracują w nich \"propagandyści\".",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Gazeta Wyborcza",
-          "url": "https://wyborcza.pl/7,75398,33187260,skrajna-prawica-nienawidzi-dziennikarzy-obraza-szarpie-nie.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "description": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
-      "date": "2026-12-18T14:01:12-05:00",
-      "image": "",
-      "sourceName": "The Verge",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "feed category fallback: Technology, AI and science",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-          "description": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
-      "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
-      "description": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
-      "date": "2026-12-18T19:00:00+00:00",
-      "image": "https://images.wsj.net/im-06770573",
-      "sourceName": "The Wall Street Journal",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "See How Much Nvidia Stock Is Held by Members of Congress",
-          "description": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main"
         }
       ],
       "sourceCount": 1,
