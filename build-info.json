@@ -1,0 +1,17 @@
+{
+  "edition": "2026-12-19",
+  "article_count": 197,
+  "failures": [],
+  "generated_at": "2026-12-19T19:57:30+01:00",
+  "market": {
+    "source": "Yahoo Finance",
+    "latest": "2026-12-18",
+    "errors": [],
+    "sentiment": {
+      "latest": "2026-12-18",
+      "index": 39.6,
+      "errors": []
+    }
+  },
+  "output": "/home/runner/work/_temp/news-edition"
+}
