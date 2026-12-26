@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T11:57:31+01:00",
+  "generatedAt": "2026-12-26T12:57:47+01:00",
   "sections": [
     "Poland",
     "France",
@@ -10,11 +10,171 @@
   ],
   "articles": [
     {
-      "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
-      "link": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]",
-      "description": "La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.",
-      "date": "2026-12-26T10:36:09+01:00",
-      "image": "https://www.franceinfo.fr/pictures/Z54QoD3rO9DwspbLzH_Rx5uvC7A/0x211:1200x886/432x243/filters:format(jpg)/2026/12/26/6b2f8872d3ed3144663762.jpg",
+      "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
+      "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html",
+      "description": "La Russie a frappé Kiev avec des missiles, une heure après la fin de la trêve de Noël, selon le maire de la capitale, Vitali Klitschko, qui affirme que ces bombardements ont coupé l’approvisionnement en eau dans une grande partie de la ville.",
+      "date": "2026-12-26T12:50:01+01:00",
+      "image": "https://img.lemde.fr/2026/12/26/106/0/1280/640/644/322/60/0/d4e2613_ftp-1-xlfrgy2x076t-afp-e3er9t4.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
+          "description": "La Russie a frappé Kiev avec des missiles, une heure après la fin de la trêve de Noël, selon le maire de la capitale, Vitali Klitschko, qui affirme que ces bombardements ont coupé l’approvisionnement en eau dans une grande partie de la ville.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "description": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+      "date": "2026-12-26T11:49:48+00:00",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+          "description": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Two men die in Christmas Day house fire",
+      "link": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
+      "description": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
+      "date": "2026-12-26T11:48:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8586/live/a78dbfe0-0121-11f2-bca9-d3ab6e6ef20b.jpg",
+      "sourceName": "BBC News",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Two men die in Christmas Day house fire",
+          "description": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "date": "2026-12-26T11:36:11+00:00",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "description": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder.",
+      "date": "2026-12-26T11:32:50+00:00",
+      "image": "",
+      "sourceName": "The Decoder",
+      "language": "en",
+      "category": "Technology, AI and science",
+      "sourceCategory": "Technology, AI and science",
+      "section": "Technology",
+      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+          "description": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder.",
+          "sourceCategory": "Technology, AI and science"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Chaleur, sécheresse, incendies… Le phénomène El Niño provoque des records de température en Colombie",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/chaleur-secheresse-incendies-le-phenomene-el-nino-provoque-des-records-de-temperature-en-colombie_8345054.html#xtor=RSS-3-[lestitres]",
+      "description": "Depuis début décembre, la Colombie fait face à des records historiques de chaleur. Alors que le phénomène El Niño risque de se prolonger jusqu'au premier trimestre 2027, les baisses de précipitations inquiètent les autorités locales.",
+      "date": "2026-12-26T12:25:13+01:00",
+      "image": "https://www.franceinfo.fr/pictures/CbGx2tpjmVx3l0mFbEcBrTLEVW4/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/26/6b2f98fa09ec8764668153.jpg",
       "sourceName": "franceinfo",
       "language": "fr",
       "category": "France",
@@ -25,24 +185,340 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
-          "description": "La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.",
+          "title": "Chaleur, sécheresse, incendies… Le phénomène El Niño provoque des records de température en Colombie",
+          "description": "Depuis début décembre, la Colombie fait face à des records historiques de chaleur. Alors que le phénomène El Niño risque de se prolonger jusqu'au premier trimestre 2027, les baisses de précipitations inquiètent les autorités locales.",
           "sourceCategory": "France"
         }
       },
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html"
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/chaleur-secheresse-incendies-le-phenomene-el-nino-provoque-des-records-de-temperature-en-colombie_8345054.html#xtor=RSS-3-[lestitres]"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
       "importance": {
-        "sourceCount": 2
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Rosja pozbawiła Kijów światła na święta, a skorumpowani urzędnicy - ochrony dla energetyki",
+      "link": "https://wyborcza.pl/7,75399,33194278,rosja-pozbawila-kijow-swiatla-na-swieta-a-skorumpowani-urzednicy.html",
+      "description": "- Nie wysilajmy się zbytnio. Zrobimy tak, żeby wyglądało wizualnie. Pieprzyć to, ono i tak nie wytrzyma rakiety. Wystarczy wziąć, wylać ściany i tyle, bez dodatkowego zbrojenia\" - mówi na nagraniu biznesmen zaangażowany w budowę obiektów ochronnych.",
+      "date": "2026-12-26T11:23:00+00:00",
+      "image": "",
+      "sourceName": "Gazeta Wyborcza",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Rosja pozbawiła Kijów światła na święta, a skorumpowani urzędnicy - ochrony dla energetyki",
+          "description": "- Nie wysilajmy się zbytnio. Zrobimy tak, żeby wyglądało wizualnie. Pieprzyć to, ono i tak nie wytrzyma rakiety. Wystarczy wziąć, wylać ściany i tyle, bez dodatkowego zbrojenia\" - mówi na nagraniu biznesmen zaangażowany w budowę obiektów ochronnych.",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Gazeta Wyborcza",
+          "url": "https://wyborcza.pl/7,75399,33194278,rosja-pozbawila-kijow-swiatla-na-swieta-a-skorumpowani-urzednicy.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Good Advice",
+      "link": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
+      "description": "Today, we close out the year with words of wisdom from Morning readers.",
+      "date": "2026-12-26T11:11:41+00:00",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26theMorning-NL/26theMorning-NL-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Good Advice",
+          "description": "Today, we close out the year with words of wisdom from Morning readers.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+      "description": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire.",
+      "date": "2026-12-26T12:10:01+01:00",
+      "image": "https://www.franceinfo.fr/pictures/HY7HTePZ3H0jmX8oDi9XgHcM_Ds/0x520:5000x3333/432x243/filters:format(jpg)/2026/12/26/6b2f835bb986c572011834.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+          "description": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+      "link": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+      "description": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
+      "date": "2026-12-26T12:03:05+01:00",
+      "image": "https://www.franceinfo.fr/pictures/OKd8Z7gE0jIaWRxZNK4NglHsRN0/0x6:1200x681/432x243/filters:format(jpg)/2026/12/26/6b2f61456cb8e591580961.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+          "description": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "À la recherche de l’astre fantôme aux confins du système solaire",
+      "link": "https://www.mediapart.fr/journal/culture-et-idees/261226/la-recherche-de-l-astre-fantome-aux-confins-du-systeme-solaire",
+      "description": "Depuis que Pluton a perdu son statut de planète en 2006, le système solaire n’en compte plus que huit. Du moins officiellement, car un neuvième monde pourrait se cacher au-delà de Neptune.",
+      "date": "2026-12-26T12:01:56+01:00",
+      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/23/261226-eclatsdesciences.png",
+      "sourceName": "Mediapart",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "Technology",
+      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "À la recherche de l’astre fantôme aux confins du système solaire",
+          "description": "Depuis que Pluton a perdu son statut de planète en 2006, le système solaire n’en compte plus que huit. Du moins officiellement, car un neuvième monde pourrait se cacher au-delà de Neptune.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/culture-et-idees/261226/la-recherche-de-l-astre-fantome-aux-confins-du-systeme-solaire"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Best of 2026, Canada Edition",
+      "link": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html",
+      "description": "A look at the Canadians who popped up in The New York Times’s “best of the year” lists.",
+      "date": "2026-12-26T11:00:09+00:00",
+      "image": "",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Best of 2026, Canada Edition",
+          "description": "A look at the Canadians who popped up in The New York Times’s “best of the year” lists.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Cień cieśniny Ormuz nad 2027 rokiem. Tak zakłócenia żeglugi napędzają inflację i koszty długu",
+      "link": "https://www.bankier.pl/wiadomosc/cien-ciesniny-ormuz-nad-2027-rokiem-tak-zaklocenia-zeglugi-napedzaja-inflacje-i-koszty-dlugu-9244029.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "description": "Zakłócenia w transporcie morskim przez cieśninę Ormuz mogą negatywnie wpływać na światową gospodarkę także w 2027 r., prowadząc do wzrostu kosztów importu, inflacji i finansowania dłużnego, szczególnie w krajach rozwijających się – wynika z analizy UNCTAD.",
+      "date": "2026-12-26T12:00:00+01:00",
+      "image": "",
+      "sourceName": "Bankier.pl",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "Financial",
+      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Cień cieśniny Ormuz nad 2027 rokiem. Tak zakłócenia żeglugi napędzają inflację i koszty długu",
+          "description": "Zakłócenia w transporcie morskim przez cieśninę Ormuz mogą negatywnie wpływać na światową gospodarkę także w 2027 r., prowadząc do wzrostu kosztów importu, inflacji i finansowania dłużnego, szczególnie w krajach rozwijających się – wynika z analizy UNCTAD.",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bankier.pl",
+          "url": "https://www.bankier.pl/wiadomosc/cien-ciesniny-ormuz-nad-2027-rokiem-tak-zaklocenia-zeglugi-napedzaja-inflacje-i-koszty-dlugu-9244029.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Menedżerowie na granicy wytrzymałości. Spada zaufanie, rośnie wypalenie",
+      "link": "https://www.bankier.pl/wiadomosc/menedzerowie-na-granicy-wytrzymalosci-spada-zaufanie-rosnie-wypalenie-9244030.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "description": "70 proc. liderów biznesu twierdzi, że ich główną strategią konkurencyjną w ciągu najbliższych trzech lat będzie szybkość i elastyczność, czyli sprawne dostosowywanie się do zmieniających się potrzeb klientów lub rynku oraz wykorzystywanie ich potencjału - wynika z raportu Deloitte’a „Global Human Capital Trends 2026”. Zarządzanie utrudnia jednak rosnąca nieprzewidywalność budująca napięcie i presję, które mogą się przekładać na większe ryzyko wypalenia zawodowego liderów.",
+      "date": "2026-12-26T12:00:00+01:00",
+      "image": "",
+      "sourceName": "Bankier.pl",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "Poland",
+      "sectionReason": "feed category fallback: Poland",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Menedżerowie na granicy wytrzymałości. Spada zaufanie, rośnie wypalenie",
+          "description": "70 proc. liderów biznesu twierdzi, że ich główną strategią konkurencyjną w ciągu najbliższych trzech lat będzie szybkość i elastyczność, czyli sprawne dostosowywanie się do zmieniających się potrzeb klientów lub rynku oraz wykorzystywanie ich potencjału - wynika z raportu Deloitte’a „Global Human Capital Trends 2026”. Zarządzanie utrudnia jednak rosnąca nieprzewidywalność budująca napięcie i presję, które mogą się przekładać na większe ryzyko wypalenia zawodowego liderów.",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bankier.pl",
+          "url": "https://www.bankier.pl/wiadomosc/menedzerowie-na-granicy-wytrzymalosci-spada-zaufanie-rosnie-wypalenie-9244030.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Spór o miliardy z Pfizerem. Na kluczowy wyrok ws. PAŻP poczekamy do 2027 roku",
+      "link": "https://www.bankier.pl/wiadomosc/spor-o-miliardy-z-pfizerem-na-kluczowy-wyrok-ws-pazp-poczekamy-do-2027-roku-9244035.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "description": "Sąd w Belgii wyda 8 stycznia 2027 roku wyrok w sprawie odblokowania kont Polskiej Agencji Żeglugi Powietrznej (PAŻP) zajętych na rzecz koncernu farmaceutycznego Pfizer - poinformowała PAŻP.",
+      "date": "2026-12-26T12:00:00+01:00",
+      "image": "",
+      "sourceName": "Bankier.pl",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "Poland",
+      "sectionReason": "content: Poland subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Spór o miliardy z Pfizerem. Na kluczowy wyrok ws. PAŻP poczekamy do 2027 roku",
+          "description": "Sąd w Belgii wyda 8 stycznia 2027 roku wyrok w sprawie odblokowania kont Polskiej Agencji Żeglugi Powietrznej (PAŻP) zajętych na rzecz koncernu farmaceutycznego Pfizer - poinformowała PAŻP.",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bankier.pl",
+          "url": "https://www.bankier.pl/wiadomosc/spor-o-miliardy-z-pfizerem-na-kluczowy-wyrok-ws-pazp-poczekamy-do-2027-roku-9244035.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Zmęczenie po latach wojny największym wyzwaniem. Kijów czeka trudna zima",
+      "link": "https://www.bankier.pl/wiadomosc/zmeczenie-po-latach-wojny-najwiekszym-wyzwaniem-kijow-czeka-trudna-zima-9244051.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "description": "Mieszkańcy Kijowa, którzy zdecydowali się pozostać w stolicy na zimę, spodziewają się długotrwałych przerw w dostawach prądu i ciepła. Przez lata wojny nauczyli się jednak żyć w warunkach samowystarczalności, a do pozostania w mieście skłaniają ich praca, miłość do Kijowa i poczucie, że to ich dom.",
+      "date": "2026-12-26T12:00:00+01:00",
+      "image": "",
+      "sourceName": "Bankier.pl",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "Poland",
+      "sectionReason": "feed category fallback: Poland",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Zmęczenie po latach wojny największym wyzwaniem. Kijów czeka trudna zima",
+          "description": "Mieszkańcy Kijowa, którzy zdecydowali się pozostać w stolicy na zimę, spodziewają się długotrwałych przerw w dostawach prądu i ciepła. Przez lata wojny nauczyli się jednak żyć w warunkach samowystarczalności, a do pozostania w mieście skłaniają ich praca, miłość do Kijowa i poczucie, że to ich dom.",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bankier.pl",
+          "url": "https://www.bankier.pl/wiadomosc/zmeczenie-po-latach-wojny-najwiekszym-wyzwaniem-kijow-czeka-trudna-zima-9244051.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
       }
     },
     {
@@ -70,6 +546,38 @@
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Deux astronautes vont à nouveau sortir dans l'espace, dimanche, pour réparer une panne sur la Station spatiale internationale",
+      "link": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html#xtor=RSS-3-[lestitres]",
+      "description": "Le Canadien Joshua Kutryk et Anil Menon, de la Nasa, doivent remplacer un circuit de refroidissement externe, tombé en panne lundi.",
+      "date": "2026-12-26T11:48:16+01:00",
+      "image": "https://www.franceinfo.fr/pictures/g_xgtA83Uu2Uq3WAYYV-p2admls/0x0:2560x1440/432x243/filters:format(jpg)/2026/12/26/6b2f9a202f22c190186670.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Deux astronautes vont à nouveau sortir dans l'espace, dimanche, pour réparer une panne sur la Station spatiale internationale",
+          "description": "Le Canadien Joshua Kutryk et Anil Menon, de la Nasa, doivent remplacer un circuit de refroidissement externe, tombé en panne lundi.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "sourceCount": 1,
@@ -174,38 +682,6 @@
       }
     },
     {
-      "title": "EURE. Un enfant de 6 ans et sa mère grièvement blessés, percutés par deux trains : le jour d'après",
-      "link": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
-      "description": "Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay (Eure), provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les deux victimes sont toujours en urgence absolue.",
-      "date": "2026-12-26T11:15:20+01:00",
-      "image": "https://www.franceinfo.fr/pictures/oxX10pIhPctQ2SyxKuBPYEdyxUw/432x243/filters:format(jpg)/2026/12/25/6b2ea5a551c03955443114.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "EURE. Un enfant de 6 ans et sa mère grièvement blessés, percutés par deux trains : le jour d'après",
-          "description": "Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay (Eure), provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les deux victimes sont toujours en urgence absolue.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Bears seal play-off spot as Bills close in on AFC top seed",
       "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
       "description": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
@@ -270,6 +746,38 @@
       }
     },
     {
+      "title": "\"Il faut qu'on s'aime\" : après 800 km parcourus, la marche Marseille-Trappes contre le racisme touche à sa fin",
+      "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/reportage-il-faut-qu-on-s-aime-apres-800-km-parcourus-la-marche-marseille-trappes-contre-le-racisme-touche-a-sa-fin_8345012.html#xtor=RSS-3-[lestitres]",
+      "description": "Partie il y a plus d'un mois de Marseille, la \"marche pour le vivre ensemble\" lancée après l'attentat raciste dans les Yvelines, se termine dimanche à Trappes.",
+      "date": "2026-12-26T11:03:31+01:00",
+      "image": "https://www.franceinfo.fr/pictures/JNQbRX71V-mUv-sEKP94wC4slT8/0x300:5780x3552/432x243/filters:format(jpg)/2026/12/26/6b2f7fab33003878601910.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "\"Il faut qu'on s'aime\" : après 800 km parcourus, la marche Marseille-Trappes contre le racisme touche à sa fin",
+          "description": "Partie il y a plus d'un mois de Marseille, la \"marche pour le vivre ensemble\" lancée après l'attentat raciste dans les Yvelines, se termine dimanche à Trappes.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/reportage-il-faut-qu-on-s-aime-apres-800-km-parcourus-la-marche-marseille-trappes-contre-le-racisme-touche-a-sa-fin_8345012.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
       "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
       "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
       "description": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
@@ -306,7 +814,7 @@
       "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
       "description": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
       "date": "2026-12-26T10:01:33+00:00",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
       "sourceName": "The New York Times",
       "language": "en",
       "category": "Global news and geopolitics",
@@ -462,7 +970,7 @@
       }
     },
     {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "title": "How to make money from unwanted Christmas presents",
       "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
       "date": "2026-12-26T09:50:53+00:00",
@@ -477,7 +985,7 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+          "title": "How to make money from unwanted Christmas presents",
           "description": "From keeping labels intact to avoiding online scammers, experts share their tips.",
           "sourceCategory": "Global news and geopolitics"
         }
@@ -718,6 +1226,38 @@
       }
     },
     {
+      "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+      "link": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]",
+      "description": "La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.",
+      "date": "2026-12-26T10:36:09+01:00",
+      "image": "https://www.franceinfo.fr/pictures/Z54QoD3rO9DwspbLzH_Rx5uvC7A/0x211:1200x886/432x243/filters:format(jpg)/2026/12/26/6b2f8872d3ed3144663762.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+          "description": "La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
@@ -942,30 +1482,30 @@
       }
     },
     {
-      "title": "Dad and son rescued from beach mud on Christmas Day",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss",
-      "description": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
-      "date": "2026-12-26T09:29:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b87/live/ee760780-010a-11f2-857b-116d6e26972c.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "title": "Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats européens de football",
+      "link": "https://www.lemonde.fr/sport/article/2026/12/26/le-boxing-day-une-institution-au-royaume-uni-qui-peine-a-seduire-les-autres-grands-championnats-europeens-de-football_6825485_3242.html",
+      "description": "Sept rencontres de Premier League sont au programme, samedi 26 décembre, au lendemain des festivités de Noël. Les autres championnats du Big 5 continental, quant à eux, observent une trêve hivernale pour permettre aux joueurs de se ressourcer.",
+      "date": "2026-12-26T10:30:04+01:00",
+      "image": "https://img.lemde.fr/2026/12/21/74/0/3353/1676/644/322/60/0/0ef401f_ftp-1-k21gyqh6t4ug-2026-12-21t220203z-49983099-up1emcl1p7dj2-rtrmadp-3-soccer-england-che-avl.JPG",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
       "classification": {
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "Dad and son rescued from beach mud on Christmas Day",
-          "description": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
-          "sourceCategory": "Global news and geopolitics"
+          "title": "Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats européens de football",
+          "description": "Sept rencontres de Premier League sont au programme, samedi 26 décembre, au lendemain des festivités de Noël. Les autres championnats du Big 5 continental, quant à eux, observent une trêve hivernale pour permettre aux joueurs de se ressourcer.",
+          "sourceCategory": "France"
         }
       },
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss"
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/26/le-boxing-day-une-institution-au-royaume-uni-qui-peine-a-seduire-les-autres-grands-championnats-europeens-de-football_6825485_3242.html"
         }
       ],
       "sourceCount": 1,
@@ -1041,7 +1581,7 @@
       "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
       "link": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
       "description": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données.",
-      "date": "2026-12-26T10:00:14+01:00",
+      "date": "2026-12-26T10:00:10+01:00",
       "image": "https://img.lemde.fr/2026/12/04/177/0/5309/2654/644/322/60/0/f402c46_ftp-1-ee5m6xeowrvp-2026-12-04t120812z-641625955-rc2z0pavnpbe-rtrmadp-3-business-ai.JPG",
       "sourceName": "Le Monde",
       "language": "fr",
@@ -1966,7 +2506,7 @@
       }
     },
     {
-      "title": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
+      "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
       "link": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
       "description": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
       "date": "2026-12-26T07:43:55+00:00",
@@ -1981,7 +2521,7 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
+          "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
           "description": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
           "sourceCategory": "Global news and geopolitics"
         }
@@ -2222,38 +2762,6 @@
       }
     },
     {
-      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
-      "link": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
-      "description": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
-      "date": "2026-12-26T07:41:17+01:00",
-      "image": "https://www.franceinfo.fr/pictures/EoSpXrKDZmemShtS_heBmYO8qWo/0x0:1200x675/432x243/filters:format(jpg)/2026/12/26/6b2f61456cb8e591580961.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
-          "description": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "The reasons behind Liverpool's curious running stats",
       "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
       "description": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
@@ -2278,38 +2786,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
-      "description": "\"La capitale est visée par une attaque aux missiles balistiques\", a déclaré dès vendredi soir sur Telegram le maire de la plus grande ville ukrainienne.",
-      "date": "2026-12-26T07:16:54+01:00",
-      "image": "https://www.franceinfo.fr/pictures/HY7HTePZ3H0jmX8oDi9XgHcM_Ds/0x520:5000x3333/432x243/filters:format(jpg)/2026/12/26/6b2f835bb986c572011834.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
-          "description": "\"La capitale est visée par une attaque aux missiles balistiques\", a déclaré dès vendredi soir sur Telegram le maire de la plus grande ville ukrainienne.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "sourceCount": 1,
@@ -2406,38 +2882,6 @@
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
-      "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
-      "description": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures d’eau dans une grande partie de la ville.",
-      "date": "2026-12-26T06:25:57+01:00",
-      "image": "https://img.lemde.fr/2026/12/26/106/0/1280/640/644/322/60/0/d4e2613_ftp-1-xlfrgy2x076t-afp-e3er9t4.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
-          "description": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures d’eau dans une grande partie de la ville.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html"
         }
       ],
       "sourceCount": 1,
@@ -2662,6 +3106,38 @@
         {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
+      "link": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html",
+      "description": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé. Convoitées par des amateurs d’histoire et des numismates, ces pièces sont désormais vendues comme de précieux vestiges métalliques, délestés de toute interdiction légale.",
+      "date": "2026-12-26T06:00:21+01:00",
+      "image": "https://img.lemde.fr/2026/12/10/588/0/4700/2350/644/322/60/0/df22e41_upload-1-0s1ht9aptpqt-damas-karim-paulinegauer-lemonde-syriepieces-24.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
+          "description": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé. Convoitées par des amateurs d’histoire et des numismates, ces pièces sont désormais vendues comme de précieux vestiges métalliques, délestés de toute interdiction légale.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html"
         }
       ],
       "sourceCount": 1,
@@ -2926,38 +3402,6 @@
       }
     },
     {
-      "title": "Miliardy dolarów trafią do wybranych firm. Biały Dom potwierdza nowe plany",
-      "link": "https://www.bankier.pl/wiadomosc/miliardy-dolarow-trafia-do-wybranych-firm-bialy-dom-potwierdza-nowe-plany-9243988.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "description": "Biały Dom przyznaje, że administracja Donalda Trumpa zamierza nadal przejmować udziały w prywatnych firmach i nacjonalizować części przedsiębiorstw. „Żegnaj, kapitalizmie” - pisze magazyn „New Republic” („NR”) w tekście pt. „Jak Trump został naczelnym marksistą Ameryki”.",
-      "date": "2026-12-26T06:00:00+01:00",
-      "image": "",
-      "sourceName": "Bankier.pl",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "feed category fallback: Poland",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Miliardy dolarów trafią do wybranych firm. Biały Dom potwierdza nowe plany",
-          "description": "Biały Dom przyznaje, że administracja Donalda Trumpa zamierza nadal przejmować udziały w prywatnych firmach i nacjonalizować części przedsiębiorstw. „Żegnaj, kapitalizmie” - pisze magazyn „New Republic” („NR”) w tekście pt. „Jak Trump został naczelnym marksistą Ameryki”.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bankier.pl",
-          "url": "https://www.bankier.pl/wiadomosc/miliardy-dolarow-trafia-do-wybranych-firm-bialy-dom-potwierdza-nowe-plany-9243988.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Nowe zasady obliczania stażu pracy. ZUS przypomina: emerytura nie wzrośnie",
       "link": "https://www.bankier.pl/wiadomosc/nowe-zasady-obliczania-stazu-pracy-zus-przypomina-emerytura-nie-wzrosnie-9243987.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "description": "Od stycznia do Zakładu Ubezpieczeń Społecznych wpłynęło ponad 977,7 tys. wniosków o wydanie zaświadczenia w sprawie doliczenia do stażu pracy okresów innych niż zatrudnienie na podstawie umowy o pracę. ZUS wydał ponad 1,7 mln zaświadczeń stażowych.",
@@ -3118,38 +3562,6 @@
       }
     },
     {
-      "title": "Marion Cotillard à l’affiche dans « Roma Elastica » : « Jouer dans un film de Bertrand Mandico, c’est entrer dans une œuvre d’art »",
-      "link": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html",
-      "description": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cinéma.",
-      "date": "2026-12-26T05:45:02+01:00",
-      "image": "https://img.lemde.fr/2026/12/16/156/0/3780/1890/644/322/60/0/4545d36_upload-1-czpp1umuxfdn-condor-3238-32a.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Marion Cotillard à l’affiche dans « Roma Elastica » : « Jouer dans un film de Bertrand Mandico, c’est entrer dans une œuvre d’art »",
-          "description": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cinéma.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Jeszcze rok temu było dramatycznie. Dziś Ukraińcy są w najlepszej sytuacji od lat",
       "link": "https://wyborcza.pl/7,75399,33192498,jeszcze-rok-temu-bylo-dramatycznie-dzis-ukraincy-sa-w-najlepszej.html",
       "description": "Na froncie Ukraińcy dokonali niemożliwego, Rosjanie uderzają głową w mur i raczej będą tylko słabnąć. W 2027 roku ciężar wojny jednoznacznie przeniesie się na zaplecze i gabinety polityków.",
@@ -3246,62 +3658,30 @@
       }
     },
     {
-      "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
-      "description": "The ruling coalition of Malaysia’s biggest state reaffirmed its backing for Prime Minister Anwar Ibrahim until the end of his term, in a major boost for the premier days after another key partner left his government and reduced his parliamentary majority.",
-      "date": "2026-12-26T03:42:02+00:00",
-      "image": "",
-      "sourceName": "Bloomberg",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "feed category fallback: Financial markets and economics",
+      "title": "Le top 5 des films préférés des critiques du « Monde » en 2026",
+      "link": "https://www.lemonde.fr/culture/article/2026/12/26/le-top-5-des-films-preferes-des-critiques-du-monde-en-2026_6825394_3246.html",
+      "description": "En cette fin d’année, nos sept critiques de cinéma révèlent les cinq longs-métrages sortis en salle qui les ont respectivement le plus enthousiasmés.",
+      "date": "2026-12-26T04:30:13+01:00",
+      "image": "https://img.lemde.fr/2026/12/21/250/0/3000/1500/644/322/60/0/3795d76_upload-1-oxlj3xcdt26u-film.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
       "classification": {
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
-          "description": "The ruling coalition of Malaysia’s biggest state reaffirmed its backing for Prime Minister Anwar Ibrahim until the end of his term, in a major boost for the premier days after another key partner left his government and reduced his parliamentary majority.",
-          "sourceCategory": "Financial markets and economics"
+          "title": "Le top 5 des films préférés des critiques du « Monde » en 2026",
+          "description": "En cette fin d’année, nos sept critiques de cinéma révèlent les cinq longs-métrages sortis en salle qui les ont respectivement le plus enthousiasmés.",
+          "sourceCategory": "France"
         }
       },
       "sources": [
         {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-      "date": "2026-12-26T02:52:16+00:00",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-          "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/26/le-top-5-des-films-preferes-des-critiques-du-monde-en-2026_6825394_3246.html"
         }
       ],
       "sourceCount": 1,
@@ -3334,38 +3714,6 @@
         {
           "name": "Financial Times",
           "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-      "description": "A Russian ballistic missile attack on Kyiv injured at least 11 people hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended, according to the Kyiv City Military Administration.",
-      "date": "2026-12-26T01:32:40+00:00",
-      "image": "",
-      "sourceName": "Bloomberg",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-          "description": "A Russian ballistic missile attack on Kyiv injured at least 11 people hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended, according to the Kyiv City Military Administration.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce"
         }
       ],
       "sourceCount": 1,
@@ -3472,39 +3820,7 @@
       }
     },
     {
-      "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-      "description": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
-      "date": "2026-12-26T00:01:00+00:00",
-      "image": "",
-      "sourceName": "Bloomberg",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
-          "description": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "title": "The ice swimmer who lost her tolerance to cold and then found it again",
       "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
       "description": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
       "date": "2026-12-26T00:00:55+00:00",
@@ -3519,7 +3835,7 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+          "title": "The ice swimmer who lost her tolerance to cold and then found it again",
           "description": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
           "sourceCategory": "Global news and geopolitics"
         }
@@ -3536,7 +3852,7 @@
       }
     },
     {
-      "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+      "title": "Squeezable and stretchable - the year of the squishy",
       "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
       "description": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
       "date": "2026-12-26T00:00:32+00:00",
@@ -3551,7 +3867,7 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+          "title": "Squeezable and stretchable - the year of the squishy",
           "description": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
           "sourceCategory": "Global news and geopolitics"
         }
@@ -4112,38 +4428,6 @@
       }
     },
     {
-      "title": "Fala protestów w Izraelu. Związki zawodowe ostrzegają przed paraliżem branży",
-      "link": "https://www.bankier.pl/wiadomosc/fala-protestow-w-izraelu-zwiazki-zawodowe-ostrzegaja-przed-paralizem-branzy-9243983.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "description": "136 byłych izraelskich parlamentarzystów i ministrów, w tym dwóch byłych premierów, potępiło w opublikowanym liście „przemoc i pogromy” ludności arabskiej, do których dochodzi podczas demonstracji antyrządowych. Ostrzegli, że podsycanie nienawiści rasowej może doprowadzić do wojny domowej.",
-      "date": "2026-12-25T20:08:00+01:00",
-      "image": "",
-      "sourceName": "Bankier.pl",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "feed category fallback: Poland",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Fala protestów w Izraelu. Związki zawodowe ostrzegają przed paraliżem branży",
-          "description": "136 byłych izraelskich parlamentarzystów i ministrów, w tym dwóch byłych premierów, potępiło w opublikowanym liście „przemoc i pogromy” ludności arabskiej, do których dochodzi podczas demonstracji antyrządowych. Ostrzegli, że podsycanie nienawiści rasowej może doprowadzić do wojny domowej.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bankier.pl",
-          "url": "https://www.bankier.pl/wiadomosc/fala-protestow-w-izraelu-zwiazki-zawodowe-ostrzegaja-przed-paralizem-branzy-9243983.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
       "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
       "description": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder.",
@@ -4264,38 +4548,6 @@
         {
           "name": "Gazeta Wyborcza",
           "url": "https://wyborcza.pl/7,75399,33194211,rosja-planuje-zwiekszyc-pobor-do-wojska-w-nowym-roku-putin.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Les 70 ans de l’affaire Vincendon et Henry au mont Blanc, drame fondateur du secours professionnel en montagne",
-      "link": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html",
-      "description": "L’agonie de ces deux alpinistes, suivie en direct de la vallée de Chamonix, a ému la France durant onze jours, à la fin de l’année 1956. Au-delà de l’emballement médiatique et des querelles de sauveteurs, cette tragédie a marqué la naissance d’un service public.",
-      "date": "2026-12-25T19:00:00+01:00",
-      "image": "https://img.lemde.fr/2026/12/24/413/0/5162/2581/644/322/60/0/c32cf55_upload-1-0jjyrgdllxdf-afp-20191203-1mq3bo-v2-highres-francemountainaccident.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Les 70 ans de l’affaire Vincendon et Henry au mont Blanc, drame fondateur du secours professionnel en montagne",
-          "description": "L’agonie de ces deux alpinistes, suivie en direct de la vallée de Chamonix, a ému la France durant onze jours, à la fin de l’année 1956. Au-delà de l’emballement médiatique et des querelles de sauveteurs, cette tragédie a marqué la naissance d’un service public.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html"
         }
       ],
       "sourceCount": 1,
@@ -4688,38 +4940,6 @@
       }
     },
     {
-      "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
-      "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]",
-      "description": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.",
-      "date": "2026-12-25T16:21:04+01:00",
-      "image": "https://www.franceinfo.fr/pictures/66oFPjALtBLxiv-FlHXCDFCqf5I/0x0:5315x2989/432x243/filters:format(jpg)/2026/12/25/6b2e59f772d6b326953028.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
-          "description": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
       "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
       "description": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
@@ -4912,70 +5132,6 @@
       }
     },
     {
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-      "description": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder.",
-      "date": "2026-12-25T14:32:20+00:00",
-      "image": "",
-      "sourceName": "The Decoder",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-          "description": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "En Espagne, les gauches territoriales en ordre dispersé face à la droite et à l’extrême droite",
-      "link": "https://www.mediapart.fr/journal/international/251226/en-espagne-les-gauches-territoriales-en-ordre-disperse-face-la-droite-et-l-extreme-droite",
-      "description": "Dans le nouveau Parlement espagnol, les partis de gauche à ancrage régional pèsent plus lourd que le Front large, présent à l’échelle nationale. Portés par le rejet du pouvoir sortant et le regain des identités locales, ils doivent encore trouver comment agir ensemble.",
-      "date": "2026-12-25T15:31:53+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2026/12/24/261224-img-en-espagne-les-gauches-territoriales-en-ordre-disperse-face-la-droite-et-l-extreme-droite-jpg.jpg",
-      "sourceName": "Mediapart",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "En Espagne, les gauches territoriales en ordre dispersé face à la droite et à l’extrême droite",
-          "description": "Dans le nouveau Parlement espagnol, les partis de gauche à ancrage régional pèsent plus lourd que le Front large, présent à l’échelle nationale. Portés par le rejet du pouvoir sortant et le regain des identités locales, ils doivent encore trouver comment agir ensemble.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/international/251226/en-espagne-les-gauches-territoriales-en-ordre-disperse-face-la-droite-et-l-extreme-droite"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Świąteczne wydatki ujawniają nierówności. Polacy są głęboko podzieleni",
       "link": "https://www.bankier.pl/wiadomosc/swiateczne-wydatki-ujawniaja-nierownosci-polacy-sa-gleboko-podzieleni-9243974.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
       "description": "W tym roku wydanie na świąteczną żywność ponad 500 zł w przeliczeniu na jednego domownika zaplanowało 15,4 proc. Polaków - wynika z badania UCE Research i Grupy Blix. To odsetek o ponad 3 punkty procentowe wyższy niż w ubiegłym roku.",
@@ -5104,38 +5260,6 @@
       }
     },
     {
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-      "description": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-      "date": "2026-12-25T12:02:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "66 goals in 10 games - the most remarkable day in English football history?",
-          "description": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Jensen Huang and the dark side of the founder myth",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
@@ -5192,230 +5316,6 @@
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
-      "description": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss the critical role strategic oil reserves have played in keeping prices in check. (Source: Bloomberg)",
-      "date": "2026-12-25T11:10:06+00:00",
-      "image": "",
-      "sourceName": "Bloomberg",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-          "description": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss the critical role strategic oil reserves have played in keeping prices in check. (Source: Bloomberg)",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-      "description": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
-      "date": "2026-12-25T11:06:16+00:00",
-      "image": "",
-      "sourceName": "Bloomberg",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-          "description": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Pour ses 100 ans, une résidente d'un Ehpad à Toulouse reçoit plus de 500 cartes de vœux",
-      "link": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]",
-      "description": "Claude Girard a pu souffler ses bougies jeudi entourée de ses filles, petits-enfants, arrière-petits-enfants et de deux caisses pleines de courrier contenant 536 cartes.",
-      "date": "2026-12-25T12:03:19+01:00",
-      "image": "https://www.franceinfo.fr/pictures/bx8sh_ORAX-NXL60XI2OW7TU3vA/0x0:1200x675/432x243/filters:format(jpg)/2026/12/25/6b2e4d6c6eaa9948871339.jpeg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Pour ses 100 ans, une résidente d'un Ehpad à Toulouse reçoit plus de 500 cartes de vœux",
-          "description": "Claude Girard a pu souffler ses bougies jeudi entourée de ses filles, petits-enfants, arrière-petits-enfants et de deux caisses pleines de courrier contenant 536 cartes.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "description": "This holiday season, give the gift of repairability.",
-      "date": "2026-12-25T11:00:28+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
-      "sourceName": "Ars Technica",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "feed category fallback: Technology, AI and science",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-          "description": "This holiday season, give the gift of repairability.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-      "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-      "description": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
-      "date": "2026-12-25T11:00:08+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "sourceName": "Financial Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-          "description": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Rosyjski eksport broni spadł o 64 procent. Krach militarny i polityczny",
-      "link": "https://www.bankier.pl/wiadomosc/rosyjski-eksport-broni-spadl-o-64-procent-krach-militarny-i-polityczny-9243961.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "description": "Turcja podała w czwartek, że zaczęła pozbywać się rosyjskich systemów obrony powietrznej S-400, by pozyskać amerykańskie myśliwce F-35. Decyzja Ankary wpisuje się w szersze zjawisko słabnięcia pozycji Rosji na światowym rynku uzbrojenia oraz jej wpływów geopolitycznych - oceniła Al-Dżazira.",
-      "date": "2026-12-25T12:00:00+01:00",
-      "image": "",
-      "sourceName": "Bankier.pl",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Rosyjski eksport broni spadł o 64 procent. Krach militarny i polityczny",
-          "description": "Turcja podała w czwartek, że zaczęła pozbywać się rosyjskich systemów obrony powietrznej S-400, by pozyskać amerykańskie myśliwce F-35. Decyzja Ankary wpisuje się w szersze zjawisko słabnięcia pozycji Rosji na światowym rynku uzbrojenia oraz jej wpływów geopolitycznych - oceniła Al-Dżazira.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bankier.pl",
-          "url": "https://www.bankier.pl/wiadomosc/rosyjski-eksport-broni-spadl-o-64-procent-krach-militarny-i-polityczny-9243961.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Tajny projekt Legoland. Europejskie służby prowadzą sabotaż w Rosji",
-      "link": "https://www.bankier.pl/wiadomosc/tajny-projekt-legoland-europejskie-sluzby-prowadza-sabotaz-w-rosji-9243971.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "description": "Europejskie służby w ramach specjalnej grupy o kryptonimie Legoland nie tylko dzielą się z Ukrainą informacjami, ale także przeprowadzają cybernetyczne operacje wymierzone w infrastrukturę wojenną Rosji — wynika ze śledztwa holenderskiej gazety „deVolkskrant”.",
-      "date": "2026-12-25T12:00:00+01:00",
-      "image": "",
-      "sourceName": "Bankier.pl",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Tajny projekt Legoland. Europejskie służby prowadzą sabotaż w Rosji",
-          "description": "Europejskie służby w ramach specjalnej grupy o kryptonimie Legoland nie tylko dzielą się z Ukrainą informacjami, ale także przeprowadzają cybernetyczne operacje wymierzone w infrastrukturę wojenną Rosji — wynika ze śledztwa holenderskiej gazety „deVolkskrant”.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bankier.pl",
-          "url": "https://www.bankier.pl/wiadomosc/tajny-projekt-legoland-europejskie-sluzby-prowadza-sabotaz-w-rosji-9243971.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
         }
       ],
       "sourceCount": 1,

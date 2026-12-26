@@ -1,11 +1,11 @@
 {
   "edition": "2026-12-26",
-  "article_count": 169,
+  "article_count": 166,
   "failures": [
     "POLITICO Europe (https://www.politico.eu/feed/): HTTPError: HTTP Error 403: Forbidden",
     "Nature (https://www.nature.com/nature.rss): HTTPError: HTTP Error 503: Backend is unhealthy"
   ],
-  "generated_at": "2026-12-26T11:57:31+01:00",
+  "generated_at": "2026-12-26T12:57:47+01:00",
   "market": {
     "source": "Yahoo Finance",
     "latest": "2026-12-24",

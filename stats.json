@@ -606,15 +606,15 @@
       "total": 177
     },
     "2026-12-26": {
-      "publishers": 16,
+      "publishers": 15,
       "sections": {
-        "Financial": 15,
+        "Financial": 12,
         "France": 39,
-        "Poland": 23,
-        "Technology": 24,
-        "World": 68
+        "Poland": 24,
+        "Technology": 22,
+        "World": 69
       },
-      "total": 169
+      "total": 166
     }
   },
   "schemaVersion": 1
