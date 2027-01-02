@@ -1,0 +1,20 @@
+{
+  "edition": "2027-01-02",
+  "article_count": 245,
+  "failures": [
+    "POLITICO Europe (https://www.politico.eu/feed/): HTTPError: HTTP Error 403: Forbidden",
+    "MIT Technology Review (https://www.technologyreview.com/feed/): ParseError: not well-formed (invalid token): line 262, column 245"
+  ],
+  "generated_at": "2027-01-02T15:57:20+01:00",
+  "market": {
+    "source": "Yahoo Finance",
+    "latest": "2026-12-31",
+    "errors": [],
+    "sentiment": {
+      "latest": "2026-12-31",
+      "index": 58.6,
+      "errors": []
+    }
+  },
+  "output": "/home/runner/work/_temp/news-edition"
+}
