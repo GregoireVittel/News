@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T15:57:20+01:00",
+  "generatedAt": "2027-01-02T16:57:21+01:00",
   "sections": [
     "Poland",
     "France",
@@ -9,6 +9,966 @@
     "Financial"
   ],
   "articles": [
+    {
+      "title": "Live Updates: Trump Officials Address the U.S. After Heavy Strikes on Iran",
+      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "description": "President Trump said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat. Israeli officials said that Israel assessed that Iran’s supreme leader was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.",
+      "date": "2027-01-02T15:54:31+00:00",
+      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-promo-930am-fgpk-copy/02iran-blog-videocover-fgpk-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Live Updates: Trump Officials Address the U.S. After Heavy Strikes on Iran",
+          "description": "President Trump said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat. Israeli officials said that Israel assessed that Iran’s supreme leader was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
+      "description": "",
+      "date": "2027-01-02T15:54:30+00:00",
+      "image": "",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Here’s the latest.",
+          "description": "",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "DIRECT - Trump vise « la destruction de la machine de guerre iranienne »",
+      "link": "https://www.lesechos.fr/monde/afrique-moyen-orient/direct-trump-relance-la-guerre-en-iran-les-derniers-evenements-2270042",
+      "description": "Des frappes américaines et israéliennes ciblent des hauts responsables du régime iranien et des infrastructures civiles et militaires. Le sort du Guide suprême, Mojtaba Khamenei, reste inconnu. Téhéran a répondu et plusieurs ambassades américaines au Moyen-Orient auraient été touchées.",
+      "date": "2027-01-02T15:48:16+00:00",
+      "image": "https://media.lesechos.com/api/v1/images/view/6b38bd5efd78d79fff000911/640x360/0220270069448-web-tete.jpg",
+      "sourceName": "Les Échos",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "DIRECT - Trump vise « la destruction de la machine de guerre iranienne »",
+          "description": "Des frappes américaines et israéliennes ciblent des hauts responsables du régime iranien et des infrastructures civiles et militaires. Le sort du Guide suprême, Mojtaba Khamenei, reste inconnu. Téhéran a répondu et plusieurs ambassades américaines au Moyen-Orient auraient été touchées.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Les Échos",
+          "url": "https://www.lesechos.fr/monde/afrique-moyen-orient/direct-trump-relance-la-guerre-en-iran-les-derniers-evenements-2270042"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis",
+      "link": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
+      "description": "La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.",
+      "date": "2027-01-02T16:47:44+01:00",
+      "image": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis",
+          "description": "La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Guerre au Moyen-Orient : Emmanuel Macron annonce l'envoi d'une \"frégate de défense aérienne\" pour \"la protection de Chypre et de l'Europe\" face au risque de frappes iraniennes",
+      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
+      "description": "Les bombardements menés conjointement par les Etats-Unis et Israël samedi matin ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé iranien. En Irak, des frappes ont également fait 42 morts et 165 blessés.",
+      "date": "2027-01-02T16:47:33+01:00",
+      "image": "https://www.franceinfo.fr/pictures/vSmekc9BDpIceqIizjJ9PGfEr08/0x530:5392x3563/432x243/filters:format(jpg)/2027/01/02/6b391bd04708e880000747.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Guerre au Moyen-Orient : Emmanuel Macron annonce l'envoi d'une \"frégate de défense aérienne\" pour \"la protection de Chypre et de l'Europe\" face au risque de frappes iraniennes",
+          "description": "Les bombardements menés conjointement par les Etats-Unis et Israël samedi matin ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé iranien. En Irak, des frappes ont également fait 42 morts et 165 blessés.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "La France à l’heure du déclassement : les finances publiques tricolores inquiètent le reste de l’Europe",
+      "link": "https://www.lemonde.fr/politique/article/2027/01/02/la-france-a-l-heure-du-declassement-les-finances-publiques-tricolores-inquietent-le-reste-de-l-europe_6827493_823448.html",
+      "description": "« La peur du déclassement français » (9/10). Pour s’endetter, la France doit depuis 2026 payer plus cher que tous les autres Etats de la zone euro, même l’Italie ou la Grèce. L’Hexagone est désormais considéré par les investisseurs comme le plus à risque parmi les pays qui utilisent la monnaie européenne.",
+      "date": "2027-01-02T16:46:13+01:00",
+      "image": "https://img.lemde.fr/2026/04/05/1448/0/1817/908/644/322/60/0/68c4999_upload-1-mqxaf6prk9bq-fke6371.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "Financial",
+      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "La France à l’heure du déclassement : les finances publiques tricolores inquiètent le reste de l’Europe",
+          "description": "« La peur du déclassement français » (9/10). Pour s’endetter, la France doit depuis 2026 payer plus cher que tous les autres Etats de la zone euro, même l’Italie ou la Grèce. L’Hexagone est désormais considéré par les investisseurs comme le plus à risque parmi les pays qui utilisent la monnaie européenne.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2027/01/02/la-france-a-l-heure-du-declassement-les-finances-publiques-tricolores-inquietent-le-reste-de-l-europe_6827493_823448.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+      "description": "Without mentioning his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his approach to Iran and that of Benjamin Netanyahu.",
+      "date": "2027-01-02T15:43:54+00:00",
+      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-israel-iran-assess-lqhj/02iran-blog-israel-iran-assess-lqhj-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu",
+          "description": "Without mentioning his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his approach to Iran and that of Benjamin Netanyahu.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Trump chce walczyć aż do \"zniszczenia irańskiej machiny wojennej\". Ataki odwetowe bagatelizuje",
+      "link": "https://wyborcza.pl/7,75399,33201335,trump-chce-walczyc-az-do-zniszczenia-iranskiej-machiny-wojennej.html",
+      "description": "Donald Trump zadeklarował, że wojsko będzie prowadzić działania przeciwko Iranowi aż do osiągnięcia wszystkich celów militarnych. Prezydent USA mówił o \"śmiercionośnych substancjach chemicznych\", których Iran miał próbować użyć do przeprowadzenia zamachu na niego.",
+      "date": "2027-01-02T15:37:00+00:00",
+      "image": "",
+      "sourceName": "Gazeta Wyborcza",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Trump chce walczyć aż do \"zniszczenia irańskiej machiny wojennej\". Ataki odwetowe bagatelizuje",
+          "description": "Donald Trump zadeklarował, że wojsko będzie prowadzić działania przeciwko Iranowi aż do osiągnięcia wszystkich celów militarnych. Prezydent USA mówił o \"śmiercionośnych substancjach chemicznych\", których Iran miał próbować użyć do przeprowadzenia zamachu na niego.",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Gazeta Wyborcza",
+          "url": "https://wyborcza.pl/7,75399,33201335,trump-chce-walczyc-az-do-zniszczenia-iranskiej-machiny-wojennej.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Trump’s Iran strikes deepen rift with western allies",
+      "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+      "description": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+      "date": "2027-01-02T15:35:53+00:00",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e23e252-1009-4114-bb6c-533187d34ff6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "sourceName": "Financial Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Trump’s Iran strikes deepen rift with western allies",
+          "description": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Attacks severely disrupt Gulf air travel",
+      "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+      "description": "Emirates and other carriers cancel dozens of flights at height of holiday season",
+      "date": "2027-01-02T15:34:32+00:00",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F166fd27e-50e4-4d4a-b98d-c34c010e342d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "sourceName": "Financial Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Attacks severely disrupt Gulf air travel",
+          "description": "Emirates and other carriers cancel dozens of flights at height of holiday season",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Trump pins legacy on revival of Iran war",
+      "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+      "description": "US president defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+      "date": "2027-01-02T15:34:22+00:00",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6285d9a5-64e2-44f9-9261-a21e6e971791.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "sourceName": "Financial Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Trump pins legacy on revival of Iran war",
+          "description": "US president defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Trump Vows to Continue Iran War Until Goals Are Met",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-02/trump-vows-to-continue-iran-war-until-goals-are-met-video",
+      "description": "Speaking at Mar-a-Lago, President Donald Trump defends renewed US and Israeli strikes on Iran in remarks aired on Bloomberg This Weekend, vowing to continue military operations until the administration’s objectives are met. Trump reiterates his commitment to preventing Iran from acquiring a nuclear weapon, cites alleged threats against US officials and criticizes Democrats for opposing the war. (Source: Bloomberg)",
+      "date": "2027-01-02T15:31:19+00:00",
+      "image": "",
+      "sourceName": "Bloomberg",
+      "language": "en",
+      "category": "Financial markets and economics",
+      "sourceCategory": "Financial markets and economics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Trump Vows to Continue Iran War Until Goals Are Met",
+          "description": "Speaking at Mar-a-Lago, President Donald Trump defends renewed US and Israeli strikes on Iran in remarks aired on Bloomberg This Weekend, vowing to continue military operations until the administration’s objectives are met. Trump reiterates his commitment to preventing Iran from acquiring a nuclear weapon, cites alleged threats against US officials and criticizes Democrats for opposing the war. (Source: Bloomberg)",
+          "sourceCategory": "Financial markets and economics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2027-01-02/trump-vows-to-continue-iran-war-until-goals-are-met-video"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "En Ukraine, les frappes russes ont repris dans plusieurs régions, dont la capitale, après une fragile trêve du Nouvel an",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-ont-repris-dans-plusieurs-regions-dont-la-capitale-apres-une-fragile-treve-du-nouvel-an_8353616.html#xtor=RSS-3-[lestitres]",
+      "description": "Deux personnes sont mortes samedi matin dans la région de Kharkiv et à Zaporijjia, ont notamment rapporté les autorités ukrainiennes.",
+      "date": "2027-01-02T16:27:20+01:00",
+      "image": "https://www.franceinfo.fr/pictures/3bm8pFMSV-2-23AkNIPZZTjqIF4/0x333:3200x2133/432x243/filters:format(jpg)/2027/01/02/6b3916d63b822182347865.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "En Ukraine, les frappes russes ont repris dans plusieurs régions, dont la capitale, après une fragile trêve du Nouvel an",
+          "description": "Deux personnes sont mortes samedi matin dans la région de Kharkiv et à Zaporijjia, ont notamment rapporté les autorités ukrainiennes.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-ont-repris-dans-plusieurs-regions-dont-la-capitale-apres-une-fragile-treve-du-nouvel-an_8353616.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "World Leaders Condemn Strikes on Iran, Fearing Wider Conflict",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/world-leaders-condemn-strikes-on-iran.html",
+      "description": "The latest round of U.S. and Israeli-led strikes and Iranian counterattacks have raised concerns that the global economy will be disrupted.",
+      "date": "2027-01-02T15:27:10+00:00",
+      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-global-reax-cqlf/02iran-blog-global-reax-cqlf-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "Financial",
+      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "World Leaders Condemn Strikes on Iran, Fearing Wider Conflict",
+          "description": "The latest round of U.S. and Israeli-led strikes and Iranian counterattacks have raised concerns that the global economy will be disrupted.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/world-leaders-condemn-strikes-on-iran.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "What to Know About the New U.S.-Israeli Attacks on Iran",
+      "link": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+      "description": "The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.",
+      "date": "2027-01-02T15:25:03+00:00",
+      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-wtk-01-cvbq/02int-iran-wtk-01-cvbq-mediumSquareAt3X.jpg",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "What to Know About the New U.S.-Israeli Attacks on Iran",
+          "description": "The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+      "description": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
+      "date": "2027-01-02T15:24:08+00:00",
+      "image": "",
+      "sourceName": "The New York Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.",
+          "description": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Lou Jeanmonnot et les Bleues du biathlon assomment la concurrence dans le relais de Pokljuka",
+      "link": "https://www.lemonde.fr/sport/article/2027/01/02/lou-jeanmonnot-et-les-bleues-du-biathlon-assomment-la-concurrence-dans-le-relais-de-pokljuka_6827490_3242.html",
+      "description": "L’équipe de France n’a jamais été inquiétée lors d’une course parfaitement lancée par Julia Simon, impériale sur les skis et derrière la carabine. Dans la matinée, leurs homologues masculins ont fini deuxième du relais remporté par de surprenants Tchèques.",
+      "date": "2027-01-02T16:23:41+01:00",
+      "image": "https://img.lemde.fr/2027/01/02/750/0/4500/2250/644/322/60/0/c8397c5_ftp-1-hdd842w9t69p-afp-e3un687.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Lou Jeanmonnot et les Bleues du biathlon assomment la concurrence dans le relais de Pokljuka",
+          "description": "L’équipe de France n’a jamais été inquiétée lors d’une course parfaitement lancée par Julia Simon, impériale sur les skis et derrière la carabine. Dans la matinée, leurs homologues masculins ont fini deuxième du relais remporté par de surprenants Tchèques.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2027/01/02/lou-jeanmonnot-et-les-bleues-du-biathlon-assomment-la-concurrence-dans-le-relais-de-pokljuka_6827490_3242.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Rubio Says Now Is the Time for US to ‘Finish the Job’ in Iran",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-02/rubio-now-is-the-time-to-finish-the-job-in-iran-video",
+      "description": "US Secretary of State Marco Rubio says President Donald Trump “has done what should have been done a long time ago” as he sought to justify fresh airstrikes on Iran following months of stalled negotiations. Rubio spoke Saturday during a press briefing at Trump’s Mar-a-Lago resort in Florida. (Source: Bloomberg)",
+      "date": "2027-01-02T15:21:50+00:00",
+      "image": "",
+      "sourceName": "Bloomberg",
+      "language": "en",
+      "category": "Financial markets and economics",
+      "sourceCategory": "Financial markets and economics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Rubio Says Now Is the Time for US to ‘Finish the Job’ in Iran",
+          "description": "US Secretary of State Marco Rubio says President Donald Trump “has done what should have been done a long time ago” as he sought to justify fresh airstrikes on Iran following months of stalled negotiations. Rubio spoke Saturday during a press briefing at Trump’s Mar-a-Lago resort in Florida. (Source: Bloomberg)",
+          "sourceCategory": "Financial markets and economics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2027-01-02/rubio-now-is-the-time-to-finish-the-job-in-iran-video"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "description": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+      "date": "2027-01-02T15:20:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
+      "sourceName": "BBC News",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+          "description": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
+      "description": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué en lançant des missiles et des drones contre plusieurs pays voisins.",
+      "date": "2027-01-02T16:17:55+01:00",
+      "image": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+          "description": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué en lançant des missiles et des drones contre plusieurs pays voisins.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Iran Attacks Saudi’s Biggest Oil Refinery at Ras Tanura",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack",
+      "description": "Saudi Arabia’s Ras Tanura oil refinery came under attack by Iran, the country’s defense ministry said on Saturday, as the latest escalation in the Middle East war expands to key energy infrastructure sites.",
+      "date": "2027-01-02T15:13:01+00:00",
+      "image": "",
+      "sourceName": "Bloomberg",
+      "language": "en",
+      "category": "Financial markets and economics",
+      "sourceCategory": "Financial markets and economics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Iran Attacks Saudi’s Biggest Oil Refinery at Ras Tanura",
+          "description": "Saudi Arabia’s Ras Tanura oil refinery came under attack by Iran, the country’s defense ministry said on Saturday, as the latest escalation in the Middle East war expands to key energy infrastructure sites.",
+          "sourceCategory": "Financial markets and economics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Burnham says UK does not support US-Israel strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+      "description": "In a statement, the prime minister said \"more conflict in the Middle East is not the answer\".",
+      "date": "2027-01-02T15:11:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2008/live/ba715560-06ba-11f2-bcdd-2d50b06c43b3.jpg",
+      "sourceName": "BBC News",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Burnham says UK does not support US-Israel strikes on Iran",
+          "description": "In a statement, the prime minister said \"more conflict in the Middle East is not the answer\".",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Letting AI suggest research topics could narrow the scope of science",
+      "link": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+      "description": "Vanderbilt University researchers warn of an \"epistemic collapse\" after analyzing 496,000 AI-generated research ideas. In the first round alone, proposals from GPT-4o-mini and Claude Fable 5.2 scored about half as high as published papers on a measure of topical diversity. When the models built on their own suggestions, their scores could fall much further. The article Letting AI suggest research topics could narrow the scope of science appeared first on The Decoder.",
+      "date": "2027-01-02T15:11:00+00:00",
+      "image": "",
+      "sourceName": "The Decoder",
+      "language": "en",
+      "category": "Technology, AI and science",
+      "sourceCategory": "Technology, AI and science",
+      "section": "Technology",
+      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Letting AI suggest research topics could narrow the scope of science",
+          "description": "Vanderbilt University researchers warn of an \"epistemic collapse\" after analyzing 496,000 AI-generated research ideas. In the first round alone, proposals from GPT-4o-mini and Claude Fable 5.2 scored about half as high as published papers on a measure of topical diversity. When the models built on their own suggestions, their scores could fall much further. The article Letting AI suggest research topics could narrow the scope of science appeared first on The Decoder.",
+          "sourceCategory": "Technology, AI and science"
+        }
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Listen: Tehran retaliates after new US-Israeli strikes",
+      "link": "https://www.bbc.co.uk/sounds/play/p0px27bn?at_medium=RSS&at_campaign=rss",
+      "description": "Iran says more than 90 people have been killed as the US and Israel hit nuclear sites",
+      "date": "2027-01-02T15:06:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fac/live/c43dcac0-06c3-11f2-b462-6bbda1ac84cb.jpg",
+      "sourceName": "BBC News",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Listen: Tehran retaliates after new US-Israeli strikes",
+          "description": "Iran says more than 90 people have been killed as the US and Israel hit nuclear sites",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/sounds/play/p0px27bn?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "USA zrzuciły na Iran \"matkę wszystkich bomb\", GBU-43. Czy uda się zastraszyć Strażników Rewolucji?",
+      "link": "https://wyborcza.pl/7,75399,33201310,usa-zrzucily-na-iran-matke-wszystkich-bomb-gbu-43-czy-uda.html",
+      "description": "Bomba GBU-43 zwana matką wszystkich bomb to najsilniejsza konwencjonalna broń w amerykańskim arsenale. Ładunek wybuchowy tworzy mieszanina heksogenu, trotylu i sproszkowanego aluminium, a jej moc ocenia się na 11 ton trotylu.",
+      "date": "2027-01-02T15:05:00+00:00",
+      "image": "",
+      "sourceName": "Gazeta Wyborcza",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "USA zrzuciły na Iran \"matkę wszystkich bomb\", GBU-43. Czy uda się zastraszyć Strażników Rewolucji?",
+          "description": "Bomba GBU-43 zwana matką wszystkich bomb to najsilniejsza konwencjonalna broń w amerykańskim arsenale. Ładunek wybuchowy tworzy mieszanina heksogenu, trotylu i sproszkowanego aluminium, a jej moc ocenia się na 11 ton trotylu.",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Gazeta Wyborcza",
+          "url": "https://wyborcza.pl/7,75399,33201310,usa-zrzucily-na-iran-matke-wszystkich-bomb-gbu-43-czy-uda.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Trump says renewed US-Israeli assault on Iran ‘dwarfed’ strikes that began war",
+      "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+      "description": "Tehran has retaliated with strikes against Israel and Gulf after supreme leader targeted",
+      "date": "2027-01-02T15:01:40+00:00",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8787414c-ecf2-4918-8bbc-da455a68b5e3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "sourceName": "Financial Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Trump says renewed US-Israeli assault on Iran ‘dwarfed’ strikes that began war",
+          "description": "Tehran has retaliated with strikes against Israel and Gulf after supreme leader targeted",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Ekspertka dla \"Wyborczej\": \"To nie tylko inny atak, ale już zupełnie inna wojna\"",
+      "link": "https://wyborcza.pl/7,75399,33201294,ekspertka-dla-wyborczej-to-nie-tylko-inny-atak-ale-juz.html",
+      "description": "Karolina Cieślik-Jakubiak*: \"Jeśli dojdzie do ostrzału tankowców, czeka nas widmo kryzysu energetycznego potężniejszego niż kiedykolwiek\".",
+      "date": "2027-01-02T15:01:00+00:00",
+      "image": "",
+      "sourceName": "Gazeta Wyborcza",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "Poland",
+      "sectionReason": "feed category fallback: Poland",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Ekspertka dla \"Wyborczej\": \"To nie tylko inny atak, ale już zupełnie inna wojna\"",
+          "description": "Karolina Cieślik-Jakubiak*: \"Jeśli dojdzie do ostrzału tankowców, czeka nas widmo kryzysu energetycznego potężniejszego niż kiedykolwiek\".",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Gazeta Wyborcza",
+          "url": "https://wyborcza.pl/7,75399,33201294,ekspertka-dla-wyborczej-to-nie-tylko-inny-atak-ale-juz.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "\"C'est le bazar\" : en Savoie, la circulation toujours compliquée après le passage de la tempête Eric",
+      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/reportage-c-est-le-bazar-en-savoie-la-circulation-toujours-compliquee-apres-le-passage-de-la-tempete-eric_8353583.html#xtor=RSS-3-[lestitres]",
+      "description": "La circulation sur les routes des Alpes reste perturbée par de nouvelles fortes chutes de neige, samedi au lendemain d'importantes difficultés causées par la météo.",
+      "date": "2027-01-02T15:58:18+01:00",
+      "image": "https://www.franceinfo.fr/pictures/kh91P4axaGJCWVQEQuRnidAFjFc/0x282:4800x2982/432x243/filters:format(jpg)/2027/01/02/6b390a01b1eb2510344214.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "\"C'est le bazar\" : en Savoie, la circulation toujours compliquée après le passage de la tempête Eric",
+          "description": "La circulation sur les routes des Alpes reste perturbée par de nouvelles fortes chutes de neige, samedi au lendemain d'importantes difficultés causées par la météo.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/reportage-c-est-le-bazar-en-savoie-la-circulation-toujours-compliquee-apres-le-passage-de-la-tempete-eric_8353583.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Tesla posts record sales but fails to reclaim EV crown from BYD",
+      "link": "https://www.ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444?syn-25a6b1a6=1",
+      "description": "US carmaker delivered 1.84mn fully electric cars in 2026, with sales boosted by rising fuel prices",
+      "date": "2027-01-02T14:57:15+00:00",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2137e0b6-eccd-4fa5-87d8-26d55306072f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "sourceName": "Financial Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "feed category fallback: Global news and geopolitics",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Tesla posts record sales but fails to reclaim EV crown from BYD",
+          "description": "US carmaker delivered 1.84mn fully electric cars in 2026, with sales boosted by rising fuel prices",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444?syn-25a6b1a6=1"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "EN DIRECT, guerre en Ukraine : le deuxième cessez-le-feu a pris fin, suivez nos dernières informations",
+      "link": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-le-deuxieme-cessez-le-feu-a-pris-fin-suivez-nos-dernieres-informations_6825724_3210.html",
+      "description": "La Russie avait enfreint ce deuxième cessez-le-feu près de 10 000 fois, selon Kiev. Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "date": "2027-01-02T15:55:25+01:00",
+      "image": "https://img.lemde.fr/2027/01/02/0/0/1280/640/644/322/60/0/63a73fc_ftp-1-uuv9x23br577-2027-01-02t100859z-34874174-rc29kpa7tvo3-rtrmadp-3-ukraine-crisis-attack-sumy.JPG",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "EN DIRECT, guerre en Ukraine : le deuxième cessez-le-feu a pris fin, suivez nos dernières informations",
+          "description": "La Russie avait enfreint ce deuxième cessez-le-feu près de 10 000 fois, selon Kiev. Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-le-deuxieme-cessez-le-feu-a-pris-fin-suivez-nos-dernieres-informations_6825724_3210.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
     {
       "title": "Iran’s Nuclear Ambitions Persist Despite Strikes",
       "link": "https://www.bloomberg.com/news/videos/2027-01-02/iran-s-nuclear-ambitions-persist-despite-strikes-video",
@@ -42,139 +1002,11 @@
       }
     },
     {
-      "title": "Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran",
-      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "description": "Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.",
-      "date": "2027-01-02T14:51:50+00:00",
-      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-promo-930am-fgpk-copy/02iran-blog-videocover-fgpk-mediumSquareAt3X.jpg",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Live Updates: President Trump Addresses the Nation After Night of Heavy Strikes on Iran",
-          "description": "Three Israeli defense officials said that Israel assessed that the supreme leader, Ayatollah Mojtaba Khamenei, was assassinated. Iran’s foreign minister said he was “confident that he is fine,” though they had not been in contact.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Here’s the latest.",
-      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
-      "description": "",
-      "date": "2027-01-02T14:51:48+00:00",
-      "image": "",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Here’s the latest.",
-          "description": "",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
-      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
-      "description": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué en lançant des missiles et des drones contre plusieurs pays voisins.",
-      "date": "2027-01-02T15:51:19+01:00",
-      "image": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
-          "description": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué en lançant des missiles et des drones contre plusieurs pays voisins.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "DIRECT - Trump relance la guerre en Iran : le sort du Guide suprême Mojtaba Khamenei inconnu",
-      "link": "https://www.lesechos.fr/monde/afrique-moyen-orient/direct-trump-relance-la-guerre-en-iran-les-derniers-evenements-2270042",
-      "description": "Des frappes américaines et israéliennes ciblent des hauts responsables du régime iranien et des infrastructures civiles et militaires. Téhéran a répondu et deux ambassades américaines au Moyen-Orient auraient été touchées, à Ryad et Bagdad.",
-      "date": "2027-01-02T14:50:57+00:00",
-      "image": "https://media.lesechos.com/api/v1/images/view/6b38bd5efd78d79fff000911/640x360/0220270069448-web-tete.jpg",
-      "sourceName": "Les Échos",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "DIRECT - Trump relance la guerre en Iran : le sort du Guide suprême Mojtaba Khamenei inconnu",
-          "description": "Des frappes américaines et israéliennes ciblent des hauts responsables du régime iranien et des infrastructures civiles et militaires. Téhéran a répondu et deux ambassades américaines au Moyen-Orient auraient été touchées, à Ryad et Bagdad.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Les Échos",
-          "url": "https://www.lesechos.fr/monde/afrique-moyen-orient/direct-trump-relance-la-guerre-en-iran-les-derniers-evenements-2270042"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "En Isère, une voiture se fait emporter par une avalanche",
-      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/avalanches/en-isere-une-voiture-se-fait-emporter-par-une-avalanche_8353598.html#xtor=RSS-3-[lestitres]",
-      "description": "En Isère, une voiture a été emportée par une avalanche dans la matinée du vendredi 1er janvier, piégeant une jeune femme de 22 ans, retrouvée vivante mais en urgence absolue. En Savoie, les chutes de neige ont provoqué plusieurs accidents et contraint 500 personnes à être hébergées en urgence.",
-      "date": "2027-01-02T15:50:53+01:00",
-      "image": "https://www.franceinfo.fr/pictures/2XLoOLiGfERudPQ0rtNNPDvzYVk/0x34:1331x782/432x243/filters:format(jpg)/2027/01/02/6b3903e99d855834258712.jpg",
+      "title": "\"Latresne a toujours été inondée, (...) mais comme ça, jamais\" : en Gironde, une commune envahie par les eaux",
+      "link": "https://www.franceinfo.fr/france/nouvelle-aquitaine/gironde/latresne-une-commune-envahie-par-les-eaux_8353568.html#xtor=RSS-3-[lestitres]",
+      "description": "Après de fortes pluies dans la nuit du 1er au 2 janvier, deux secteurs de Latresne, en Gironde, ont été inondés. Environ 250 habitants ont dû être évacués, et certains ont tout perdu. Si le niveau de l’eau commence à baisser, la décrue pourrait prendre plusieurs jours.",
+      "date": "2027-01-02T15:41:31+01:00",
+      "image": "https://www.franceinfo.fr/pictures/3n4IGFhxXz-DsQl63cQ5MXHlqKs/0x38:1296x767/432x243/filters:format(jpg)/2027/01/02/6b38fa9d08079020051935.jpg",
       "sourceName": "franceinfo",
       "language": "fr",
       "category": "France",
@@ -185,79 +1017,15 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "En Isère, une voiture se fait emporter par une avalanche",
-          "description": "En Isère, une voiture a été emportée par une avalanche dans la matinée du vendredi 1er janvier, piégeant une jeune femme de 22 ans, retrouvée vivante mais en urgence absolue. En Savoie, les chutes de neige ont provoqué plusieurs accidents et contraint 500 personnes à être hébergées en urgence.",
+          "title": "\"Latresne a toujours été inondée, (...) mais comme ça, jamais\" : en Gironde, une commune envahie par les eaux",
+          "description": "Après de fortes pluies dans la nuit du 1er au 2 janvier, deux secteurs de Latresne, en Gironde, ont été inondés. Environ 250 habitants ont dû être évacués, et certains ont tout perdu. Si le niveau de l’eau commence à baisser, la décrue pourrait prendre plusieurs jours.",
           "sourceCategory": "France"
         }
       },
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/avalanches/en-isere-une-voiture-se-fait-emporter-par-une-avalanche_8353598.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Électricité, transports... La tempête Éric paralyse une partie de la France",
-      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/electricite-transports-la-tempete-eric-paralyse-une-partie-de-la-france_8353580.html#xtor=RSS-3-[lestitres]",
-      "description": "Dans la nuit du vendredi 1er au samedi 2 janvier, la tempête Éric a provoqué des centaines de chutes d’arbres, perturbant la circulation des trains et privant plusieurs foyers d’électricité. De l’Oise à la Bretagne, les agents de la SNCF et d’Enedis sont mobilisés pour rétablir les réseaux.",
-      "date": "2027-01-02T15:49:03+01:00",
-      "image": "https://www.franceinfo.fr/pictures/efjmSyu5nAum23GU0yUmOCqnLTA/0x0:813x458/432x243/filters:format(jpg)/2027/01/02/6b390145e2134273101443.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Électricité, transports... La tempête Éric paralyse une partie de la France",
-          "description": "Dans la nuit du vendredi 1er au samedi 2 janvier, la tempête Éric a provoqué des centaines de chutes d’arbres, perturbant la circulation des trains et privant plusieurs foyers d’électricité. De l’Oise à la Bretagne, les agents de la SNCF et d’Enedis sont mobilisés pour rétablir les réseaux.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/electricite-transports-la-tempete-eric-paralyse-une-partie-de-la-france_8353580.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Guerre au Moyen-Orient : \"Il s'agit de protéger l'Amérique de ceux qui veulent la détruire\", se justifie Donald Trump après les frappes américaines et israéliennes menées en Iran",
-      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
-      "description": "Ces bombardements ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé iranien. En Irak, des frappes imputées aux Etats-Unis et à Israël ont fait 42 morts et 165 blessés.",
-      "date": "2027-01-02T15:45:22+01:00",
-      "image": "https://www.franceinfo.fr/pictures/_CnZJaNmLKrtX5uzjYT8VBW9c2M/0x815:8256x5459/432x243/filters:format(jpg)/2027/01/02/6b390a8f28586845597056.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Guerre au Moyen-Orient : \"Il s'agit de protéger l'Amérique de ceux qui veulent la détruire\", se justifie Donald Trump après les frappes américaines et israéliennes menées en Iran",
-          "description": "Ces bombardements ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé iranien. En Irak, des frappes imputées aux Etats-Unis et à Israël ont fait 42 morts et 165 blessés.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/france/nouvelle-aquitaine/gironde/latresne-une-commune-envahie-par-les-eaux_8353568.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "sourceCount": 1,
@@ -298,30 +1066,62 @@
       }
     },
     {
-      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
-      "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
-      "description": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
-      "date": "2027-01-02T14:34:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "title": "\"Tabloïd\" : Danny Boyle signe un film bancal sur l'ascension controversée du journal \"The Sun\"",
+      "link": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/tabloid-danny-boyle-signe-un-film-bancal-sur-l-ascension-controversee-du-journal-the-sun_8333454.html#xtor=RSS-3-[lestitres]",
+      "description": "Malgré un début tonitruant, le réalisateur oscarisé de \"Slumdog Millionaire\" peine à s'affranchir de la pièce de théâtre qu'il adapte. Son film s'attache aux deux personnages principaux et néglige des pistes plus prometteuses.",
+      "date": "2027-01-02T15:40:21+01:00",
+      "image": "https://www.franceinfo.fr/pictures/lYHwoZ_Hc0hs4cIkjsL6vh2vuPU/0x853:8192x5461/432x243/filters:format(jpg)/2026/12/21/6b295ad6b1708597473956.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
       "classification": {
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
-          "description": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
-          "sourceCategory": "Global news and geopolitics"
+          "title": "\"Tabloïd\" : Danny Boyle signe un film bancal sur l'ascension controversée du journal \"The Sun\"",
+          "description": "Malgré un début tonitruant, le réalisateur oscarisé de \"Slumdog Millionaire\" peine à s'affranchir de la pièce de théâtre qu'il adapte. Son film s'attache aux deux personnages principaux et néglige des pistes plus prometteuses.",
+          "sourceCategory": "France"
         }
       },
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss"
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/tabloid-danny-boyle-signe-un-film-bancal-sur-l-ascension-controversee-du-journal-the-sun_8333454.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Les Françaises écrasent la concurrence et s'imposent sur le relais de Pokljuka en Coupe du monde de biathlon",
+      "link": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-francaises-ecrasent-la-concurrence-et-s-imposent-sur-le-relais-de-pokljuka-en-coupe-du-monde-de-biathlon_8353610.html#xtor=RSS-3-[lestitres]",
+      "description": "Déjà victorieuse du premier relais de la saison en décembre, l'équipe de France féminine a doublé la mise samedi en Slovénie. Elle a largement devancé la Suède et l'Autriche.",
+      "date": "2027-01-02T15:34:46+01:00",
+      "image": "https://www.franceinfo.fr/pictures/cS4u3ZsB5ixMWPWhHwXjYMpIuyQ/0x234:4500x2765/432x243/filters:format(jpg)/2027/01/02/6b390662a418b659639480.jpg",
+      "sourceName": "franceinfo",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Les Françaises écrasent la concurrence et s'imposent sur le relais de Pokljuka en Coupe du monde de biathlon",
+          "description": "Déjà victorieuse du premier relais de la saison en décembre, l'équipe de France féminine a doublé la mise samedi en Slovénie. Elle a largement devancé la Suède et l'Autriche.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-francaises-ecrasent-la-concurrence-et-s-imposent-sur-le-relais-de-pokljuka-en-coupe-du-monde-de-biathlon_8353610.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "sourceCount": 1,
@@ -522,38 +1322,6 @@
       }
     },
     {
-      "title": "Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis",
-      "link": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
-      "description": "La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.",
-      "date": "2027-01-02T15:18:19+01:00",
-      "image": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis",
-          "description": "La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Cancian Sees No Clear Path to Ending Iran War",
       "link": "https://www.bloomberg.com/news/videos/2027-01-02/cancian-sees-no-clear-path-to-ending-iran-war-video",
       "description": "Mark Cancian, senior adviser at the Center for Strategic and International Studies, tells Bloomberg This Weekend hosts Carol Massar and Nathan Hager that US and Israeli military gains have failed to translate into political concessions from Iran. He discusses the Iranian leadership’s willingness to endure a prolonged conflict, the risks of wider regional escalation and the potential impact on US alliances in the Middle East. (Source: Bloomberg)",
@@ -586,6 +1354,38 @@
       }
     },
     {
+      "title": "Gorąco na Bliskim Wschodzie. Ambasada USA w Jerozolimie wstrzymuje pracę",
+      "link": "https://www.bankier.pl/wiadomosc/goraco-na-bliskim-wschodzie-ambasada-usa-w-jerozolimie-wstrzymuje-prace-9245030.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "description": "Departament Stanu USA poinformował w sobotę, że ambasada w Jerozolimie pozostanie zamknięta w poniedziałek. Resort polecił też dyplomatom w Izraelu i innych krajach regionu, by pozostali w schronieniu.",
+      "date": "2027-01-02T15:16:00+01:00",
+      "image": "",
+      "sourceName": "Bankier.pl",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Gorąco na Bliskim Wschodzie. Ambasada USA w Jerozolimie wstrzymuje pracę",
+          "description": "Departament Stanu USA poinformował w sobotę, że ambasada w Jerozolimie pozostanie zamknięta w poniedziałek. Resort polecił też dyplomatom w Izraelu i innych krajach regionu, by pozostali w schronieniu.",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bankier.pl",
+          "url": "https://www.bankier.pl/wiadomosc/goraco-na-bliskim-wschodzie-ambasada-usa-w-jerozolimie-wstrzymuje-prace-9245030.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
       "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
       "link": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
       "description": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times. The agents used a method called \"Tensor Geometry\" to solve both \"VP versus VNP\" and the Riemann hypothesis. Oxford mathematician James Maynard now sees AI agents developing genuine theories, though humans still pose the big questions. The article OpenAI reportedly lets AI agents research math and computer science without fixed goals appeared first on The Decoder.",
@@ -610,6 +1410,38 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Trump gambles against battle-hardened Iran",
+      "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+      "description": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+      "date": "2027-01-02T14:08:40+00:00",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc9f18c45-12d1-4e6f-b08a-f11a05619d3b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "sourceName": "Financial Times",
+      "language": "en",
+      "category": "Global news and geopolitics",
+      "sourceCategory": "Global news and geopolitics",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Trump gambles against battle-hardened Iran",
+          "description": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+          "sourceCategory": "Global news and geopolitics"
+        }
+      },
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1"
         }
       ],
       "sourceCount": 1,
@@ -654,7 +1486,7 @@
       "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
       "description": "Iranians woke up to explosions in the early hours of Saturday, as sites across the country were attacked by the United States and Israel.",
       "date": "2027-01-02T14:03:39+00:00",
-      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-mood-top-kczv/02int-iran-mood-top-kczv-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-mood-top-kczv/02int-iran-mood-top-kczv-mediumSquareAt3X-v3.jpg",
       "sourceName": "The New York Times",
       "language": "en",
       "category": "Global news and geopolitics",
@@ -842,7 +1674,7 @@
       }
     },
     {
-      "title": "Sommeil, eau,alimentation équilibrée... Les bons conseils pour se remettre des excès des fêtes de fin d'année",
+      "title": "Sommeil, hydratation, alimentation... Les bons conseils pour se remettre des excès des fêtes de fin d'année",
       "link": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/sommeil-eau-alimentation-equilibree-les-bons-conseils-pour-se-remettre-des-exces-des-fetes-de-fin-d-annee_8314374.html#xtor=RSS-3-[lestitres]",
       "description": "Le marathon des fêtes terminé, place aux bonnes résolutions pour la nouvelle année. Mais, comment digérer les excès de Noël et Nouvel An ? Les conseils de Julien Ménielle, expert santé à franceinfo.",
       "date": "2027-01-02T14:46:41+01:00",
@@ -857,7 +1689,7 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "Sommeil, eau,alimentation équilibrée... Les bons conseils pour se remettre des excès des fêtes de fin d'année",
+          "title": "Sommeil, hydratation, alimentation... Les bons conseils pour se remettre des excès des fêtes de fin d'année",
           "description": "Le marathon des fêtes terminé, place aux bonnes résolutions pour la nouvelle année. Mais, comment digérer les excès de Noël et Nouvel An ? Les conseils de Julien Ménielle, expert santé à franceinfo.",
           "sourceCategory": "France"
         }
@@ -1066,10 +1898,10 @@
       }
     },
     {
-      "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+      "title": "Gulf States Face Iranian Attacks Despite Urging Trump Against War",
       "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
       "description": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
-      "date": "2027-01-02T13:28:38+00:00",
+      "date": "2027-01-02T13:28:39+00:00",
       "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-gulf-reaction-zchb/02iran-blog-gulf-reaction-zchb-mediumSquareAt3X.jpg",
       "sourceName": "The New York Times",
       "language": "en",
@@ -1081,7 +1913,7 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+          "title": "Gulf States Face Iranian Attacks Despite Urging Trump Against War",
           "description": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
           "sourceCategory": "Global news and geopolitics"
         }
@@ -1226,11 +2058,11 @@
       }
     },
     {
-      "title": "EN DIRECT, Iran : « Nous avons frappé plus fort que la première fois », affirme Donald Trump, après la reprise des bombardements israélo-américains",
+      "title": "EN DIRECT, Iran : Donald Trump compte poursuivre les bombardements jusqu’à la « destruction de la machine de guerre iranienne » et s’en prend aux démocrates américains",
       "link": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-teheran-recense-pres-de-100-morts-apres-les-bombardements-americains-et-israeliens-incertitude-autour-du-sort-du-guide-supreme-iranien-mojtaba-khamenei_6827344_3210.html",
-      "description": "Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans ces bombardements. Suivez les derniers événements.",
+      "description": "Au moins 161 personnes ont été tuées et plusieurs centaines blessées dans les frappes américano-israéliennes lancées contre l’Iran, a annoncé samedi un responsable médical iranien. Emmanuel Macron a annoncé l’envoi d’une « frégate de défense aérienne » vers Chypre. Suivez les derniers événements",
       "date": "2027-01-02T14:22:06+01:00",
-      "image": "https://img.lemde.fr/2027/01/02/152/0/5767/2883/644/322/60/0/7da0f39_ftp-1-pl2dj20gb8gt-afp-e3uv4ra.jpg",
+      "image": "https://img.lemde.fr/2027/01/02/962/0/5767/2883/644/322/60/0/d832bff_ftp-1-kiop7lbynahw-2312596370.jpg",
       "sourceName": "Le Monde",
       "language": "fr",
       "category": "France",
@@ -1241,8 +2073,8 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "EN DIRECT, Iran : « Nous avons frappé plus fort que la première fois », affirme Donald Trump, après la reprise des bombardements israélo-américains",
-          "description": "Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans ces bombardements. Suivez les derniers événements.",
+          "title": "EN DIRECT, Iran : Donald Trump compte poursuivre les bombardements jusqu’à la « destruction de la machine de guerre iranienne » et s’en prend aux démocrates américains",
+          "description": "Au moins 161 personnes ont été tuées et plusieurs centaines blessées dans les frappes américano-israéliennes lancées contre l’Iran, a annoncé samedi un responsable médical iranien. Emmanuel Macron a annoncé l’envoi d’une « frégate de défense aérienne » vers Chypre. Suivez les derniers événements",
           "sourceCategory": "France"
         }
       },
@@ -1642,43 +2474,11 @@
       }
     },
     {
-      "title": "What sites have been targeted by the U.S., Israel and Iran?",
-      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-      "description": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
-      "date": "2027-01-02T13:01:24+00:00",
-      "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-targets-ghwv/01iran-blog-targets-ghwv-mediumSquareAt3X.jpg",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "What sites have been targeted by the U.S., Israel and Iran?",
-          "description": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Les derniers chantiers de Sébastien Lecornu avant un remaniement repoussé à février",
-      "link": "https://www.lemonde.fr/politique/article/2027/01/02/les-derniers-chantiers-de-sebastien-lecornu-avant-un-remaniement-repousse-a-fevrier_6827482_823448.html",
-      "description": "Le gouvernement entend faire aboutir quelques derniers textes, comme l’interdiction des réseaux sociaux aux moins de 15 ans et la proposition de loi intégrale contre les violences sexuelles, avant de remanier une ultime fois son équipe après la fin de la session parlementaire.",
-      "date": "2027-01-02T14:00:10+01:00",
-      "image": "https://img.lemde.fr/2026/12/11/18/0/8000/4000/644/322/60/0/83098df_upload-1-0t6jjwve6eqd-jmug261211086.jpg",
+      "title": "« Enfant, au lieu d’aller à la mer, j’allais visiter des temples » : rencontre avec le cinéaste et illusionniste thaïlandais Sompot Chidgasornpongse",
+      "link": "https://www.lemonde.fr/culture/article/2027/01/02/enfant-au-lieu-d-aller-a-la-mer-j-allais-visiter-des-temples-rencontre-avec-le-cineaste-et-illusionniste-thailandais-sompot-chidgasornpongse_6827484_3246.html",
+      "description": "Assistant réalisateur de son compatriote Apichatpong Weerasethakul, le quadragénaire signe une troublante fiction avec « 9 temples vers le ciel ».",
+      "date": "2027-01-02T14:00:16+01:00",
+      "image": "https://img.lemde.fr/2026/12/21/76/0/1920/960/644/322/60/0/29c75c3_upload-1-1d27rsxsy4kp-9-temples-vers-le-ciel-3.jpg",
       "sourceName": "Le Monde",
       "language": "fr",
       "category": "France",
@@ -1689,15 +2489,47 @@
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "Les derniers chantiers de Sébastien Lecornu avant un remaniement repoussé à février",
-          "description": "Le gouvernement entend faire aboutir quelques derniers textes, comme l’interdiction des réseaux sociaux aux moins de 15 ans et la proposition de loi intégrale contre les violences sexuelles, avant de remanier une ultime fois son équipe après la fin de la session parlementaire.",
+          "title": "« Enfant, au lieu d’aller à la mer, j’allais visiter des temples » : rencontre avec le cinéaste et illusionniste thaïlandais Sompot Chidgasornpongse",
+          "description": "Assistant réalisateur de son compatriote Apichatpong Weerasethakul, le quadragénaire signe une troublante fiction avec « 9 temples vers le ciel ».",
           "sourceCategory": "France"
         }
       },
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2027/01/02/les-derniers-chantiers-de-sebastien-lecornu-avant-un-remaniement-repousse-a-fevrier_6827482_823448.html"
+          "url": "https://www.lemonde.fr/culture/article/2027/01/02/enfant-au-lieu-d-aller-a-la-mer-j-allais-visiter-des-temples-rencontre-avec-le-cineaste-et-illusionniste-thailandais-sompot-chidgasornpongse_6827484_3246.html"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Dans la Sarthe, le chantier d’un supercalculateur d’IA contesté par des militants environnementaux",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/02/dans-la-sarthe-le-chantier-d-un-supercalculateur-d-ia-conteste-par-des-militants-environnementaux_6827483_3234.html",
+      "description": "La construction de ce centre de calcul haute densité de la société française Eclairion, lancée en juillet, se poursuit à Bessé-sur-Braye, au sud-est du Mans. Engagé dans une action en justice, un collectif alerte sur les dangers liés notamment à la consommation d’eau.",
+      "date": "2027-01-02T14:00:13+01:00",
+      "image": "https://img.lemde.fr/2026/12/29/374/0/12089/6044/644/322/60/0/906687e_upload-1-xq81igqalqmc-maxnewsspecialtwo695345.jpg",
+      "sourceName": "Le Monde",
+      "language": "fr",
+      "category": "France",
+      "sourceCategory": "France",
+      "section": "France",
+      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Dans la Sarthe, le chantier d’un supercalculateur d’IA contesté par des militants environnementaux",
+          "description": "La construction de ce centre de calcul haute densité de la société française Eclairion, lancée en juillet, se poursuit à Bessé-sur-Braye, au sud-est du Mans. Engagé dans une action en justice, un collectif alerte sur les dangers liés notamment à la consommation d’eau.",
+          "sourceCategory": "France"
+        }
+      },
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2027/01/02/dans-la-sarthe-le-chantier-d-un-supercalculateur-d-ia-conteste-par-des-militants-environnementaux_6827483_3234.html"
         }
       ],
       "sourceCount": 1,
@@ -1838,7 +2670,7 @@
       "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
       "description": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
       "date": "2027-01-02T12:48:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/058c/live/b6ead7a0-06c3-11f2-bcdd-2d50b06c43b3.jpg",
       "sourceName": "BBC News",
       "language": "en",
       "category": "Global news and geopolitics",
@@ -1890,38 +2722,6 @@
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/culture/arts-expos/en-images-paul-kodjo-photoromance-au-palais-de-tokyo-une-exposition-sur-les-traces-du-photographe-qui-a-capture-l-ame-des-annees-1970-en-cote-d-ivoire_8341898.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "date": "2027-01-02T12:43:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-          "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "sourceCount": 1,
@@ -2082,70 +2882,6 @@
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Trump’s Iran strikes deepen rift with western allies",
-      "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
-      "description": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
-      "date": "2027-01-02T12:15:03+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8e23e252-1009-4114-bb6c-533187d34ff6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "sourceName": "Financial Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Trump’s Iran strikes deepen rift with western allies",
-          "description": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
-      "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
-      "description": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
-      "date": "2027-01-02T12:10:25+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8787414c-ecf2-4918-8bbc-da455a68b5e3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "sourceName": "Financial Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
-          "description": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56"
         }
       ],
       "sourceCount": 1,
@@ -2338,6 +3074,38 @@
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-[lestitres]"
+        }
+      ],
+      "sourceCount": 1,
+      "importance": {
+        "sourceCount": 1
+      }
+    },
+    {
+      "title": "Zmasowany atak w 10 prowincjach Iraku. Są zabici wśród wojskowych i cywilów",
+      "link": "https://www.bankier.pl/wiadomosc/zmasowany-atak-w-10-prowincjach-iraku-sa-zabici-wsrod-wojskowych-i-cywilow-9245028.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "description": "42 osoby zginęły, a 165 zostało rannych w sobotę w serii nalotów na terytorium Iraku – poinformował rzecznik dowódcy sił zbrojnych, gen. Saad Maan. Celem ataków były m.in. obiekty formacji zbrojnych związanych z Iranem oraz posterunek irackiej armii. Nie wiadomo, kto przeprowadził naloty.",
+      "date": "2027-01-02T12:42:00+01:00",
+      "image": "",
+      "sourceName": "Bankier.pl",
+      "language": "pl",
+      "category": "Poland",
+      "sourceCategory": "Poland",
+      "section": "World",
+      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "classification": {
+        "method": "rules",
+        "version": 1,
+        "input": {
+          "title": "Zmasowany atak w 10 prowincjach Iraku. Są zabici wśród wojskowych i cywilów",
+          "description": "42 osoby zginęły, a 165 zostało rannych w sobotę w serii nalotów na terytorium Iraku – poinformował rzecznik dowódcy sił zbrojnych, gen. Saad Maan. Celem ataków były m.in. obiekty formacji zbrojnych związanych z Iranem oraz posterunek irackiej armii. Nie wiadomo, kto przeprowadził naloty.",
+          "sourceCategory": "Poland"
+        }
+      },
+      "sources": [
+        {
+          "name": "Bankier.pl",
+          "url": "https://www.bankier.pl/wiadomosc/zmasowany-atak-w-10-prowincjach-iraku-sa-zabici-wsrod-wojskowych-i-cywilow-9245028.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
         }
       ],
       "sourceCount": 1,
@@ -2602,38 +3370,6 @@
       }
     },
     {
-      "title": "Attacks severely disrupt Gulf air travel",
-      "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
-      "description": "Emirates and other carriers cancel dozens of flights at height of holiday season",
-      "date": "2027-01-02T11:06:48+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F166fd27e-50e4-4d4a-b98d-c34c010e342d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "sourceName": "Financial Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Attacks severely disrupt Gulf air travel",
-          "description": "Emirates and other carriers cancel dozens of flights at height of holiday season",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient après les frappes américano-israéliennes en Iran",
       "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-[lestitres]",
       "description": "Les frappes israéliennes et américaines ont par ailleurs entraîné la fermeture d'espaces aériens au Moyen-Orient et des dizaines d'annulations et de déroutements de vols.",
@@ -2818,70 +3554,6 @@
         {
           "name": "Bloomberg",
           "url": "https://www.bloomberg.com/news/articles/2027-01-02/modi-calls-for-energy-security-measures-as-iran-war-flares-up"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "« Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche »",
-      "link": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html",
-      "description": "Les progrès de l’intelligence artificielle concernent toutes les sciences et interrogent même l’avenir de la connaissance scientifique, estime Thierry Poibeau, directeur de recherche au CNRS, spécialiste du traitement automatique des langues, dans une tribune au « Monde ».",
-      "date": "2027-01-02T11:30:03+01:00",
-      "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/55a6878_upload-1-s1mgmv8gf4bs-frame-1067.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "« Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche »",
-          "description": "Les progrès de l’intelligence artificielle concernent toutes les sciences et interrogent même l’avenir de la connaissance scientifique, estime Thierry Poibeau, directeur de recherche au CNRS, spécialiste du traitement automatique des langues, dans une tribune au « Monde ».",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "For Eisenkot, a War He Didn’t Want Has Political Advantages",
-      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
-      "description": "Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.",
-      "date": "2027-01-02T10:18:34+00:00",
-      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-israel-iran-assess-lqhj/02iran-blog-israel-iran-assess-lqhj-mediumSquareAt3X.jpg",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "For Eisenkot, a War He Didn’t Want Has Political Advantages",
-          "description": "Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html"
         }
       ],
       "sourceCount": 1,
@@ -3146,38 +3818,6 @@
       }
     },
     {
-      "title": "EN DIRECT, guerre en Ukraine : le deuxième cessez-le-feu a pris fin, suivez nos dernières informations",
-      "link": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
-      "description": "La Russie avait enfreint ce deuxième cessez-le-feu près de 10 000 fois, selon Kiev. Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
-      "date": "2027-01-02T10:40:05+01:00",
-      "image": "https://img.lemde.fr/2027/01/01/182/0/1280/640/644/322/60/0/db58690_ftp-1-rne0jdc2n33k-afp-e3rx9wg.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "EN DIRECT, guerre en Ukraine : le deuxième cessez-le-feu a pris fin, suivez nos dernières informations",
-          "description": "La Russie avait enfreint ce deuxième cessez-le-feu près de 10 000 fois, selon Kiev. Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Catastrophe de Liévin : cinquante ans plus tard, \"Affaires sensibles\" a retrouvé l'homme à l'origine de l'attaque contre le patron des Charbonnages de France.",
       "link": "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-catastrophe-de-lievin-cinquante-ans-plus-tard-affaires-sensibles-a-retrouve-l-homme-a-l-origine-de-l-attaque-contre-le-patron-des-charbonnages-de-france_8335710.html#xtor=RSS-3-[lestitres]",
       "description": "Après la mort de 42 mineurs en décembre 1974, les accusations se multiplient contre les Houillères, l’entreprise publique qui gère les mines : la rentabilité aurait-elle été privilégiée au détriment de la sécurité ? Pour les militants maoïstes, les responsables doivent payer. En janvier 1976, un commando attaque le domicile du patron des Charbonnages de France.",
@@ -3210,30 +3850,30 @@
       }
     },
     {
-      "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-      "link": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]",
-      "description": "Il s'agit d'une mesure de \"précaution\", a fait savoir vendredi le ministère des Affaires étrangères britannique.",
-      "date": "2027-01-02T10:37:42+01:00",
-      "image": "https://www.franceinfo.fr/pictures/wkmalzMqXd_7J5nTYiXTjPvkPKE/0x304:7860x4725/432x243/filters:format(jpg)/2027/01/01/6b3806f3c6d35182873762.jpg",
-      "sourceName": "franceinfo",
+      "title": "Les émissions des influenceurs sont devenues le canal de communication favori des athlètes, à leurs risques et périls",
+      "link": "https://www.lemonde.fr/sport/article/2027/01/02/les-emissions-des-influenceurs-sont-devenues-le-canal-de-communication-favori-des-athletes-a-leurs-risques-et-perils_6827470_3242.html",
+      "description": "« Le sport sous influence (5/6) ». Depuis plusieurs années, les sportifs font des émissions des streameurs le lieu privilégié où s’exprimer sans crainte d’être contredits. Malgré ce cadre rassurant, certains ont tout de même pâti de propos non maîtrisés.",
+      "date": "2027-01-02T10:30:09+01:00",
+      "image": "https://img.lemde.fr/2026/12/22/177/0/3000/1500/644/322/60/0/78a1d02_upload-1-at189o9lndeu-sports-sous-influence-influenceurs-athletes-com.jpg",
+      "sourceName": "Le Monde",
       "language": "fr",
       "category": "France",
       "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
+      "section": "France",
+      "sectionReason": "feed category fallback: France",
       "classification": {
         "method": "rules",
         "version": 1,
         "input": {
-          "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-          "description": "Il s'agit d'une mesure de \"précaution\", a fait savoir vendredi le ministère des Affaires étrangères britannique.",
+          "title": "Les émissions des influenceurs sont devenues le canal de communication favori des athlètes, à leurs risques et périls",
+          "description": "« Le sport sous influence (5/6) ». Depuis plusieurs années, les sportifs font des émissions des streameurs le lieu privilégié où s’exprimer sans crainte d’être contredits. Malgré ce cadre rassurant, certains ont tout de même pâti de propos non maîtrisés.",
           "sourceCategory": "France"
         }
       },
       "sources": [
         {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]"
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2027/01/02/les-emissions-des-influenceurs-sont-devenues-le-canal-de-communication-favori-des-athletes-a-leurs-risques-et-perils_6827470_3242.html"
         }
       ],
       "sourceCount": 1,
@@ -3434,38 +4074,6 @@
       }
     },
     {
-      "title": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
-      "link": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
-      "description": "Plombés par la flambée des prix des puces mémoires, dont la demande va crescendo avec l’essor des centres de données pour l’intelligence artificielle, les Xiaomi et autres Oppo perdent des parts de marché sur le Vieux Continent.",
-      "date": "2027-01-02T10:00:12+01:00",
-      "image": "https://img.lemde.fr/2026/12/31/67/0/4000/2000/644/322/60/0/ca5b44a_upload-1-edrhdgvv2yxn-afp-20250305-36z92k7-v1-highres-spaintelecominternetaieconomymwc.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
-          "description": "Plombés par la flambée des prix des puces mémoires, dont la demande va crescendo avec l’essor des centres de données pour l’intelligence artificielle, les Xiaomi et autres Oppo perdent des parts de marché sur le Vieux Continent.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Retour sur 2026, l’année où la social-démocratie a été balayée du pouvoir en Europe",
       "link": "https://www.lemonde.fr/international/article/2027/01/02/retour-sur-2026-l-annee-ou-la-social-democratie-a-ete-balayee-du-pouvoir-en-europe_6827468_3210.html",
       "description": "A la fin de l’année 2026, les sociaux-démocrates n’étaient ainsi plus que trois autour de la table du Conseil des 27 chefs d’Etat et de gouvernement de l’UE. Un quart des gouvernements du Vieux Continent sont gérés par un attelage droite-extrême droite.",
@@ -3490,38 +4098,6 @@
         {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/international/article/2027/01/02/retour-sur-2026-l-annee-ou-la-social-democratie-a-ete-balayee-du-pouvoir-en-europe_6827468_3210.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Comment l’Europe fortifie ses frontières face à la Russie",
-      "link": "https://www.lemonde.fr/videos/video/2027/01/02/comment-l-europe-fortifie-ses-frontieres-face-a-la-russie_6827467_1669088.html",
-      "description": "En 16 ans, l’Union européenne a multiplié les murs, clôtures et barbelés à ses frontières orientales.",
-      "date": "2027-01-02T10:00:09+01:00",
-      "image": "https://img.lemde.fr/2026/12/31/581/0/6978/3489/644/322/60/0/e98c07a_upload-1-yx8uitu4zvkl-afp-20261205-d9kt2hp-v1-highres-estoniafrancediplomacynatodefence.jpg",
-      "sourceName": "Le Monde",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Comment l’Europe fortifie ses frontières face à la Russie",
-          "description": "En 16 ans, l’Union européenne a multiplié les murs, clôtures et barbelés à ses frontières orientales.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/videos/video/2027/01/02/comment-l-europe-fortifie-ses-frontieres-face-a-la-russie_6827467_1669088.html"
         }
       ],
       "sourceCount": 1,
@@ -4205,7 +4781,7 @@
       "title": "« La colère chinoise peut durer longtemps » : pourquoi la Lituanie est le seul pays d'Europe à ne pas avoir de relations diplomatiques avec Pékin",
       "link": "https://www.lesechos.fr/monde/europe/la-colere-chinoise-peut-durer-longtemps-pourquoi-la-lituanie-est-le-seul-pays-deurope-a-ne-pas-avoir-de-relations-diplomatiques-avec-pekin-2270027",
       "description": "Embourbé dans un conflit diplomatique avec la Chine, Vilnius essaie de renouer ses relations avec le pays. Un jeu d'équilibriste complexe et dangereux au moment de prendre pour six mois la présidence tournante du Conseil de l'Union européenne.",
-      "date": "2027-01-02T07:00:12+00:00",
+      "date": "2027-01-02T07:00:24+00:00",
       "image": "https://media.lesechos.com/api/v1/images/view/6b38a0879c79aa0e4808bc80/640x360/0220185307955-web-tete.jpg",
       "sourceName": "Les Échos",
       "language": "fr",
@@ -4644,70 +5220,6 @@
         {
           "name": "Gazeta Wyborcza",
           "url": "https://wyborcza.pl/7,75398,33198398,co-sie-zmieni-na-uczelniach-w-2027-roku-papierowe-dyplomy-odchodza.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "US, Israel Reignite Iran Conflict: What We Know So Far",
-      "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
-      "description": "The US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil and reigniting a conflict that had failed to force the government in Tehran to capitulate after nearly a year. President Donald Trump said the US had hit Iran in a “missile, aerial, and drone attack, and cited what he called “increasingly brazen conduct” including assassination attempts against him and other officials. (Source: Bloomberg)",
-      "date": "2027-01-02T05:54:27+00:00",
-      "image": "",
-      "sourceName": "Bloomberg",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "US, Israel Reignite Iran Conflict: What We Know So Far",
-          "description": "The US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil and reigniting a conflict that had failed to force the government in Tehran to capitulate after nearly a year. President Donald Trump said the US had hit Iran in a “missile, aerial, and drone attack, and cited what he called “increasingly brazen conduct” including assassination attempts against him and other officials. (Source: Bloomberg)",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
-      "description": "Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month as Southeast Asia’s largest economy seeks to secure fuel supplies and deepen economic ties with New Delhi, according to people familiar with the matter.",
-      "date": "2027-01-02T05:54:12+00:00",
-      "image": "",
-      "sourceName": "Bloomberg",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
-          "description": "Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month as Southeast Asia’s largest economy seeks to secure fuel supplies and deepen economic ties with New Delhi, according to people familiar with the matter.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks"
         }
       ],
       "sourceCount": 1,
@@ -5260,70 +5772,6 @@
       }
     },
     {
-      "title": "Trump pins legacy on revival of Iran war",
-      "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
-      "description": "US president defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
-      "date": "2027-01-02T04:08:13+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6285d9a5-64e2-44f9-9261-a21e6e971791.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "sourceName": "Financial Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Trump pins legacy on revival of Iran war",
-          "description": "US president defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
-      "description": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the retreat, according to analysts.",
-      "date": "2027-01-02T04:07:10+00:00",
-      "image": "",
-      "sourceName": "Bloomberg",
-      "language": "en",
-      "category": "Financial markets and economics",
-      "sourceCategory": "Financial markets and economics",
-      "section": "Financial",
-      "sectionReason": "content: Financial subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
-          "description": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the retreat, according to analysts.",
-          "sourceCategory": "Financial markets and economics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "La Leyre, l’Aquitaine entre terre et mer",
       "link": "https://www.lemonde.fr/m-styles/article/2027/01/02/la-leyre-l-aquitaine-entre-terre-et-mer_6827442_4497319.html",
       "description": "Chaque mercredi et samedi, jusqu’au 2 janvier, découvrez notre sélection de dix voyages, en France et en Europe. Aujourd’hui, le nᵒ 1 de notre classement. Sous une voûte végétale qui lui vaut le surnom de « petite Amazone », le fleuve de la Leyre parcourt les Landes jusqu’au bassin d’Arcachon. Un voyage hors du temps qui s’apprécie pleinement en canoë.",
@@ -5444,38 +5892,6 @@
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-      "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-      "date": "2027-01-02T03:28:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
-      "sourceName": "BBC News",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-          "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
         }
       ],
       "sourceCount": 1,
@@ -6604,38 +7020,6 @@
       }
     },
     {
-      "title": "Video shows the aftermath of blasts in Mashhad.",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad",
-      "description": "",
-      "date": "2027-01-01T23:52:30+00:00",
-      "image": "",
-      "sourceName": "The New York Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Video shows the aftermath of blasts in Mashhad.",
-          "description": "",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
       "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
       "description": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
@@ -6692,38 +7076,6 @@
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-      "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-      "description": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
-      "date": "2027-01-01T21:57:45+00:00",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8fc64e70-9daf-479b-9af3-7786753b41c1.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "sourceName": "Financial Times",
-      "language": "en",
-      "category": "Global news and geopolitics",
-      "sourceCategory": "Global news and geopolitics",
-      "section": "World",
-      "sectionReason": "feed category fallback: Global news and geopolitics",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-          "description": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
-          "sourceCategory": "Global news and geopolitics"
-        }
-      },
-      "sources": [
-        {
-          "name": "Financial Times",
-          "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1"
         }
       ],
       "sourceCount": 1,
@@ -6852,38 +7204,6 @@
         {
           "name": "Bankier.pl",
           "url": "https://www.bankier.pl/wiadomosc/dowody-paszporty-i-dane-o-zdrowiu-hakerzy-przejeli-dane-milionow-uzytkownikow-panstwowego-serwisu-9245002.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "4,6 terabajta danych w rękach hakerki przebranej za Power Ranger. Uderzyła w nielegalny biznes",
-      "link": "https://www.bankier.pl/wiadomosc/46-terabajta-danych-w-rekach-hakerki-przebranej-za-power-ranger-uderzyla-w-nielegalny-biznes-9245001.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "description": "Hakerka posługująca się pseudonimem Martha Root poinformowała o przejęciu serwisu internetowego, który zarabiał na sprzedaży nagrań kobiet filmowanych ukrytą kamerą bez ich wiedzy i zgody. Jak twierdzi, usunęła z serwerów 4,6 terabajta materiałów, a w ich miejsce umieściła nagrania przedstawiające ją samą w stroju Różowego Power Rangera.",
-      "date": "2027-01-01T21:30:00+01:00",
-      "image": "",
-      "sourceName": "Bankier.pl",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "feed category fallback: Poland",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "4,6 terabajta danych w rękach hakerki przebranej za Power Ranger. Uderzyła w nielegalny biznes",
-          "description": "Hakerka posługująca się pseudonimem Martha Root poinformowała o przejęciu serwisu internetowego, który zarabiał na sprzedaży nagrań kobiet filmowanych ukrytą kamerą bez ich wiedzy i zgody. Jak twierdzi, usunęła z serwerów 4,6 terabajta materiałów, a w ich miejsce umieściła nagrania przedstawiające ją samą w stroju Różowego Power Rangera.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bankier.pl",
-          "url": "https://www.bankier.pl/wiadomosc/46-terabajta-danych-w-rekach-hakerki-przebranej-za-power-ranger-uderzyla-w-nielegalny-biznes-9245001.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
         }
       ],
       "sourceCount": 1,
@@ -7076,38 +7396,6 @@
         {
           "name": "Bankier.pl",
           "url": "https://www.bankier.pl/wiadomosc/finlandia-dolaczyla-do-systemu-obrony-powietrznej-i-przeciwrakietowej-nato-9244988.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
-      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-[lestitres]",
-      "description": "Emmanuel Macron a publié mercredi sur les réseaux sociaux sa rétrospective de l'année 2026 avec un extrait de cette chanson.",
-      "date": "2027-01-01T20:02:05+01:00",
-      "image": "https://www.franceinfo.fr/pictures/YI0oyrcxqUlsrpUSlW_eBFJJAd0/0x21:1679x966/432x243/filters:format(jpg)/2027/01/01/6b37f7ea36c75124560816.png",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "feed category fallback: France",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
-          "description": "Emmanuel Macron a publié mercredi sur les réseaux sociaux sa rétrospective de l'année 2026 avec un extrait de cette chanson.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-[lestitres]"
         }
       ],
       "sourceCount": 1,
@@ -7406,38 +7694,6 @@
       }
     },
     {
-      "title": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
-      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-[lestitres]",
-      "description": "\"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse.",
-      "date": "2027-01-01T18:15:45+01:00",
-      "image": "https://www.franceinfo.fr/pictures/NWKvgUdN8TJeq-ENgalf5XojH8w/0x0:4267x2400/432x243/filters:format(jpg)/2027/01/01/6b37da7a0fe3c679637504.jpg",
-      "sourceName": "franceinfo",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "World",
-      "sectionReason": "content: World subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
-          "description": "\"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-[lestitres]"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
       "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
       "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
       "description": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need. The article Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate appeared first on The Decoder.",
@@ -7686,166 +7942,6 @@
         {
           "name": "Bankier.pl",
           "url": "https://www.bankier.pl/wiadomosc/dane-w-rejestrach-panstwowych-przejda-rewolucje-coi-szykuje-nowe-szyfrowanie-9244973.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Nie żyje zawodnik sportów walki Marcin Różalski. Prokuratura wszczyna śledztwo",
-      "link": "https://www.bankier.pl/wiadomosc/nie-zyje-zawodnik-sportow-walki-marcin-rozalski-prokuratura-wszczyna-sledztwo-9244963.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "description": "Nie żyje zawodnik mieszanych sztuk walki (MMA) i były kickboxer Marcin Różalski. Miał 48 lat. Jak poinformował PAP rzecznik Prokuratury Okręgowej w Płocku prok. Bartosz Maliszewski, w poniedziałek w sprawie śmierci Różalskiego ma zostać wszczęte śledztwo.",
-      "date": "2027-01-01T16:55:00+01:00",
-      "image": "",
-      "sourceName": "Bankier.pl",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "feed category fallback: Poland",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Nie żyje zawodnik sportów walki Marcin Różalski. Prokuratura wszczyna śledztwo",
-          "description": "Nie żyje zawodnik mieszanych sztuk walki (MMA) i były kickboxer Marcin Różalski. Miał 48 lat. Jak poinformował PAP rzecznik Prokuratury Okręgowej w Płocku prok. Bartosz Maliszewski, w poniedziałek w sprawie śmierci Różalskiego ma zostać wszczęte śledztwo.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bankier.pl",
-          "url": "https://www.bankier.pl/wiadomosc/nie-zyje-zawodnik-sportow-walki-marcin-rozalski-prokuratura-wszczyna-sledztwo-9244963.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Goście tych hoteli są na celowniku oszustów. Wyciekły dane rezerwacji",
-      "link": "https://www.bankier.pl/wiadomosc/goscie-tych-hoteli-sa-na-celowniku-oszustow-wyciekly-dane-rezerwacji-9244962.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "description": "Dane klientów międzynarodowej grupy hotelowej Accor, do której należą m.in. marki Novotel, Ibis, Mercure i Sofitel, zostały narażone na nieuprawniony dostęp. Wśród przejętych informacji znalazły się dane osobowe gości, szczegóły rezerwacji i częściowo zamaskowane numery kart płatniczych. Cyberprzestępcy wykorzystują informacje do wysyłania fałszywych wiadomości, w których żądają dodatkowego potwierdzenia rezerwacji i danych karty.",
-      "date": "2027-01-01T16:50:00+01:00",
-      "image": "",
-      "sourceName": "Bankier.pl",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Goście tych hoteli są na celowniku oszustów. Wyciekły dane rezerwacji",
-          "description": "Dane klientów międzynarodowej grupy hotelowej Accor, do której należą m.in. marki Novotel, Ibis, Mercure i Sofitel, zostały narażone na nieuprawniony dostęp. Wśród przejętych informacji znalazły się dane osobowe gości, szczegóły rezerwacji i częściowo zamaskowane numery kart płatniczych. Cyberprzestępcy wykorzystują informacje do wysyłania fałszywych wiadomości, w których żądają dodatkowego potwierdzenia rezerwacji i danych karty.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bankier.pl",
-          "url": "https://www.bankier.pl/wiadomosc/goscie-tych-hoteli-sa-na-celowniku-oszustow-wyciekly-dane-rezerwacji-9244962.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "La tempête Éric balaie la France, 400 000 foyers sans électricité",
-      "link": "https://www.mediapart.fr/journal/ecologie/010127/la-tempete-eric-balaie-la-france-400-000-foyers-sans-electricite",
-      "description": "La tempête Éric traverse la France vendredi 1er janvier, accompagnée de vents violents, de neige et de fortes précipitations, notamment dans les Landes et la Gironde, placées sous vigilance rouge pluie-inondations. Soixante-six départements restent en vigilance orange.",
-      "date": "2027-01-01T16:34:29+01:00",
-      "image": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20270101-tempete-eric-granville.jpg",
-      "sourceName": "Mediapart",
-      "language": "fr",
-      "category": "France",
-      "sourceCategory": "France",
-      "section": "France",
-      "sectionReason": "content: France subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "La tempête Éric balaie la France, 400 000 foyers sans électricité",
-          "description": "La tempête Éric traverse la France vendredi 1er janvier, accompagnée de vents violents, de neige et de fortes précipitations, notamment dans les Landes et la Gironde, placées sous vigilance rouge pluie-inondations. Soixante-six départements restent en vigilance orange.",
-          "sourceCategory": "France"
-        }
-      },
-      "sources": [
-        {
-          "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/ecologie/010127/la-tempete-eric-balaie-la-france-400-000-foyers-sans-electricite"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Właściciel Gucci oddał torebki do recyklingu. Towar liczony w tonach",
-      "link": "https://www.bankier.pl/wiadomosc/wlasciciel-gucci-oddal-torebki-do-recyklingu-towar-liczony-w-tonach-9244961.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
-      "description": "Kering, właściciel marki Gucci, przekazał do recyklingu 157 tys. niesprzedanych produktów luksusowych w 2025 r. Wśród nich było ponad 53,6 tys. wyrobów skórzanych, w tym torebki i portfele, a także 67,5 tys. par butów i 21,5 tys. sztuk odzieży. Według szacunków Reutersa wartość detaliczna tych produktów mogła sięgać 78,5 mln dolarów.",
-      "date": "2027-01-01T16:00:00+01:00",
-      "image": "",
-      "sourceName": "Bankier.pl",
-      "language": "pl",
-      "category": "Poland",
-      "sourceCategory": "Poland",
-      "section": "Poland",
-      "sectionReason": "feed category fallback: Poland",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Właściciel Gucci oddał torebki do recyklingu. Towar liczony w tonach",
-          "description": "Kering, właściciel marki Gucci, przekazał do recyklingu 157 tys. niesprzedanych produktów luksusowych w 2025 r. Wśród nich było ponad 53,6 tys. wyrobów skórzanych, w tym torebki i portfele, a także 67,5 tys. par butów i 21,5 tys. sztuk odzieży. Według szacunków Reutersa wartość detaliczna tych produktów mogła sięgać 78,5 mln dolarów.",
-          "sourceCategory": "Poland"
-        }
-      },
-      "sources": [
-        {
-          "name": "Bankier.pl",
-          "url": "https://www.bankier.pl/wiadomosc/wlasciciel-gucci-oddal-torebki-do-recyklingu-towar-liczony-w-tonach-9244961.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
-        }
-      ],
-      "sourceCount": 1,
-      "importance": {
-        "sourceCount": 1
-      }
-    },
-    {
-      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
-      "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
-      "description": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training appeared first on The Decoder.",
-      "date": "2027-01-01T14:58:32+00:00",
-      "image": "",
-      "sourceName": "The Decoder",
-      "language": "en",
-      "category": "Technology, AI and science",
-      "sourceCategory": "Technology, AI and science",
-      "section": "Technology",
-      "sectionReason": "content: Technology subject evidence (technology first; Poland wins geographic ties)",
-      "classification": {
-        "method": "rules",
-        "version": 1,
-        "input": {
-          "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
-          "description": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training appeared first on The Decoder.",
-          "sourceCategory": "Technology, AI and science"
-        }
-      },
-      "sources": [
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
         }
       ],
       "sourceCount": 1,
